@@ -1,0 +1,89 @@
+{
+  "limits": [
+    "Current allocated files only; no deleted-entry carving, journal replay, or full ext4 integrity examination.",
+    "Post-export reference and post-snapshot disk are temporally close and not fully independent populations.",
+    "Package history log entries show past events, not current package state or tunnel use.",
+    "The disk reader was independently checked against 7-Zip for five selected files on a prior derived LV image."
+  ],
+  "metrics": {
+    "config_present": {
+      "FN": 0,
+      "FP": 0,
+      "TN": 3,
+      "TP": 12,
+      "false_positive_rate": 0.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "package_installed": {
+      "FN": 0,
+      "FP": 0,
+      "TN": 3,
+      "TP": 12,
+      "false_positive_rate": 0.0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "per-run rows, snapshot UUIDs, and truth manifests": "withheld from this public aggregate",
+  "population": 15,
+  "scenario_summary": {
+    "S3": {
+      "apt_install": 3,
+      "apt_purge": 0,
+      "config_present": 3,
+      "dpkg_install": 3,
+      "dpkg_purge": 0,
+      "dpkg_remove": 0,
+      "package_installed": 3,
+      "runs": 3
+    },
+    "S4a": {
+      "apt_install": 3,
+      "apt_purge": 0,
+      "config_present": 3,
+      "dpkg_install": 3,
+      "dpkg_purge": 0,
+      "dpkg_remove": 0,
+      "package_installed": 3,
+      "runs": 3
+    },
+    "S4b": {
+      "apt_install": 3,
+      "apt_purge": 0,
+      "config_present": 3,
+      "dpkg_install": 3,
+      "dpkg_purge": 0,
+      "dpkg_remove": 0,
+      "package_installed": 3,
+      "runs": 3
+    },
+    "S5a": {
+      "apt_install": 3,
+      "apt_purge": 0,
+      "config_present": 0,
+      "dpkg_install": 3,
+      "dpkg_purge": 0,
+      "dpkg_remove": 0,
+      "package_installed": 3,
+      "runs": 3
+    },
+    "S5b": {
+      "apt_install": 3,
+      "apt_purge": 3,
+      "config_present": 3,
+      "dpkg_install": 3,
+      "dpkg_purge": 3,
+      "dpkg_remove": 3,
+      "package_installed": 0,
+      "runs": 3
+    }
+  },
+  "selected_path_concordance": {
+    "matching": 75,
+    "tested": 75
+  },
+  "source_record_sha256": "d1905893e29f16402a95c6e9f76bcc5cd1f9c4cb5eefa920010a57caab3c61e7",
+  "title": "Linux post-run disk lifecycle scoring aggregates",
+  "unit": "one post-run powered-off snapshot, one current disk artifact claim"
+}

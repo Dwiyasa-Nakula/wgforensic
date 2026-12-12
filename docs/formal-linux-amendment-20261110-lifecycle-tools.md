@@ -1,0 +1,17 @@
+# Formal Linux lifecycle tool amendment, 10 November 2026
+
+This amendment implements the S3, S4a, S4b, S5a, and S5b actions already fixed in [procedure v1](formal-linux-protocol-v1.md). It does not change the scenario definitions, the v3 baseline, the observation periods, or the peer workload. It takes effect before the first S3 run. The earlier N0-01 through S1-01 runs are unaffected. The documented S2-01 failure remains invalid under the [S2 run-ID amendment](formal-linux-amendment-20261109-s2-id.md).
+
+| View | Added implementation detail | Investigative use |
+| --- | --- | --- |
+| Before action | Collect the existing live bundle and sanitized file export after the witnessed S2 HTTP/DNS workload and before stopping the tunnel, rebooting, or removing files. | Records the active interface, handshake, routes, package state, and redacted configuration at a known point. |
+| Action | Record `wg-quick down`, the normal reboot or single VirtualBox poweroff, or the declared removal/purge operation with UTC times and boot IDs. The removal tool operates only on the disposable client and records paths, never key contents. | Separates an observed state change from an inference based on a later artifact. |
+| After action | Collect the same live and sanitized file views after the fixed 60-second or 120+60-second interval. | Supports a matched live-to-live comparison, including configuration and package state. It is not a matched disk-image pair. |
+| Outer traffic | Keep one VirtualBox NIC 2 PCAP; S4b finalizes the interrupted segment after poweroff, preserves its hashed copy as `outer-before-restart.pcap`, and starts `outer-after-restart.pcap` when the VM is restarted. | Preserves packet order without implying continuous capture across a power loss. See the [S4b capture amendment](formal-linux-amendment-20261110-s4b-capture.md). |
+| Post-mortem | Shut down normally after the after-action collection, take a powered-off post snapshot, and hash its full parent VDI chain. | Provides a separate disk recovery view. The snapshot chain must descend from the recorded v3 baseline. |
+
+`Invoke-LinuxFormalBatch.ps1` first tries a planned positive row as a gate, then follows the remaining planned register order. S2-03 passed after [S2-02's capture-finalization failure](formal-linux-amendment-20261110-s2-capture.md); the current gate is S4b-02 after the [S4b-01 capture overwrite](formal-linux-amendment-20261110-s4b-capture.md). It runs a fresh preflight, restores v3 independently for each row, and stops at the first failure. It does not retry an invalid ID or replace a failed row automatically. `-DryRun` prints the queue without touching a VM; `-MaxRuns` can limit one invocation while retaining the same register-based resume behavior.
+
+The fresh preflight inventories the acquisition, action, verification, finalization, and batch scripts plus all dated amendments by SHA-256. The per-row wrapper compares the inventory before starting. Each lifecycle run must pass its bundle hashes, state/action checks, peer HTTP/DNS witness, capture checks, clock-record presence, post snapshot, and full VDI-chain check before the register changes to `collected`. A timing failure is reported as unqualified in the run manifest and cannot be used for a subsecond chronology.
+
+This amendment establishes an acquisition procedure. Artifact persistence and classification accuracy still require blinded analysis, manual labels, and the planned evaluation after all valid rows are collected.

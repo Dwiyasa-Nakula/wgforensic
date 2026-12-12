@@ -1,0 +1,31 @@
+{
+  "limits": [
+    "One controlled pilot per product; the counts are not recovery rates.",
+    "The WireGuard negative result is bounded to the recorded search and selected session.",
+    "Only aggregate counts are published; RAM cores, packet captures, keys, and plaintext are excluded."
+  ],
+  "openvpn": {
+    "authenticated_frames": 31,
+    "byte_matching_inner_frames": 23,
+    "captured_data_frames": 31,
+    "source_record_sha256": "cd3f523c31d6a3e74e1aaa6ebc2956066f0b0f5505655f834c8c2f19ddbbc8cb",
+    "unique_candidate_keys_tested": 338,
+    "validation_scope": "Four-byte-aligned intact forward AES-256 schedules. Seeds used same-direction, equal-length packets within 250 ms on U24. Reports contain frame locators and counts."
+  },
+  "title": "Windows WireGuard and OpenVPN memory validation aggregates",
+  "wireguard": {
+    "bounded_negative_session": {
+      "authenticated_packets": 0,
+      "captured_packets": 113,
+      "keepalives": 0
+    },
+    "positive_session": {
+      "authenticated_packets": 62,
+      "captured_packets": 62,
+      "keepalives": 2,
+      "matched_echo_request_reply_pairs": 30
+    },
+    "source_record_sha256": "358161255bde7dd33545ee52ab9a2359e68c37fed7e639b0e062ddeba0337031",
+    "validation_scope": "Only the two saved lab sessions with nominal dump overlap. Negative results apply to the bounded search."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "file_checks": 16,
+  "limits": [
+    "One development pilot, not a repeated accuracy study.",
+    "PSK equality/installation is based on instrumented endpoint checks; secret values are omitted and cannot be independently recomputed from this summary.",
+    "UDP port classification does not by itself authenticate Rosenpass messages."
+  ],
+  "observed_rotation_seconds": 130.364682,
+  "psk_epochs": 2,
+  "recorded_check_count": 11,
+  "recorded_checks_passed": 11,
+  "rosenpass_port_packet_count": 8,
+  "source_record_sha256": "9ab3bc6f7302d2a792150735812f50c833470975324cdf6fdea3384caa87033c",
+  "title": "Rosenpass-assisted WireGuard development pilot summary",
+  "wireguard_packet_counts": {
+    "initiation": 1,
+    "keepalive": 2,
+    "response": 1,
+    "transport": 13
+  }
+}

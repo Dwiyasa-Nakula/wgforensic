@@ -1,0 +1,95 @@
+# Local analysis environments and downloaded dependencies
+/.analysis-tools/
+/.venv/
+/venv/
+/env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local VM images, memory captures, packet captures, and collected evidence
+/vm-data/
+/results/
+*.vdi
+*.vbox
+*.vbox-prev
+*.vmdk
+*.vhd
+*.vhdx
+*.qcow2
+*.ova
+*.ovf
+*.elf
+*.core
+*.dmp
+*.mem
+*.pcap
+*.pcapng
+*.E01
+*.e01
+
+# Draft/manuscript and legacy report outputs
+/journal-draft-vpn-forensics/
+/report/
+/conference-style-preview.pdf
+/C-report.pdf
+/Draft review.md
+/plan.md
+/Keterangan Tugas.txt
+
+# Generated LaTeX and document build products
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+*.log
+latexmk-output.txt
+
+# Local/editor/OS metadata and AI-agent scratch artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.codex/
+.agents/
+AGENTS.local.md
+*AI-generated*
+*ai-generated*
+*codex-session*
+
+# Credentials and private key material
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+*.conf.dpapi
+id_ed25519
+id_rsa
+
+# Machine-specific storage inventories and interim operational handoff files
+/docs/storage-cleanup*.json
+/docs/linux-evidence-archive.json
+/docs/vm-pilot-handoff.md
+/scripts/vm-screen*.png
