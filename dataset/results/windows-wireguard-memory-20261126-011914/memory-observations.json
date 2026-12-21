@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-11-26T01:23:25.264954+00:00",
+  "core_sha256": "3007803805581d1008bcde7bba9add9e72e40fb96ee86a6c7203a3425b40075f",
+  "method": "Read-only exact ASCII matching in file-backed ELF PT_LOAD ranges, using known pilot strings only",
+  "pt_load_segments": 18,
+  "file_backed_segment_bytes": 6606204928,
+  "match_counts": {
+    "pilot tunnel name": 168,
+    "peer endpoint text": 24,
+    "known peer public key text": 9,
+    "known client public key text": 0
+  },
+  "limitations": [
+    "String matches may come from program, log, configuration, or cached file data.",
+    "Counts do not identify a process, live session, or private material.",
+    "This scan did not attempt key recovery or packet decryption."
+  ]
+}

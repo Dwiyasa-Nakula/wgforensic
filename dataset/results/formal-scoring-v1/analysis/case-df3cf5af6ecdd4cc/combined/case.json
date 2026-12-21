@@ -1,0 +1,424 @@
+{
+  "case_id": "case-df3cf5af6ecdd4cc",
+  "correlations": [
+    {
+      "authentication_proven": false,
+      "initiation_packet": 744,
+      "initiator_candidate_receiver_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+      "responder_candidate_receiver_public_key": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=",
+      "response_packet": 745,
+      "type": "initiation_response_observed"
+    }
+  ],
+  "created": "2026-11-11T03:06:31.028783Z",
+  "evidence": [
+    {
+      "kind": "directory",
+      "note": "Sanitized selected-source export; not a disk image.",
+      "path": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-df3cf5af6ecdd4cc\\evidence",
+      "sha256": null,
+      "size": null
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/etc/wireguard/wg0.conf",
+      "sha256": "e8974f6b6badb1da4e9e2c3426f089b9c1717d2058703b79973023ed175c8974",
+      "size": 241
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/lib/dpkg/status",
+      "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+      "size": 1618009
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/log/apt/history.log",
+      "sha256": "ec1cca747537724200d8e1c9fbaab452f63faf2dbed63040a47395bd0dc7c7ad",
+      "size": 82376
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/log/dpkg.log",
+      "sha256": "57f31390c90ee39baf28dfec6bd1320443dc3d3dffda9161486b7df8ecbe5176",
+      "size": 870910
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/log/syslog",
+      "sha256": "d51f64a9d74b26ca2cdd087879b7236b1c40c08b6ca75aa0f13710908f38056e",
+      "size": 439
+    },
+    {
+      "kind": "pcap",
+      "note": "",
+      "path": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-df3cf5af6ecdd4cc\\outer.pcap",
+      "sha256": "2d14bc0ae5ac0923a36815f643f02913b90018faff90207ff4ed0c3daec1f8d7",
+      "size": 3136306
+    }
+  ],
+  "examiner": "Forensic Analyst",
+  "findings": [
+    {
+      "category": "system",
+      "confidence": "confirmed",
+      "data": {},
+      "description": "Used to interpret naive local timestamps (apt/dpkg logs, RFC3164 syslog).",
+      "id": "F00001",
+      "level": "context",
+      "locator": null,
+      "method": "TZif parse",
+      "source": "/usr/share/zoneinfo/America/New_York",
+      "source_sha256": null,
+      "timestamp": null,
+      "timestamp_note": null,
+      "title": "Evidence timezone: America/New_York"
+    },
+    {
+      "category": "installation",
+      "confidence": "confirmed",
+      "data": {
+        "action": "Install",
+        "commandline": "apt-get install -y wireguard-tools=1.0.20210914-1ubuntu4",
+        "packages": [
+          "wireguard-tools"
+        ],
+        "raw": "wireguard-tools:amd64 (1.0.20210914-1ubuntu4)",
+        "removal": false,
+        "requested_by": "ubuntu (1000)"
+      },
+      "description": "Commandline: apt-get install -y wireguard-tools=1.0.20210914-1ubuntu4; Requested-By: ubuntu (1000)",
+      "id": "F00002",
+      "level": "presence",
+      "locator": "line 57",
+      "method": "apt history.log parser",
+      "source": "/var/log/apt/history.log",
+      "source_sha256": "ec1cca747537724200d8e1c9fbaab452f63faf2dbed63040a47395bd0dc7c7ad",
+      "timestamp": "2026-11-10T06:17:50Z",
+      "timestamp_note": "apt Start-Date (local time)",
+      "title": "apt install: wireguard-tools"
+    },
+    {
+      "category": "installation",
+      "confidence": "confirmed",
+      "data": {
+        "action": "install",
+        "new": "1.0.20210914-1ubuntu4",
+        "old": "<none>",
+        "package": "wireguard-tools:amd64"
+      },
+      "description": "2026-11-10 01:17:52 install wireguard-tools:amd64 <none> 1.0.20210914-1ubuntu4",
+      "id": "F00003",
+      "level": "presence",
+      "locator": "line 11862",
+      "method": "dpkg.log parser",
+      "source": "/var/log/dpkg.log",
+      "source_sha256": "57f31390c90ee39baf28dfec6bd1320443dc3d3dffda9161486b7df8ecbe5176",
+      "timestamp": "2026-11-10T06:17:52Z",
+      "timestamp_note": "dpkg.log (local time)",
+      "title": "dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4"
+    },
+    {
+      "category": "installation",
+      "confidence": "confirmed",
+      "data": {
+        "package": "wireguard-tools",
+        "status": "install ok installed",
+        "version": "1.0.20210914-1ubuntu4"
+      },
+      "description": "Package state at time of acquisition.",
+      "id": "F00004",
+      "level": "presence",
+      "locator": null,
+      "method": "dpkg status parser",
+      "source": "/var/lib/dpkg/status",
+      "source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+      "timestamp": null,
+      "timestamp_note": null,
+      "title": "dpkg status: wireguard-tools 1.0.20210914-1ubuntu4 (install ok installed)"
+    },
+    {
+      "category": "config",
+      "confidence": "confirmed",
+      "data": {
+        "addresses": [
+          "10.239.0.1/32"
+        ],
+        "deleted": false,
+        "dns": [],
+        "file_times": {
+          "atime": "2026-11-11T03:06:30.312127Z",
+          "crtime": "2026-11-11T03:06:05.975103Z",
+          "ctime": null,
+          "mtime": "2026-11-10T06:18:00Z"
+        },
+        "format": "wg-quick",
+        "full_tunnel": false,
+        "fwmark": null,
+        "hooks": {},
+        "listen_port": null,
+        "mtu": null,
+        "name": "wg0",
+        "peers": [
+          {
+            "allowed_ips": [
+              "10.239.0.2/32"
+            ],
+            "endpoint": "192.168.56.20:51820",
+            "line": 5,
+            "persistent_keepalive": "25",
+            "preshared_key": null,
+            "public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM="
+          }
+        ],
+        "private_key": null,
+        "public_key": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=",
+        "table": null,
+        "warnings": []
+      },
+      "description": "1 peer(s): Kh8hhUB5ID… → 192.168.56.20:51820. Addresses: 10.239.0.1/32",
+      "id": "F00005",
+      "level": "configuration",
+      "locator": null,
+      "method": "wg-quick config parser",
+      "source": "/etc/wireguard/wg0.conf",
+      "source_sha256": "e8974f6b6badb1da4e9e2c3426f089b9c1717d2058703b79973023ed175c8974",
+      "timestamp": "2026-11-10T06:18:00Z",
+      "timestamp_note": "file mtime",
+      "title": "WireGuard wg-quick configuration 'wg0'"
+    },
+    {
+      "category": "config",
+      "confidence": "confirmed",
+      "data": {
+        "atime": "2026-11-11T03:06:31.214647Z",
+        "crtime": "2026-11-11T03:06:05.974507Z",
+        "ctime": null,
+        "mtime": "2026-11-11T03:06:05.975103Z"
+      },
+      "description": "",
+      "id": "F00006",
+      "level": "presence",
+      "locator": null,
+      "method": "file inventory",
+      "source": "/etc/wireguard",
+      "source_sha256": null,
+      "timestamp": "2026-11-11T03:06:05.975103Z",
+      "timestamp_note": "directory mtime (last add/remove)",
+      "title": "/etc/wireguard directory exists"
+    },
+    {
+      "category": "log",
+      "confidence": "confirmed",
+      "data": {
+        "event": "module_loaded",
+        "identifier": "kernel",
+        "unit": null,
+        "ver": "1.0.0"
+      },
+      "description": "wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.",
+      "id": "F00007",
+      "level": "presence",
+      "locator": "line 1",
+      "method": "log classifier (journal/syslog)",
+      "source": "/var/log/syslog",
+      "source_sha256": "d51f64a9d74b26ca2cdd087879b7236b1c40c08b6ca75aa0f13710908f38056e",
+      "timestamp": "2026-11-10T06:18:06.864014Z",
+      "timestamp_note": "syslog RFC3339",
+      "title": "WireGuard kernel module 1.0.0 loaded"
+    },
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "candidate_receiver_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+        "destination_ip": "192.168.56.20",
+        "destination_port": 51820,
+        "mac1_matches_candidate_key": true,
+        "packet_bytes": 148,
+        "sender_index": 990949976,
+        "source_ip": "192.168.56.10",
+        "source_port": 54281
+      },
+      "description": "Packet observation; MAC1 or packet structure alone does not prove peer authentication.",
+      "id": "F00008",
+      "level": "handshake",
+      "locator": "packet 744",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-df3cf5af6ecdd4cc\\outer.pcap",
+      "source_sha256": "2d14bc0ae5ac0923a36815f643f02913b90018faff90207ff4ed0c3daec1f8d7",
+      "timestamp": "1970-01-01T00:04:17.543166Z",
+      "timestamp_note": "capture timestamp (UTC)",
+      "title": "WireGuard handshake initiation observed (outer 192.168.56.10:54281 -> 192.168.56.20:51820)"
+    },
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "candidate_receiver_public_key": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=",
+        "correlated_initiation_packet": 744,
+        "destination_ip": "192.168.56.10",
+        "destination_port": 54281,
+        "mac1_matches_candidate_key": true,
+        "packet_bytes": 92,
+        "receiver_index": 990949976,
+        "sender_index": 3153772290,
+        "source_ip": "192.168.56.20",
+        "source_port": 51820
+      },
+      "description": "Packet observation; MAC1 or packet structure alone does not prove peer authentication.",
+      "id": "F00009",
+      "level": "handshake",
+      "locator": "packet 745",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-df3cf5af6ecdd4cc\\outer.pcap",
+      "source_sha256": "2d14bc0ae5ac0923a36815f643f02913b90018faff90207ff4ed0c3daec1f8d7",
+      "timestamp": "1970-01-01T00:04:17.545932Z",
+      "timestamp_note": "capture timestamp (UTC)",
+      "title": "WireGuard handshake response observed (outer 192.168.56.20:51820 -> 192.168.56.10:54281)"
+    },
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "count": 4,
+        "destination_ip": "192.168.56.20",
+        "destination_port": 51820,
+        "last_timestamp": "1970-01-01T00:05:32.908267+00:00",
+        "receiver_index": 3153772290,
+        "source_ip": "192.168.56.10",
+        "source_port": 54281,
+        "udp_payload_bytes": 128
+      },
+      "description": "4 packet(s), 128 UDP payload bytes; encrypted contents are unknown.",
+      "id": "F00010",
+      "level": "context",
+      "locator": "packet 746",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-df3cf5af6ecdd4cc\\outer.pcap",
+      "source_sha256": "2d14bc0ae5ac0923a36815f643f02913b90018faff90207ff4ed0c3daec1f8d7",
+      "timestamp": "1970-01-01T00:04:17.546708Z",
+      "timestamp_note": "first capture timestamp (UTC)",
+      "title": "WireGuard keepalive packets observed (outer 192.168.56.10:54281 -> 192.168.56.20:51820)"
+    }
+  ],
+  "os_profile": "linux",
+  "peers": [
+    {
+      "allowed_ips": [],
+      "endpoint": null,
+      "has_psk": false,
+      "name": "wg0",
+      "public_key": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=",
+      "role": "interface",
+      "sources": [
+        "/etc/wireguard/wg0.conf"
+      ]
+    },
+    {
+      "allowed_ips": [
+        "10.239.0.2/32"
+      ],
+      "endpoint": "192.168.56.20:51820",
+      "has_psk": false,
+      "name": "wg0",
+      "public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+      "role": "peer",
+      "sources": [
+        "/etc/wireguard/wg0.conf"
+      ]
+    }
+  ],
+  "redacted": true,
+  "sessions": [],
+  "timeline": [
+    {
+      "confidence": "probable",
+      "description": "WireGuard handshake initiation observed (outer 192.168.56.10:54281 -> 192.168.56.20:51820)",
+      "event": "wg_initiation",
+      "finding_id": "F00008",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-df3cf5af6ecdd4cc\\outer.pcap @ packet 744",
+      "timestamp": "1970-01-01T00:04:17.543166Z",
+      "timestamp_note": "capture timestamp (UTC)"
+    },
+    {
+      "confidence": "probable",
+      "description": "WireGuard handshake response observed (outer 192.168.56.20:51820 -> 192.168.56.10:54281)",
+      "event": "wg_response",
+      "finding_id": "F00009",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-df3cf5af6ecdd4cc\\outer.pcap @ packet 745",
+      "timestamp": "1970-01-01T00:04:17.545932Z",
+      "timestamp_note": "capture timestamp (UTC)"
+    },
+    {
+      "confidence": "probable",
+      "description": "WireGuard keepalive packets observed (outer 192.168.56.10:54281 -> 192.168.56.20:51820)",
+      "event": "wg_keepalive",
+      "finding_id": "F00010",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-df3cf5af6ecdd4cc\\outer.pcap @ packet 746",
+      "timestamp": "1970-01-01T00:04:17.546708Z",
+      "timestamp_note": "first capture timestamp (UTC)"
+    },
+    {
+      "confidence": "confirmed",
+      "description": "apt install: wireguard-tools",
+      "event": "package_install",
+      "finding_id": "F00002",
+      "source": "/var/log/apt/history.log @ line 57",
+      "timestamp": "2026-11-10T06:17:50Z",
+      "timestamp_note": "apt Start-Date (local time)"
+    },
+    {
+      "confidence": "confirmed",
+      "description": "dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4",
+      "event": "dpkg_install",
+      "finding_id": "F00003",
+      "source": "/var/log/dpkg.log @ line 11862",
+      "timestamp": "2026-11-10T06:17:52Z",
+      "timestamp_note": "dpkg.log (local time)"
+    },
+    {
+      "confidence": "confirmed",
+      "description": "WireGuard wg-quick configuration 'wg0'",
+      "event": "config_file_modified",
+      "finding_id": "F00005",
+      "source": "/etc/wireguard/wg0.conf",
+      "timestamp": "2026-11-10T06:18:00Z",
+      "timestamp_note": "file mtime"
+    },
+    {
+      "confidence": "confirmed",
+      "description": "WireGuard kernel module 1.0.0 loaded",
+      "event": "module_loaded",
+      "finding_id": "F00007",
+      "source": "/var/log/syslog @ line 1",
+      "timestamp": "2026-11-10T06:18:06.864014Z",
+      "timestamp_note": "syslog RFC3339"
+    },
+    {
+      "confidence": "probable",
+      "description": "Config 'wg0' created",
+      "event": "config_file_created",
+      "finding_id": "F00005",
+      "source": "/etc/wireguard/wg0.conf",
+      "timestamp": "2026-11-11T03:06:05.975103Z",
+      "timestamp_note": "file crtime"
+    },
+    {
+      "confidence": "confirmed",
+      "description": "/etc/wireguard directory exists",
+      "event": "wireguard_dir_changed",
+      "finding_id": "F00006",
+      "source": "/etc/wireguard",
+      "timestamp": "2026-11-11T03:06:05.975103Z",
+      "timestamp_note": "directory mtime (last add/remove)"
+    }
+  ],
+  "tool_version": "0.1.0",
+  "warnings": []
+}

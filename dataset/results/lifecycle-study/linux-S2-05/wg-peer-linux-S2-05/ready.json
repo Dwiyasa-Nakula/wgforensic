@@ -1,0 +1,8 @@
+{
+  "time_utc": "2026-11-10T06:35:52.447247+00:00",
+  "bind_ip": "10.239.0.2",
+  "http_port": 18080,
+  "dns_port": 15353,
+  "workload_bytes": 1024,
+  "workload_sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"
+}

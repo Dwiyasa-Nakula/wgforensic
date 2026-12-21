@@ -1,0 +1,8 @@
+﻿{
+    "start_utc":  "2026-11-27T03:32:43.1155027Z",
+    "observed_utc":  "2026-11-27T03:32:49.8380953Z",
+    "addresses":  [
+                      "10.240.0.2"
+                  ],
+    "connected_event":  true
+}

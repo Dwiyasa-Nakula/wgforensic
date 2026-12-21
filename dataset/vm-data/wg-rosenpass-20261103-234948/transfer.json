@@ -1,0 +1,7 @@
+﻿{
+    "transferred_utc":  "2026-11-03T16:53:45.4775997Z",
+    "source":  "ubuntu@192.168.1.22:/tmp/wg-rosenpass-20261103-234948",
+    "remote_access_change":  "sudo chown -R -- ubuntu /tmp/wg-rosenpass-20261103-234948",
+    "metadata_effect":  "Remote ownership/ctime changed; contents and file modification times preserved.",
+    "verified_files":  16
+}

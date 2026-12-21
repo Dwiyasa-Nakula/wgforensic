@@ -1,0 +1,6 @@
+{
+    "observed_utc":  "2026-11-27T03:48:29.1546687Z",
+    "vm_log":  "<VBOX_VMS>/Win11-VM\\Logs\\VBox.log",
+    "state":  "00:06:28.494250 Console: Machine state changed to \u0027PoweredOff\u0027",
+    "log_sha256":  "c79a1f5aeaf4065ae5edb9097348cd7bb70ad91bc3eb80bb230fcbed0848af6d"
+}

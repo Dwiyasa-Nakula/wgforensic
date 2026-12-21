@@ -1,0 +1,12 @@
+timestamp,event,description,source,confidence,finding_id,timestamp_note
+1970-01-01T00:03:51.504346Z,wg_initiation,WireGuard handshake initiation observed (outer 192.168.56.10:57189 -> 192.168.56.20:51820),<WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-226880b8963334a0\outer.pcap @ packet 610,probable,F00008,capture timestamp (UTC)
+1970-01-01T00:03:51.509222Z,wg_response,WireGuard handshake response observed (outer 192.168.56.20:51820 -> 192.168.56.10:57189),<WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-226880b8963334a0\outer.pcap @ packet 611,probable,F00009,capture timestamp (UTC)
+1970-01-01T00:03:51.513771Z,wg_keepalive,WireGuard keepalive packets observed (outer 192.168.56.10:57189 -> 192.168.56.20:51820),<WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-226880b8963334a0\outer.pcap @ packet 612,probable,F00010,first capture timestamp (UTC)
+1970-01-01T00:03:54.585372Z,wg_transport,WireGuard transport packets observed (outer 192.168.56.10:57189 -> 192.168.56.20:51820),<WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-226880b8963334a0\outer.pcap @ packet 775,possible,F00011,first capture timestamp (UTC)
+1970-01-01T00:03:54.587023Z,wg_transport,WireGuard transport packets observed (outer 192.168.56.20:51820 -> 192.168.56.10:57189),<WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-226880b8963334a0\outer.pcap @ packet 776,possible,F00012,first capture timestamp (UTC)
+2026-11-10T08:49:26Z,package_install,apt install: wireguard-tools,/var/log/apt/history.log @ line 57,confirmed,F00002,apt Start-Date (local time)
+2026-11-10T08:49:28Z,dpkg_install,dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4,/var/log/dpkg.log @ line 11862,confirmed,F00003,dpkg.log (local time)
+2026-11-10T08:49:37Z,config_file_modified,WireGuard wg-quick configuration 'wg0',/etc/wireguard/wg0.conf,confirmed,F00005,file mtime
+2026-11-10T08:49:44.515797Z,module_loaded,WireGuard kernel module 1.0.0 loaded,/var/log/syslog @ line 1,confirmed,F00007,syslog RFC3339
+2026-11-11T03:06:07.305072Z,config_file_created,Config 'wg0' created,/etc/wireguard/wg0.conf,probable,F00005,file crtime
+2026-11-11T03:06:07.305072Z,wireguard_dir_changed,/etc/wireguard directory exists,/etc/wireguard,confirmed,F00006,directory mtime (last add/remove)

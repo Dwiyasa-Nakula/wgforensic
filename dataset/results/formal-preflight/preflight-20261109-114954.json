@@ -1,0 +1,54 @@
+﻿{
+    "created_utc":  "2026-11-09T11:49:54.1901586Z",
+    "client_vm":  "WGCleanENV",
+    "peer_vm":  "Ubuntu_24.04_VB_LinuxVMImages.COM",
+    "baseline_name":  "baseline-pre-wireguard-v2",
+    "baseline_uuid":  "23e94275-bdfb-444d-9df1-4dfe07e955db",
+    "minimum_free_gib":  30,
+    "checks":  {
+                   "baseline_record":  true,
+                   "peer_record":  true,
+                   "vbox_available":  true,
+                   "python_available":  true,
+                   "ssh_available":  true,
+                   "scp_available":  true,
+                   "host_time_synchronized":  true,
+                   "free_space":  true,
+                   "client_powered_off":  true,
+                   "peer_running":  true,
+                   "baseline_snapshot_present":  true,
+                   "peer_ssh_and_underlay":  true,
+                   "script_inventory_complete":  true
+               },
+    "details":  {
+                    "host_time_status":  [
+                                             "Leap Indicator: 0(no warning)",
+                                             "Stratum: 5 (secondary reference - syncd by (S)NTP)",
+                                             "Precision: -23 (119.209ns per tick)",
+                                             "Root Delay: 0.0318691s",
+                                             "Root Dispersion: 8.2733811s",
+                                             "ReferenceId: 0x349472BC (source IP:  52.148.114.188)",
+                                             "Last Successful Sync Time: 09/11/2026 18:01:42",
+                                             "Source: time.windows.com,0x9 ",
+                                             "Poll Interval: 10 (1024s)",
+                                             ""
+                                         ],
+                    "free_gib":  53.89,
+                    "client_vbox_exit":  0,
+                    "peer_vbox_exit":  0,
+                    "peer_ssh_exit":  0,
+                    "script_sha256":  {
+                                          "Setup-LinuxStudyClientS0.sh":  "d6e24120c1dea566b2a5c33a8c9ad4b431b79e519d6972904c3ab80d1394b9a1",
+                                          "Start-LinuxStudyClientS1.sh":  "f1b1a20a67bfd2bf89593904c32d6a8359b6e0d225b0564c1855749b060a4f0c",
+                                          "Run-LinuxStudyClientS2.sh":  "0acb129c2c9996c926b53b14f9a7865edf424dcc0fdbff4d5810804082bd81f2",
+                                          "Activate-LinuxStudyPeer.sh":  "d538deed405949cd7135f49d69c91c56b2d046d5086fa899153de0b5cca9eebb",
+                                          "Control-LinuxStudyPeerWorkload.sh":  "3f0af99268df413b5505fd95e9b745a0d8c333dff2cab2a87a5eed1217e588a0",
+                                          "peer_linux_study_workload.py":  "c27d637b567b434269eae294aa3d3b7028d7545b9b73132b4621c7483b53d24a",
+                                          "Collect-LinuxLive.sh":  "6112fe8beb8d77d0363cfcf6be0ebb95a6568a1b8289c0defca96427af39363d",
+                                          "export-ubuntu-pilot.py":  "c83f89731760baafb6faa1b4825186e34cad9e0732af0ffe266f38a418a46a89",
+                                          "measure_linux_study_clock_session.py":  "90bb834defbeb5207be008dc3d0bfdf1e15b90fc1a43c2c86436bf24495131ee"
+                                      }
+                },
+    "ready_for_first_formal_run":  true,
+    "note":  "Read-only host preflight. It does not validate in-guest logging or replace per-run clock and evidence checks."
+}

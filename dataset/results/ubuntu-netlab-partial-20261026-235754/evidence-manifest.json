@@ -1,0 +1,23 @@
+[
+  {
+    "kind": "directory",
+    "note": "Individual files read by parsers are hashed below.",
+    "path": "<WORKSPACE>/vm-data\\wg-netlab-20261026-235754\\evidence",
+    "sha256": null,
+    "size": null
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/etc/wireguard/wg-lab.conf",
+    "sha256": "6c6b657cb8603ef84b184d379376c1886998705f038a6bbba32de7e8d34fa262",
+    "size": 214
+  },
+  {
+    "kind": "pcap",
+    "note": "",
+    "path": "<WORKSPACE>/vm-data\\wg-netlab-20261026-235754\\traffic.pcap",
+    "sha256": "e5048fe66a7f0cb0f7c3112ca9a22d87e5f839f588c7a87fa5d131a96e561ff4",
+    "size": 5518
+  }
+]

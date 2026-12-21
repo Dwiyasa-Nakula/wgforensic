@@ -1,0 +1,665 @@
+{
+  "note": "Deterministic sampled mapping check, not complete byte verification.",
+  "checks": [
+    {
+      "lv_offset": 0,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 4096,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 1048576,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 675442688,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 3441479680,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 5137530880,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 6157524992,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 6532984832,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 7552827392,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 9895006208,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 10005155840,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 10183380992,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 11404914688,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 11692228608,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 11765534720,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 12551012352,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 12787130368,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 13289377792,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 13839704064,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 14304677888,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 16965931008,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 17789513728,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 19407323136,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 19493617664,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 19708174336,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 20353335296,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 20953780224,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 21189197824,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 22044794880,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 24827584512,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 25334697984,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 25755090944,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 27662217216,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 27751845888,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 28723871744,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 30202560512,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 30562086912,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 32286564352,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 33070600192,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 33289113600,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 35119898624,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 36002508800,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 36366155776,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 36506345472,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 36981047296,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 37114429440,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 37252288512,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 37557305344,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 39058354176,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 39722840064,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 41735417856,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 43213238272,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 44538175488,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 45871812608,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 46360403968,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 46632505344,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 48154845184,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 48510119936,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 51240714240,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 51735269376,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 54022275072,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 54188253184,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 56601292800,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 56697606144,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 57024720896,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 57231511552,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 59649597440,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 60640075776,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 62867881984,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 65720860672,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 66064498688,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 66544156672,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 67985432576,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 68049960960,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 68254261248,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 71044808704,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 71681122304,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 71875850240,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 74002624512,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 74172788736,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 74948460544,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 76332969984,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 76998774784,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 78298673152,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 78449176576,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 80939515904,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 81246806016,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 81431351296,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 83405062144,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 84294041600,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 84488871936,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 87217512448,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 87217844224,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 89412980736,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 89481572352,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 90465894400,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 91083104256,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 91391873024,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 92540973056,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 94221946880,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 95231811584,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 96684249088,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 99553251328,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 99691094016,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 100859301888,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 101392867328,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 101919535104,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 105146081280,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 106501251072,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 109024243712,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 110131691520,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 113435242496,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 113591422976,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 113721233408,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 114535403520,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 116281257984,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 116646739968,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 118953795584,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 120864899072,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 121498726400,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 121855815680,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 121872347136,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 124229124096,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 124388261888,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 124719169536,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 125706784768,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 126595166208,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 126698242048,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 127167905792,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 127652270080,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 128775991296,
+      "bytes": 4096,
+      "matches": true
+    },
+    {
+      "lv_offset": 130992304128,
+      "bytes": 4096,
+      "matches": true
+    }
+  ]
+}

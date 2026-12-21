@@ -1,0 +1,9 @@
+﻿{
+    "path":  "C:\\ProgramData\\Tailscale\\server-state.conf",
+    "parsed_json_container":  true,
+    "top_level_properties":  1,
+    "known_state_fields_present":  [
+
+                                   ],
+    "encrypt_state_policy":  null
+}

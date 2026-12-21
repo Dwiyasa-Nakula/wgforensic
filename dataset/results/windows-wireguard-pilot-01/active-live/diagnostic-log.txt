@@ -1,0 +1,24 @@
+﻿2026-11-23 23:41:36.301962: [TUN] [wg-winpilot-01] Starting WireGuard/1.1.1 (Windows 10.0.26300; amd64)
+2026-11-23 23:41:36.302510: [TUN] [wg-winpilot-01] Watching network interfaces
+2026-11-23 23:41:36.319338: [TUN] [wg-winpilot-01] Resolving DNS names
+2026-11-23 23:41:36.319338: [TUN] [wg-winpilot-01] Creating network adapter
+2026-11-23 23:41:37.542302: [TUN] [wg-winpilot-01] Installing driver 1.1
+2026-11-23 23:41:37.553577: [TUN] [wg-winpilot-01] Extracting driver
+2026-11-23 23:41:37.565671: [TUN] [wg-winpilot-01] Installing driver
+2026-11-23 23:41:39.060306: [TUN] [wg-winpilot-01] Creating adapter
+2026-11-23 23:41:40.670122: [TUN] [wg-winpilot-01] Using WireGuardNT/1.1
+2026-11-23 23:41:40.674140: [TUN] [wg-winpilot-01] Enabling firewall rules
+2026-11-23 23:41:40.294206: [TUN] [wg-winpilot-01] Interface created
+2026-11-23 23:41:40.708657: [TUN] [wg-winpilot-01] Dropping privileges
+2026-11-23 23:41:40.710636: [TUN] [wg-winpilot-01] Setting interface configuration
+2026-11-23 23:41:40.711329: [TUN] [wg-winpilot-01] Peer 1 created
+2026-11-23 23:41:40.737388: [TUN] [wg-winpilot-01] Monitoring MTU of default v6 routes
+2026-11-23 23:41:40.737388: [TUN] [wg-winpilot-01] Interface up
+2026-11-23 23:41:40.792946: [TUN] [wg-winpilot-01] Setting device v6 addresses
+2026-11-23 23:41:40.944255: [TUN] [wg-winpilot-01] Monitoring MTU of default v4 routes
+2026-11-23 23:41:40.974157: [TUN] [wg-winpilot-01] Setting device v4 addresses
+2026-11-23 23:41:41.104924: [TUN] [wg-winpilot-01] Startup complete
+2026-11-23 23:41:42.241642: [TUN] [wg-winpilot-01] Sending handshake initiation to peer 1 (192.168.56.105:51820)
+2026-11-23 23:41:42.251988: [TUN] [wg-winpilot-01] Receiving handshake response from peer 1 (192.168.56.105:51820)
+2026-11-23 23:41:42.251988: [TUN] [wg-winpilot-01] Keypair 1 created for peer 1
+2026-11-23 23:41:54.773568: [TUN] [wg-winpilot-01] Sending keepalive packet to peer 1 (192.168.56.105:51820)

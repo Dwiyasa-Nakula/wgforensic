@@ -1,0 +1,49 @@
+﻿{
+    "acquisition_type":  "windows_live",
+    "started_utc":  "2026-11-23T16:43:07.0295442Z",
+    "completed_utc":  "2026-11-23T16:43:09.2826485Z",
+    "memory_status":  "not_requested",
+    "memory_tool_path":  null,
+    "memory_tool_sha256":  null,
+    "files":  [
+                  {
+                      "path":  "diagnostic-log.txt",
+                      "size":  2020,
+                      "sha256":  "a5917af6feebbd1c96160e664f054f004037754fc50fa637c398febb6951d2c4"
+                  },
+                  {
+                      "path":  "interface-addresses.json",
+                      "size":  1994,
+                      "sha256":  "35f419968c113ec12880a752f3a5f80a84d9230972bdc4f0aa4ca681b65e4426"
+                  },
+                  {
+                      "path":  "os.json",
+                      "size":  200,
+                      "sha256":  "a6152f02dcb5f527c00f4e03e999185b1061bfadf0432494492fc3e36689f993"
+                  },
+                  {
+                      "path":  "routes.json",
+                      "size":  6489,
+                      "sha256":  "4fed3dae88c8aa4cc875b5fe349d0934790e376c74b0c42e72981d0b64313394"
+                  },
+                  {
+                      "path":  "services.json",
+                      "size":  349,
+                      "sha256":  "c9fa09c36d4d5c6c3a80b9105472a3106f22278f95c51291f0091db966107318"
+                  },
+                  {
+                      "path":  "eventlogs\\Application.evtx",
+                      "size":  1118208,
+                      "sha256":  "97c64612fce8555fc84bef05b56ce94a62e4e39e94fb8ea16a639515162fbd88"
+                  },
+                  {
+                      "path":  "eventlogs\\System.evtx",
+                      "size":  1118208,
+                      "sha256":  "d21bd3ad60a09026b98f984d2f15f089bc6e3e2da7053526eb9e1cd1ce8549e1"
+                  }
+              ],
+    "warnings":  [
+                     "WireGuard configuration directory not found or inaccessible."
+                 ],
+    "note":  "Live commands and physical RAM acquisition alter target state. RAM and logs may contain secrets. DPAPI configurations remain encrypted."
+}

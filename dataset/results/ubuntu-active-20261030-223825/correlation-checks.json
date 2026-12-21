@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "client_public_key_matches": true,
+    "client_peer_endpoint_matches": true,
+    "client_tunnel_ip_matches": true,
+    "server_public_key_matches": true,
+    "server_peer_endpoint_matches": true,
+    "server_tunnel_ip_matches": true,
+    "reciprocal_counters": true,
+    "latest_handshakes_agree": true,
+    "four_handshake_mac1_matches": true,
+    "latest_handshake_matches_response_second": true
+  },
+  "live_state": {
+    "client": {
+      "latest_handshake_epoch": 1793374738,
+      "received_bytes": 2080,
+      "sent_bytes": 1104
+    },
+    "server": {
+      "latest_handshake_epoch": 1793374738,
+      "received_bytes": 1104,
+      "sent_bytes": 2080
+    }
+  },
+  "note": "Public peer and timestamp correlation only; no memory decoding or session-key equality claim."
+}

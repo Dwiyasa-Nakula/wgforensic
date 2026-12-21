@@ -1,0 +1,10 @@
+﻿{
+    "started_utc":  "2026-11-29T16:04:58.9220212Z",
+    "ended_utc":  "2026-11-29T16:04:59.4912516Z",
+    "http_url":  "http://100.69.83.46:18080/workload.bin",
+    "http_response_bytes":  1024,
+    "http_payload_sha256":  "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9",
+    "dns_query":  "pilot.test",
+    "dns_server_port":  15353,
+    "dns_answer":  "100.69.83.46"
+}

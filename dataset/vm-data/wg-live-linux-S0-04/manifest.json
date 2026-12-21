@@ -1,0 +1,139 @@
+{
+  "acquisition_type": "linux_live",
+  "memory_status": "not_requested",
+  "memory_tool": null,
+  "kernel": "6.8.0-31-generic",
+  "files": [
+    {
+      "path": "acquisition-end-utc.txt",
+      "size": 21,
+      "sha256": "e0af4e55ced667604db79b61a5f1b7aa5c952f5809fbc4d6f72593b9cfc71575"
+    },
+    {
+      "path": "acquisition-start-utc.txt",
+      "size": 21,
+      "sha256": "e0af4e55ced667604db79b61a5f1b7aa5c952f5809fbc4d6f72593b9cfc71575"
+    },
+    {
+      "path": "clock-utc.txt",
+      "size": 21,
+      "sha256": "e0af4e55ced667604db79b61a5f1b7aa5c952f5809fbc4d6f72593b9cfc71575"
+    },
+    {
+      "path": "interface-addresses.json",
+      "size": 1969,
+      "sha256": "ac46ae7d4f2dfdefa34c21af6678dd94d07c025e0ad8ab9c944fec856aef3c23"
+    },
+    {
+      "path": "ip-address-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ip-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ip-route-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "journal-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "journal-wireguard.txt",
+      "size": 17,
+      "sha256": "19c4e28b2f54ea8f217db4e622b0a5c758efa7b77ce2dc0394b6d159568c0b2e"
+    },
+    {
+      "path": "network-namespaces.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "network-namespaces.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "routes.json",
+      "size": 2381,
+      "sha256": "7658dffc986af55ff19f28ed3eecdc4cfab8940db60d32ecb2c660a1219ce6aa"
+    },
+    {
+      "path": "ss-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "udp-sockets.txt",
+      "size": 936,
+      "sha256": "233b21a2590ffe62843e6163145bd017d3b412cd3f47fa43667e60d3240ea46e"
+    },
+    {
+      "path": "uname.txt",
+      "size": 125,
+      "sha256": "51bf2656f3d21710d1dc31f625120d9b187949876d004e684b1b0f814ac5f344"
+    },
+    {
+      "path": "wg-endpoints.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-endpoints.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-interfaces.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-interfaces.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-latest-handshakes.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-latest-handshakes.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-public-key.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-public-key.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-transfer.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-transfer.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wireguard-links.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "note": "Live commands and RAM capture alter target state; memory may contain secrets."
+}

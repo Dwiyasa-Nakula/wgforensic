@@ -1,0 +1,4 @@
+timestamp,event,description,source,confidence,finding_id,timestamp_note
+1970-01-01T00:04:17.543166Z,wg_initiation,WireGuard handshake initiation observed (outer 192.168.56.10:54281 -> 192.168.56.20:51820),<WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-df3cf5af6ecdd4cc\outer.pcap @ packet 744,probable,F00001,capture timestamp (UTC)
+1970-01-01T00:04:17.545932Z,wg_response,WireGuard handshake response observed (outer 192.168.56.20:51820 -> 192.168.56.10:54281),<WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-df3cf5af6ecdd4cc\outer.pcap @ packet 745,probable,F00002,capture timestamp (UTC)
+1970-01-01T00:04:17.546708Z,wg_keepalive,WireGuard keepalive packets observed (outer 192.168.56.10:54281 -> 192.168.56.20:51820),<WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-df3cf5af6ecdd4cc\outer.pcap @ packet 746,probable,F00003,first capture timestamp (UTC)

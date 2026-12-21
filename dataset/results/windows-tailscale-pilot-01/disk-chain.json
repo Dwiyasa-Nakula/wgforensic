@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-11-29T16:28:37.927302+00:00",
+  "vm_config": "<VBOX_VMS>/Win11-VM\\Win11-VM.vbox",
+  "vm_config_sha256": "5d30f5c96cc8441879b712b663929669d59a92a2e686b972810480bfaf91f9fc",
+  "machine_uuid": "f406f760-12d0-4d3d-97cd-f11d9d3334d0",
+  "snapshot_name": null,
+  "snapshot_uuid": null,
+  "snapshot_disk_controller": "SATA",
+  "metadata_only": false,
+  "chain_root_to_snapshot": [
+    {
+      "uuid": "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+      "parent_uuid": null,
+      "path": "<VBOX_VMS>/Win11-VM\\Win11-VM.vdi",
+      "bytes": 33334231040,
+      "mtime_ns": 1795400464597439800,
+      "sha256": "e906e0cf0b3736e1dfb39e92a011ae197447c005a47b386cc638217a126151a5"
+    },
+    {
+      "uuid": "300642c0-b6bc-4a9e-b4e7-80c4e8d7417d",
+      "parent_uuid": "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+      "path": "<VBOX_VMS>/Win11-VM\\Snapshots\\{300642c0-b6bc-4a9e-b4e7-80c4e8d7417d}.vdi",
+      "bytes": 34790703104,
+      "mtime_ns": 1795969553899542700,
+      "sha256": "3c6a9d0130effc77afd0cb544861df4112d434696dc12cc5a4ee081931ecbafc"
+    }
+  ],
+  "note": "The current disk attachment was measured while powered off. A named post-run snapshot was not used for this read.",
+  "acquisition_type": "current_powered_off_disk",
+  "powered_off_vm_log": "<VBOX_VMS>/Win11-VM\\Logs\\VBox.log",
+  "powered_off_vm_log_entry": "01:48:22.632403 Console: Machine state changed to 'PoweredOff'"
+}

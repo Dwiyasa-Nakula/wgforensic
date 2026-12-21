@@ -1,0 +1,22 @@
+{
+    "observed_utc":  "2026-11-27T03:42:57.7731412Z",
+    "operator_console_report":  "black screen after in-guest reboot request",
+    "recovery":  "VirtualBox powered off the current branch and started it again",
+    "previous_log":  "<VBOX_VMS>/Win11-VM\\Logs\\VBox.log.1",
+    "previous_log_sha256":  "206c3ee3cce8b6668ba473c559a602774993fa3d2d0e2babf7060d70d1d9f7ec",
+    "before_restart":  [
+                           "00:00:08.680710 Console: Machine state changed to \u0027Running\u0027",
+                           "00:01:26.282015 Console: Machine state changed to \u0027Paused\u0027",
+                           "25:03:31.965157 Console: Machine state changed to \u0027Running\u0027",
+                           "25:04:01.385588 VMMDev: vmmDevHeartbeatFlatlinedTimer: Guest seems to be unresponsive. Last heartbeat received 19 seconds ago",
+                           "25:18:17.708628 VMMDev: vmmDevHeartbeatFlatlinedTimer: Guest seems to be unresponsive. Last heartbeat received 4 seconds ago",
+                           "25:20:31.675586 Console: Machine state changed to \u0027Paused\u0027",
+                           "25:20:36.066485 Console: Machine state changed to \u0027Stopping\u0027",
+                           "25:20:36.349748 Console: Machine state changed to \u0027PoweredOff\u0027"
+                       ],
+    "new_boot_log":  "<VBOX_VMS>/Win11-VM\\Logs\\VBox.log",
+    "after_restart":  [
+                          "00:00:09.273650 Console: Machine state changed to \u0027Starting\u0027",
+                          "00:00:11.045714 Console: Machine state changed to \u0027Running\u0027"
+                      ]
+}

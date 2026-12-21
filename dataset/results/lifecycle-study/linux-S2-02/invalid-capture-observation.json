@@ -1,0 +1,12 @@
+{
+    "run_id":  "linux-S2-02",
+    "original_capture_record":  "<WORKSPACE>/results\\lifecycle-study\\linux-S2-02\\capture.json",
+    "original_capture_status":  "tracing",
+    "physical_trace_off_command":  "VBoxManage controlvm WGCleanENV nictrace2 off",
+    "physical_trace_off_exit_code":  0,
+    "first_hash_utc":  "2026-11-10T01:27:39.8674579Z",
+    "second_hash_utc":  "2026-11-10T01:27:42.9775202Z",
+    "pcap_bytes":  3173422,
+    "pcap_sha256":  "dec769db362bb87c75f9d8ca560c4eeb76b99e21a0487debb26fc1c18c55625a",
+    "note":  "The original capture.json remains unfinalized. This is an invalid formal attempt."
+}

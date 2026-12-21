@@ -1,0 +1,15 @@
+timestamp,event,description,source,confidence,finding_id,timestamp_note
+2024-04-08T16:22:11Z,binary_installed,Binary present: /usr/bin/wg,/usr/bin/wg,confirmed,F00007,file mtime
+2024-04-08T16:22:11Z,binary_installed,Binary present: /usr/bin/wg-quick,/usr/bin/wg-quick,confirmed,F00008,file mtime
+2026-10-15T04:56:29Z,package_install,apt install: wireguard-tools,/var/log/apt/history.log @ line 57,confirmed,F00002,apt Start-Date (local time)
+2026-10-15T04:56:34Z,dpkg_install,dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4,/var/log/dpkg.log @ line 11844,confirmed,F00003,dpkg.log (local time)
+2026-10-15T04:56:34.702175Z,package_files_written,dpkg file list for wireguard-tools (mtime ~ install/upgrade time),/var/lib/dpkg/info/wireguard-tools.list,probable,F00005,file mtime
+2026-10-26T16:58:08.951302Z,module_loaded,WireGuard kernel module 1.0.0 loaded,/var/log/journal/825a90c416e44700920474daac55bf6d/system.journal @ offset 0x3e57c8 seq 41580,confirmed,F00011,journal __REALTIME_TIMESTAMP (UTC)
+2026-10-26T17:01:14.535174Z,config_file_created,Config 'wg-lab' created,/tmp/wg-netlab-20261027-000106/evidence/etc/wireguard/wg-lab.conf,probable,F00006,file crtime
+2026-10-26T17:01:14.535750Z,config_file_modified,WireGuard wg-quick configuration 'wg-lab',/tmp/wg-netlab-20261027-000106/evidence/etc/wireguard/wg-lab.conf,confirmed,F00006,file mtime
+2026-10-26T17:01:15.062930Z,wg_initiation,WireGuard handshake initiation observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820),<WORKSPACE>/vm-data\disk-extract\ubuntu-offline-20261026-171338\tmp\wg-netlab-20261027-000106\traffic.pcap @ packet 3,probable,F00012,capture timestamp (UTC)
+2026-10-26T17:01:20.248644Z,wg_initiation,WireGuard handshake initiation observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820),<WORKSPACE>/vm-data\disk-extract\ubuntu-offline-20261026-171338\tmp\wg-netlab-20261027-000106\traffic.pcap @ packet 16,probable,F00013,capture timestamp (UTC)
+2026-10-26T17:01:20.251330Z,wg_response,WireGuard handshake response observed (outer 172.31.254.2:51820 -> 172.31.254.1:51821),<WORKSPACE>/vm-data\disk-extract\ubuntu-offline-20261026-171338\tmp\wg-netlab-20261027-000106\traffic.pcap @ packet 17,probable,F00014,capture timestamp (UTC)
+2026-10-26T17:01:20.251408Z,wg_keepalive,WireGuard keepalive packets observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820),<WORKSPACE>/vm-data\disk-extract\ubuntu-offline-20261026-171338\tmp\wg-netlab-20261027-000106\traffic.pcap @ packet 18,probable,F00015,first capture timestamp (UTC)
+2026-10-26T17:01:21.077713Z,wg_transport,WireGuard transport packets observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820),<WORKSPACE>/vm-data\disk-extract\ubuntu-offline-20261026-171338\tmp\wg-netlab-20261027-000106\traffic.pcap @ packet 20,possible,F00016,first capture timestamp (UTC)
+2026-10-26T17:01:21.080178Z,wg_transport,WireGuard transport packets observed (outer 172.31.254.2:51820 -> 172.31.254.1:51821),<WORKSPACE>/vm-data\disk-extract\ubuntu-offline-20261026-171338\tmp\wg-netlab-20261027-000106\traffic.pcap @ packet 21,possible,F00017,first capture timestamp (UTC)

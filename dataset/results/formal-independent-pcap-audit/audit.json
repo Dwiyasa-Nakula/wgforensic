@@ -1,0 +1,1041 @@
+{
+  "created_utc": "2026-11-11T03:49:34.292484+00:00",
+  "method": "independent TShark 4.x WireGuard dissector plus direct classic-PCAP header read",
+  "tshark_version": "TShark (Wireshark) 4.2.2 (v4.2.2-0-g404592842786).",
+  "captures": 33,
+  "matches": 33,
+  "unanchored": 33,
+  "limitations": [
+    "TShark agreement validates structural dissection against a separate implementation, not peer authentication.",
+    "Neither raw PCAP seconds nor TShark's epoch rendering establish an absolute UTC anchor for these VirtualBox captures.",
+    "This audit compares saved analyzer observations, not ground-truth accuracy."
+  ],
+  "rows": [
+    {
+      "run_id": "linux-N0-01",
+      "view": "main",
+      "case_id": "case-8569a2b98f92fe43",
+      "pcap_sha256": "213abb270fb8387fc7bf7b1cacb6364aed9731a2a26367c7c5237a891da6a378",
+      "collector_start_utc": "2026-11-09T15:59:05.8183523Z",
+      "collector_stop_utc": "2026-11-09T16:00:30.1695732Z",
+      "raw_clock": {
+        "packet_records": 4050,
+        "first_raw_seconds": 0.000193,
+        "last_raw_seconds": 251.222079,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794239945.8181589,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-N0-02",
+      "view": "main",
+      "case_id": "case-53637e90f362dc24",
+      "pcap_sha256": "de2913ac76ee8735454a86d8ee9d7141b3fa6bf27946ea71100c6f5b11cb9252",
+      "collector_start_utc": "2026-11-10T04:29:10.5267179Z",
+      "collector_stop_utc": "2026-11-10T04:30:36.5578676Z",
+      "raw_clock": {
+        "packet_records": 4087,
+        "first_raw_seconds": 0.000243,
+        "last_raw_seconds": 250.13857,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794284950.526474,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-N0-03",
+      "view": "main",
+      "case_id": "case-69e9966108b066ea",
+      "pcap_sha256": "2d8bcd39ab068dff918790aab5084dbf19a752655422f6b4089ea90a86f5ed63",
+      "collector_start_utc": "2026-11-10T04:33:53.6801101Z",
+      "collector_stop_utc": "2026-11-10T04:35:20.1145518Z",
+      "raw_clock": {
+        "packet_records": 4009,
+        "first_raw_seconds": 0.000139,
+        "last_raw_seconds": 250.107418,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794285233.679971,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-N1-01",
+      "view": "main",
+      "case_id": "case-11c5a0aa128688e0",
+      "pcap_sha256": "6380eef8969597b121359bae00234dbf089b283590bf6902238cd500778bb01f",
+      "collector_start_utc": "2026-11-09T16:15:13.6439608Z",
+      "collector_stop_utc": "2026-11-09T16:16:39.9578834Z",
+      "raw_clock": {
+        "packet_records": 4169,
+        "first_raw_seconds": 0.00037,
+        "last_raw_seconds": 249.925273,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794240913.64359,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-N1-02",
+      "view": "main",
+      "case_id": "case-629435e306373978",
+      "pcap_sha256": "bf34b51cffd14a1924b3ec31b80a770b064991958487fb2ad08103138d00f1a2",
+      "collector_start_utc": "2026-11-10T04:38:41.0342594Z",
+      "collector_stop_utc": "2026-11-10T04:40:07.4161594Z",
+      "raw_clock": {
+        "packet_records": 4186,
+        "first_raw_seconds": 0.000144,
+        "last_raw_seconds": 253.175821,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794285521.034115,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-N1-03",
+      "view": "main",
+      "case_id": "case-cd99462cddadb985",
+      "pcap_sha256": "2499bead3532a86ccb6a1698c7a90433d1a7c395e2c15c63c310a750c3373626",
+      "collector_start_utc": "2026-11-10T04:43:23.8245114Z",
+      "collector_stop_utc": "2026-11-10T04:44:49.6340451Z",
+      "raw_clock": {
+        "packet_records": 4116,
+        "first_raw_seconds": 0.000356,
+        "last_raw_seconds": 249.144313,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794285803.824155,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S0-01",
+      "view": "main",
+      "case_id": "case-3625f80605cac12a",
+      "pcap_sha256": "4a34584417118ca0414975aafa469d4135a2576b675e7d0714b4fc3945d2c138",
+      "collector_start_utc": "2026-11-09T16:27:03.9762671Z",
+      "collector_stop_utc": "2026-11-09T16:29:05.3866137Z",
+      "raw_clock": {
+        "packet_records": 4517,
+        "first_raw_seconds": 0.000135,
+        "last_raw_seconds": 285.130534,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794241623.9761322,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S0-03",
+      "view": "main",
+      "case_id": "case-96c073caef4eadcf",
+      "pcap_sha256": "d3d5ded00e2f9e11999bda8d0df1d8217f30b6ace95bcbfe6c1d87b3736bef6d",
+      "collector_start_utc": "2026-11-10T06:05:47.0834393Z",
+      "collector_stop_utc": "2026-11-10T06:08:10.1819356Z",
+      "raw_clock": {
+        "packet_records": 4409,
+        "first_raw_seconds": 0.000573,
+        "last_raw_seconds": 308.04514,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794290747.0828662,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S0-04",
+      "view": "main",
+      "case_id": "case-1399b5ce7fc069b8",
+      "pcap_sha256": "4453613d71cafb4e2991230e45d98805926b02419b246ea5ec5c706b209d2fff",
+      "collector_start_utc": "2026-11-10T06:11:23.4025107Z",
+      "collector_stop_utc": "2026-11-10T06:13:16.5427902Z",
+      "raw_clock": {
+        "packet_records": 4369,
+        "first_raw_seconds": 0.000216,
+        "last_raw_seconds": 273.438676,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794291083.402294,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S1-01",
+      "view": "main",
+      "case_id": "case-c23ae8782912c1cf",
+      "pcap_sha256": "d97596a36b524f6c589ce1a608572d6c1f4ad5db28aae052f8f026d53ce8d9dd",
+      "collector_start_utc": "2026-11-09T16:38:28.1444900Z",
+      "collector_stop_utc": "2026-11-09T16:40:47.6772855Z",
+      "raw_clock": {
+        "packet_records": 4814,
+        "first_raw_seconds": 0.000137,
+        "last_raw_seconds": 307.697727,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794242308.144353,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4
+        },
+        "saved_network_findings": 3,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 4,
+        "tshark_flow_packets": 4,
+        "saved_flow_payload_bytes": 128,
+        "tshark_flow_payload_bytes": 128,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S1-02",
+      "view": "main",
+      "case_id": "case-df3cf5af6ecdd4cc",
+      "pcap_sha256": "2d14bc0ae5ac0923a36815f643f02913b90018faff90207ff4ed0c3daec1f8d7",
+      "collector_start_utc": "2026-11-10T06:16:33.5144184Z",
+      "collector_stop_utc": "2026-11-10T06:19:28.3765815Z",
+      "raw_clock": {
+        "packet_records": 4846,
+        "first_raw_seconds": 0.000125,
+        "last_raw_seconds": 338.021785,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794291393.514293,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4
+        },
+        "saved_network_findings": 3,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 4,
+        "tshark_flow_packets": 4,
+        "saved_flow_payload_bytes": 128,
+        "tshark_flow_payload_bytes": 128,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S1-03",
+      "view": "main",
+      "case_id": "case-fb688b5af8bca818",
+      "pcap_sha256": "9f3da22dc38c814b0274d2ed32d7abc38039c9809fa67fdbba3c4824586480d4",
+      "collector_start_utc": "2026-11-10T06:22:49.5950081Z",
+      "collector_stop_utc": "2026-11-10T06:26:22.7237254Z",
+      "raw_clock": {
+        "packet_records": 4948,
+        "first_raw_seconds": 0.000207,
+        "last_raw_seconds": 377.373619,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794291769.594801,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4
+        },
+        "saved_network_findings": 3,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 4,
+        "tshark_flow_packets": 4,
+        "saved_flow_payload_bytes": 128,
+        "tshark_flow_payload_bytes": 128,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S2-03",
+      "view": "main",
+      "case_id": "case-43d89e851016afdf",
+      "pcap_sha256": "056f196eaf1f30dcba79e5e89fbd78a768d619952b6be0fcf7c458a9ea068bc9",
+      "collector_start_utc": "2026-11-10T04:22:59.8814821Z",
+      "collector_stop_utc": "2026-11-10T04:25:52.0298850Z",
+      "raw_clock": {
+        "packet_records": 5309,
+        "first_raw_seconds": 0.00013,
+        "last_raw_seconds": 335.593679,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794284579.881352,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S2-04",
+      "view": "main",
+      "case_id": "case-3be45414bb0f6e7d",
+      "pcap_sha256": "c9aad717776acd034e996a69e8027b4fc09938b9d155500ced45c3abeb15c97e",
+      "collector_start_utc": "2026-11-10T06:29:52.0289348Z",
+      "collector_stop_utc": "2026-11-10T06:31:55.8184602Z",
+      "raw_clock": {
+        "packet_records": 4807,
+        "first_raw_seconds": 0.000133,
+        "last_raw_seconds": 292.128315,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794292192.028801,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S2-05",
+      "view": "main",
+      "case_id": "case-4d292635c5509172",
+      "pcap_sha256": "a15efad69c669cacf554cfc5a24c585dfe5a66f67ce7247bf5fd3d6aa64fce8f",
+      "collector_start_utc": "2026-11-10T06:35:14.4772096Z",
+      "collector_stop_utc": "2026-11-10T06:37:12.0289212Z",
+      "raw_clock": {
+        "packet_records": 4807,
+        "first_raw_seconds": 0.0,
+        "last_raw_seconds": 279.491657,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794292514.477209,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S3-01",
+      "view": "main",
+      "case_id": "case-d40a2e03d74c4268",
+      "pcap_sha256": "523b5c293f78d82d2853819027acf576c711ec187b6653da6ba4986e33609338",
+      "collector_start_utc": "2026-11-10T06:40:29.4668787Z",
+      "collector_stop_utc": "2026-11-10T06:43:45.4841161Z",
+      "raw_clock": {
+        "packet_records": 8885,
+        "first_raw_seconds": 0.00019,
+        "last_raw_seconds": 357.142243,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794292829.466688,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S3-02",
+      "view": "main",
+      "case_id": "case-42016a3957eee3d1",
+      "pcap_sha256": "625f082d973251f235d214b3f0663cba2f2687612ec34f8d637358dc8c528ab6",
+      "collector_start_utc": "2026-11-10T06:47:11.8865864Z",
+      "collector_stop_utc": "2026-11-10T06:50:24.9101304Z",
+      "raw_clock": {
+        "packet_records": 8898,
+        "first_raw_seconds": 0.000122,
+        "last_raw_seconds": 361.563915,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794293231.8864639,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S3-03",
+      "view": "main",
+      "case_id": "case-b905fbec555f8971",
+      "pcap_sha256": "1bbca538ce2ea3ae066f07487716800157fca54545e2b65a57a14345c7aa895b",
+      "collector_start_utc": "2026-11-10T06:53:44.7136166Z",
+      "collector_stop_utc": "2026-11-10T06:56:54.8408342Z",
+      "raw_clock": {
+        "packet_records": 8908,
+        "first_raw_seconds": 0.00017,
+        "last_raw_seconds": 351.703337,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794293624.713446,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S4a-01",
+      "view": "main",
+      "case_id": "case-1257488563ec8645",
+      "pcap_sha256": "4440d53e65e22853ce9a95eabcc84cdf93a4b4bbcf61d1a28b26d70e1fdc6875",
+      "collector_start_utc": "2026-11-10T07:00:13.6388082Z",
+      "collector_stop_utc": "2026-11-10T07:06:12.0225658Z",
+      "raw_clock": {
+        "packet_records": 8905,
+        "first_raw_seconds": 9.6e-05,
+        "last_raw_seconds": 522.201979,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794294013.638712,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S4a-02",
+      "view": "main",
+      "case_id": "case-52a9275e4436b375",
+      "pcap_sha256": "0d865ead3f4b0b4b5fac535414ccdfb564aa1adba46fa80ec34de6ee23413a74",
+      "collector_start_utc": "2026-11-10T07:09:34.8463019Z",
+      "collector_stop_utc": "2026-11-10T07:15:33.0081714Z",
+      "raw_clock": {
+        "packet_records": 8874,
+        "first_raw_seconds": 0.000138,
+        "last_raw_seconds": 522.920073,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794294574.846163,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S4a-03",
+      "view": "main",
+      "case_id": "case-eb87b39f5c3d4028",
+      "pcap_sha256": "072158b32dd1dfe4678dc71c91379e2ec2c4c71099bf76e9253ada422dd62ef0",
+      "collector_start_utc": "2026-11-10T07:18:46.8204964Z",
+      "collector_stop_utc": "2026-11-10T07:24:42.1029946Z",
+      "raw_clock": {
+        "packet_records": 8877,
+        "first_raw_seconds": 0.000107,
+        "last_raw_seconds": 513.727086,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794295126.820389,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S4b-02",
+      "view": "main",
+      "case_id": "case-226880b8963334a0",
+      "pcap_sha256": "9d51f9386023bc52a5a7fc740673fd24a7ac40252eded90aa58123b43dd1b1b7",
+      "collector_start_utc": "2026-11-10T08:48:38.8836363Z",
+      "collector_stop_utc": "2026-11-10T08:51:15.2647475Z",
+      "raw_clock": {
+        "packet_records": 4841,
+        "first_raw_seconds": 0.000125,
+        "last_raw_seconds": 311.409533,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794300518.883511,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S4b-02",
+      "view": "post",
+      "case_id": "case-1263bd8b7606e96d",
+      "pcap_sha256": "99f30b8c6a8bd4b084befbf9d5ac0212a62fdb859604cc80591cca543e124e28",
+      "collector_start_utc": "2026-11-10T08:51:26.4120497Z",
+      "collector_stop_utc": "2026-11-10T08:55:25.3135958Z",
+      "raw_clock": {
+        "packet_records": 4102,
+        "first_raw_seconds": 0.000125,
+        "last_raw_seconds": 244.254515,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794300686.4119241,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S4b-03",
+      "view": "main",
+      "case_id": "case-918774512d0d9ad0",
+      "pcap_sha256": "35c8e09fd683adbf0fcaea25ff5f04fc4b392d99817a9edf010415b95fe9312d",
+      "collector_start_utc": "2026-11-10T08:58:42.8503564Z",
+      "collector_stop_utc": "2026-11-10T09:00:46.6259772Z",
+      "raw_clock": {
+        "packet_records": 4752,
+        "first_raw_seconds": 9e-05,
+        "last_raw_seconds": 276.863627,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794301122.8502662,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S4b-03",
+      "view": "post",
+      "case_id": "case-9f4552028e37f8af",
+      "pcap_sha256": "706f33098052a251462c62259bc835e8a748e8fbc98073ea30f18e29f8212ba7",
+      "collector_start_utc": "2026-11-10T09:00:56.7075041Z",
+      "collector_stop_utc": "2026-11-10T09:04:57.8437769Z",
+      "raw_clock": {
+        "packet_records": 4113,
+        "first_raw_seconds": 9.8e-05,
+        "last_raw_seconds": 245.431183,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794301256.707406,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S4b-04",
+      "view": "main",
+      "case_id": "case-3b7616fecacfb743",
+      "pcap_sha256": "91f54c789025d6b54219e10346cedcdc544c8dd4d267fb20660e0c320495a6df",
+      "collector_start_utc": "2026-11-10T09:08:23.2659845Z",
+      "collector_stop_utc": "2026-11-10T09:12:47.1729183Z",
+      "raw_clock": {
+        "packet_records": 4892,
+        "first_raw_seconds": 0.000483,
+        "last_raw_seconds": 420.378995,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794301703.265501,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 5,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 19,
+        "tshark_flow_packets": 19,
+        "saved_flow_payload_bytes": 2768,
+        "tshark_flow_payload_bytes": 2768,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S4b-04",
+      "view": "post",
+      "case_id": "case-de507275ebf18bc0",
+      "pcap_sha256": "bcb688140faae692bf0b931d17c8bc892ecaaa5b870a394ec928ca1fab44b402",
+      "collector_start_utc": "2026-11-10T09:13:06.2502046Z",
+      "collector_stop_utc": "2026-11-10T09:17:09.5626711Z",
+      "raw_clock": {
+        "packet_records": 4137,
+        "first_raw_seconds": 0.000107,
+        "last_raw_seconds": 254.758177,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794301986.250097,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {},
+        "saved_network_findings": 0,
+        "saved_handshake_findings": 0,
+        "saved_flow_packets": 0,
+        "tshark_flow_packets": 0,
+        "saved_flow_payload_bytes": 0,
+        "tshark_flow_payload_bytes": 0,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S5a-01",
+      "view": "main",
+      "case_id": "case-a962ba02d57c1050",
+      "pcap_sha256": "5bfdbe39c7ef04ea02380090d96e9c5dc52a5f02191b44013addb5038aaacf9e",
+      "collector_start_utc": "2026-11-10T09:20:25.2787352Z",
+      "collector_stop_utc": "2026-11-10T09:23:33.4270407Z",
+      "raw_clock": {
+        "packet_records": 8856,
+        "first_raw_seconds": 0.000107,
+        "last_raw_seconds": 348.902539,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794302425.2786279,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S5a-02",
+      "view": "main",
+      "case_id": "case-f75bb570f4f6b70c",
+      "pcap_sha256": "5aedb8f1bb0f26e290818cd2fc6326bfeb8358d4765c9e4cc9573dbcfbcd189c",
+      "collector_start_utc": "2026-11-10T09:26:48.4753355Z",
+      "collector_stop_utc": "2026-11-10T09:29:57.7224549Z",
+      "raw_clock": {
+        "packet_records": 8919,
+        "first_raw_seconds": 0.000317,
+        "last_raw_seconds": 349.004334,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794302808.4750178,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S5a-03",
+      "view": "main",
+      "case_id": "case-093d714f4d5802c9",
+      "pcap_sha256": "92ccb61c8c5d7d3866a14621d7ec797cd18cc30ab7e8c3db92eacedf262d6db9",
+      "collector_start_utc": "2026-11-10T09:33:13.0710196Z",
+      "collector_stop_utc": "2026-11-10T09:36:23.4081784Z",
+      "raw_clock": {
+        "packet_records": 8933,
+        "first_raw_seconds": 9.2e-05,
+        "last_raw_seconds": 349.003767,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794303193.070927,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S5b-01",
+      "view": "main",
+      "case_id": "case-c92da0141b8df5c8",
+      "pcap_sha256": "c48d50b7a26811a3c9a398718924f1a61e3a0058e35f9a0cfa9432fcb30ae0ca",
+      "collector_start_utc": "2026-11-10T09:39:42.2882579Z",
+      "collector_stop_utc": "2026-11-10T09:43:05.8468001Z",
+      "raw_clock": {
+        "packet_records": 8994,
+        "first_raw_seconds": 9.5e-05,
+        "last_raw_seconds": 365.097155,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794303582.288162,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S5b-02",
+      "view": "main",
+      "case_id": "case-c21b1d992d392a66",
+      "pcap_sha256": "f0ef5c53fc6085f053218a9ad2d7f1334d26565aa9bfad82107bb07dd80a1aea",
+      "collector_start_utc": "2026-11-10T09:46:22.7227980Z",
+      "collector_stop_utc": "2026-11-10T09:49:52.4619787Z",
+      "raw_clock": {
+        "packet_records": 8975,
+        "first_raw_seconds": 0.000104,
+        "last_raw_seconds": 368.771012,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794303982.7226942,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 14
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 18,
+        "tshark_flow_packets": 18,
+        "saved_flow_payload_bytes": 2736,
+        "tshark_flow_payload_bytes": 2736,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    },
+    {
+      "run_id": "linux-S5b-03",
+      "view": "main",
+      "case_id": "case-c0698d4df37d69c7",
+      "pcap_sha256": "210e50e7d3fe2a0561eca8901e51db6f4872b61d45aae49af4d2efa9e5a81868",
+      "collector_start_utc": "2026-11-10T09:53:07.2777865Z",
+      "collector_stop_utc": "2026-11-10T09:56:31.4810730Z",
+      "raw_clock": {
+        "packet_records": 9022,
+        "first_raw_seconds": 0.000149,
+        "last_raw_seconds": 363.779147,
+        "fraction_scale": 1000000
+      },
+      "first_raw_vs_collector_start_seconds": -1794304387.277637,
+      "absolute_utc_anchored": false,
+      "clock_interpretation": "raw PCAP seconds; origin unverified",
+      "independent_tshark": {
+        "tshark_counts": {
+          "initiation": 1,
+          "response": 1,
+          "keepalive": 4,
+          "transport": 15
+        },
+        "saved_network_findings": 5,
+        "saved_handshake_findings": 2,
+        "saved_flow_packets": 19,
+        "tshark_flow_packets": 19,
+        "saved_flow_payload_bytes": 2832,
+        "tshark_flow_payload_bytes": 2832,
+        "errors": [],
+        "matches_saved_case": true
+      }
+    }
+  ]
+}

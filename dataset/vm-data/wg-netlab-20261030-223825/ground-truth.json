@@ -1,0 +1,74 @@
+{
+  "run_id": "cb2ac5d7",
+  "created_utc": "2026-10-30T15:38:33.515928+00:00",
+  "status": "complete",
+  "scenario": [
+    "S1-pilot",
+    "S2-pilot"
+  ],
+  "topology": {
+    "client_namespace": "wf-c-cb2ac5d7",
+    "server_namespace": "wf-s-cb2ac5d7",
+    "outer_client": "172.31.254.1",
+    "outer_server": "172.31.254.2",
+    "inner_client": "10.239.0.1",
+    "inner_server": "10.239.0.2"
+  },
+  "events": [
+    {
+      "event": "tunnel_interfaces_up",
+      "time_utc": "2026-10-30T15:38:33.952294+00:00"
+    },
+    {
+      "event": "handshake_confirmed_by_both_endpoints",
+      "time_utc": "2026-10-30T15:38:33.968993+00:00",
+      "client_unix_seconds": 1793374713,
+      "server_unix_seconds": 1793374713
+    },
+    {
+      "event": "http_file_request_started",
+      "time_utc": "2026-10-30T15:38:34.183929+00:00",
+      "url": "http://10.239.0.2:18080/workload.bin"
+    },
+    {
+      "event": "http_file_transfer_completed",
+      "time_utc": "2026-10-30T15:38:34.358442+00:00",
+      "bytes": 1024,
+      "sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"
+    },
+    {
+      "event": "dns_query_started",
+      "time_utc": "2026-10-30T15:38:34.358468+00:00",
+      "query_name": "pilot.test"
+    },
+    {
+      "event": "dns_response_received",
+      "time_utc": "2026-10-30T15:38:34.484182+00:00",
+      "query": "pilot.test",
+      "answer": "10.239.0.2",
+      "response_bytes": 44
+    },
+    {
+      "event": "pilot_traffic_complete",
+      "time_utc": "2026-10-30T15:38:34.714380+00:00"
+    },
+    {
+      "event": "memory_capture_window_open",
+      "time_utc": "2026-10-30T15:38:34.714395+00:00",
+      "hold_seconds": 300
+    },
+    {
+      "event": "memory_capture_window_closed",
+      "time_utc": "2026-10-30T15:43:34.715150+00:00"
+    }
+  ],
+  "limitations": [
+    "Ephemeral namespaces: no disk-image or lifecycle-persistence result"
+  ],
+  "client_public_key": "iMeMrJK7nS7cWbo+mjri9qAekkVjqYnJqTKd64CGqVE=",
+  "server_public_key": "YE7xHykZWrEuPyiMUfgFnjoA7jJqX4KgFjQZG2rw+l0=",
+  "client_transfer": "YE7xHykZWrEuPyiMUfgFnjoA7jJqX4KgFjQZG2rw+l0=\t1900\t980",
+  "server_transfer": "iMeMrJK7nS7cWbo+mjri9qAekkVjqYnJqTKd64CGqVE=\t980\t1900",
+  "capture_sha256": "0669763afa6cce06a5cf86bdab0dadd2a4b1100a31f35aef3f89ccc92e537329",
+  "capture_size": 6760
+}

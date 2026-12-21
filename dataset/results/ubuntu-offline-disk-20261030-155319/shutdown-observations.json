@@ -1,0 +1,24 @@
+{
+  "source": "/var/log/journal/825a90c416e44700920474daac55bf6d/system.journal",
+  "raw_header_state": 1,
+  "entries_read": 1965,
+  "first_utc": "2026-10-30T15:17:49.801481+00:00",
+  "last_utc": "2026-10-30T15:52:56.360444+00:00",
+  "compressed_objects_skipped": 2,
+  "shutdown_candidates": [
+    {
+      "time_utc": "2026-10-30T15:52:56.184940+00:00",
+      "message": "The system will power off now!",
+      "identifier": "systemd-logind",
+      "boot_id": "ba1710e2abfd468e9491b0bd553d74ff",
+      "entry_offset": 5070072
+    },
+    {
+      "time_utc": "2026-10-30T15:52:56.293228+00:00",
+      "message": "System is powering down.",
+      "identifier": "systemd-logind",
+      "boot_id": "ba1710e2abfd468e9491b0bd553d74ff",
+      "entry_offset": 5071056
+    }
+  ]
+}

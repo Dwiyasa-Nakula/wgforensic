@@ -1,0 +1,52 @@
+test_rejects_truncated_load_segment (test_memory_scan.MemoryScan.test_rejects_truncated_load_segment) ... ok
+test_validates_adjacent_keys_and_omits_secrets_from_result (test_memory_scan.MemoryScan.test_validates_adjacent_keys_and_omits_secrets_from_result) ... ok
+test_dns_query_and_independent_server_log (test_netlab.NetworkLabProtocol.test_dns_query_and_independent_server_log) ... ok
+test_both_exchanges_and_installed_keys_are_required (test_rosenpass_pilot.HybridGate.test_both_exchanges_and_installed_keys_are_required) ... ok
+test_output_files_alone_do_not_prove_wireguard_installation (test_rosenpass_pilot.HybridGate.test_output_files_alone_do_not_prove_wireguard_installation) ... ok
+test_partial_key_write_cannot_pass (test_rosenpass_pilot.HybridGate.test_partial_key_write_cannot_pass) ... ok
+test_stale_notification_invalidates_equal_keys (test_rosenpass_pilot.HybridGate.test_stale_notification_invalidates_equal_keys) ... ok
+test_actual_release_list_selects_native_archive_not_oci (test_rosenpass_pilot.ReleaseSelection.test_actual_release_list_selects_native_archive_not_oci) ... ok
+test_missing_native_asset_does_not_fall_back_to_container (test_rosenpass_pilot.ReleaseSelection.test_missing_native_asset_does_not_fall_back_to_container) ... ok
+test_archived_journal_is_not_classified_as_dirty (test_workflow.CoreWorkflow.test_archived_journal_is_not_classified_as_dirty) ... ok
+test_directory_reads_long_windows_evidence_paths (test_workflow.CoreWorkflow.test_directory_reads_long_windows_evidence_paths) ... ok
+test_end_to_end_observations_and_redaction (test_workflow.CoreWorkflow.test_end_to_end_observations_and_redaction) ... ok
+test_extracted_directory_rejects_external_symlink (test_workflow.CoreWorkflow.test_extracted_directory_rejects_external_symlink) ... skipped 'symlink creation requires privileges'
+test_extracted_directory_rejects_parent_traversal_and_oversize (test_workflow.CoreWorkflow.test_extracted_directory_rejects_parent_traversal_and_oversize) ... ok
+test_finding_serializes_evidence_timezone_without_deepcopy (test_workflow.CoreWorkflow.test_finding_serializes_evidence_timezone_without_deepcopy) ... ok
+test_generic_shutdown_log_is_not_wireguard_activation (test_workflow.CoreWorkflow.test_generic_shutdown_log_is_not_wireguard_activation) ... ok
+test_pcapng_packet_and_invalid_capture (test_workflow.CoreWorkflow.test_pcapng_packet_and_invalid_capture) ... ok
+test_rfc7748_x25519_public_key_vector (test_workflow.CoreWorkflow.test_rfc7748_x25519_public_key_vector) ... ok
+test_sanitized_config_can_retain_public_identity (test_workflow.CoreWorkflow.test_sanitized_config_can_retain_public_identity) ... ok
+test_vm_export_redacts_config_before_analysis (test_workflow.CoreWorkflow.test_vm_export_redacts_config_before_analysis) ... ok
+test_windows_bundle_reports_services_addresses_and_encrypted_config (test_workflow.CoreWorkflow.test_windows_bundle_reports_services_addresses_and_encrypted_config) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.109s
+
+OK (skipped=1)
+Validated static private keys: 2/2 roles
+Redacted analysis: <LOCAL_TEMP>/tmpt_cbi4kb\scan.json
+Case case-001: 9 finding(s), 1 warning(s)
+<LOCAL_TEMP>/tmp401zd2bu\reports\case.json
+<LOCAL_TEMP>/tmp401zd2bu\reports\timeline.csv
+<LOCAL_TEMP>/tmp401zd2bu\reports\evidence-manifest.json
+<LOCAL_TEMP>/tmp401zd2bu\reports\report.html
+<LOCAL_TEMP>/tmp401zd2bu\reports\report.pdf
+<LOCAL_TEMP>/tmp401zd2bu\reports\report.pdf
+<LOCAL_TEMP>/tmp401zd2bu\reports\case.json
+<LOCAL_TEMP>/tmp401zd2bu\reports\timeline.csv
+<LOCAL_TEMP>/tmp401zd2bu\reports\evidence-manifest.json
+<LOCAL_TEMP>/tmp401zd2bu\reports\report.html
+<LOCAL_TEMP>/tmp401zd2bu\reports\report.pdf
+Case case-001: 4 finding(s), 1 warning(s)
+<LOCAL_TEMP>/tmpnej_9wo7\report\case.json
+<LOCAL_TEMP>/tmpnej_9wo7\report\timeline.csv
+<LOCAL_TEMP>/tmpnej_9wo7\report\evidence-manifest.json
+<LOCAL_TEMP>/tmpnej_9wo7\report\report.html
+<LOCAL_TEMP>/tmpnej_9wo7\report\report.pdf
+Case windows-case-001: 5 finding(s), 0 warning(s)
+<LOCAL_TEMP>/tmpb4comv44\report\case.json
+<LOCAL_TEMP>/tmpb4comv44\report\timeline.csv
+<LOCAL_TEMP>/tmpb4comv44\report\evidence-manifest.json
+<LOCAL_TEMP>/tmpb4comv44\report\report.html
+<LOCAL_TEMP>/tmpb4comv44\report\report.pdf

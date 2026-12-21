@@ -1,0 +1,6 @@
+﻿
+Broadcast message from root@ubuntu2204 on pts/1 (Tue 2026-11-10 02:02:11 EST):
+
+The system will reboot now!
+
+Connection to 192.168.56.10 closed.

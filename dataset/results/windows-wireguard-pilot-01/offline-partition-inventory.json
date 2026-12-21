@@ -1,0 +1,68 @@
+{
+  "created_utc": "2026-11-23T17:28:10.229738+00:00",
+  "snapshot_uuid": "662fe203-3aaf-46e7-a3e8-8e9486a36bf2",
+  "disk_chain_manifest_sha256": "7a29e416513f0b6e950105fd46898b7d8c8a5fe18d80ece186abca193687b598",
+  "method": "Read-only VDI block overlay, primary GPT header/table CRC verification, and partition start-sector examination.",
+  "logical_disk_bytes": 85899345920,
+  "logical_sector_bytes": 512,
+  "primary_gpt_header_crc_valid": true,
+  "primary_gpt_entry_array_crc_valid": true,
+  "partitions": [
+    {
+      "number": 1,
+      "gpt_name": "Basic data partition",
+      "type_guid": "de94bba4-06d1-4d40-a16a-bfd50179d6ac",
+      "partition_guid": "b9589fdf-3531-4236-a9e8-4230d7d68747",
+      "offset_bytes": 1048576,
+      "size_bytes": 314572800,
+      "boot_sector_oem_hex": "4e54465320202020",
+      "boot_sector_sha256": "6a856d39e68e04d593cab6220afb0f6f8b3cba2dbf0ee1e23bf5c17f516416d4",
+      "observed_signature": "NTFS"
+    },
+    {
+      "number": 2,
+      "gpt_name": "EFI system partition",
+      "type_guid": "c12a7328-f81f-11d2-ba4b-00a0c93ec93b",
+      "partition_guid": "f701a550-3d87-4c25-93ab-1ab95abc4419",
+      "offset_bytes": 315621376,
+      "size_bytes": 104857600,
+      "boot_sector_oem_hex": "4d53444f53352e30",
+      "boot_sector_sha256": "fd06b9fc01321d4f1348ead3a095b0cdb7eeec263a6ed4f0ba647ca7cc36620a",
+      "observed_signature": "FAT boot-sector OEM identifier"
+    },
+    {
+      "number": 3,
+      "gpt_name": "Microsoft reserved partition",
+      "type_guid": "e3c9e316-0b5c-4db8-817d-f92df00215ae",
+      "partition_guid": "b74424ce-183f-4b27-99c1-55cdaca95549",
+      "offset_bytes": 420478976,
+      "size_bytes": 134217728,
+      "boot_sector_oem_hex": "0000000000000000",
+      "boot_sector_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+      "observed_signature": null
+    },
+    {
+      "number": 4,
+      "gpt_name": "Basic data partition",
+      "type_guid": "ebd0a0a2-b9e5-4433-87c0-68b6b72699c7",
+      "partition_guid": "e3db5d88-df4a-491a-9db7-521e413c4473",
+      "offset_bytes": 554696704,
+      "size_bytes": 84398833664,
+      "boot_sector_oem_hex": "2d4656452d46532d",
+      "boot_sector_sha256": "1017199945227c05c1b9eaf4ef73964b96743855b263a5e8233dc8fc953e3cc7",
+      "observed_signature": "BitLocker (FVE)"
+    },
+    {
+      "number": 5,
+      "gpt_name": "",
+      "type_guid": "de94bba4-06d1-4d40-a16a-bfd50179d6ac",
+      "partition_guid": "cde73c37-a3b6-4053-8bb9-f1a431563cdd",
+      "offset_bytes": 84953530368,
+      "size_bytes": 943718400,
+      "boot_sector_oem_hex": "4e54465320202020",
+      "boot_sector_sha256": "e536c1a14e8962c32b698fb1f9b6b07cdbde7fcc6b0f9dfa99603a914b464fdd",
+      "observed_signature": "NTFS"
+    }
+  ],
+  "windows_artifact_status": "The large Microsoft basic-data partition has a BitLocker FVE signature. Its filesystem was not unlocked or examined."
+}

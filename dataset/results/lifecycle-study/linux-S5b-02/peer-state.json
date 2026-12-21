@@ -1,0 +1,12 @@
+{
+  "time_utc": "2026-11-10T09:48:13.452932+00:00",
+  "role": "wireguard_peer",
+  "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+  "interfaces": "wg0",
+  "endpoints": "ABLTdu5ugYANHUHNA2slv+NXORrlNhl8Nsc0VpfNKmI=\t192.168.56.10:58955",
+  "latest_handshakes": "ABLTdu5ugYANHUHNA2slv+NXORrlNhl8Nsc0VpfNKmI=\t1794304027",
+  "transfer": "ABLTdu5ugYANHUHNA2slv+NXORrlNhl8Nsc0VpfNKmI=\t1124\t1852",
+  "hostonly_interface": "enp0s9",
+  "hostonly_ip": "192.168.56.20",
+  "tunnel_ip": "10.239.0.2"
+}

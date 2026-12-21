@@ -1,0 +1,21 @@
+﻿{
+    "utc":  "2026-11-27T03:32:42.2938806Z",
+    "mode":  "OpenVPN Connect service daemon",
+    "profile_name":  "windows-openvpn-pilot-01",
+    "profile_path":  "C:\\ProgramData\\OpenVpnForensicsPilot-01\\windows-openvpn-pilot-01.ovpn",
+    "profile_sha256":  "CCFD9D24693927C9F4C5C2EEBB83C2D1289226C5E8CC7697EE055546F43FC444",
+    "profile_bytes":  2471,
+    "settings_path":  "C:\\Program Files\\OpenVPN Connect\\ovpnconnector.cfg",
+    "settings_sha256":  "A9211A71DD32F117A336A87A30457BEA460B49432CEFF5FF5E37194887EECC87",
+    "log_path":  "C:\\ProgramData\\OpenVpnForensicsPilot-01\\ovpnconnector.log",
+    "udp_requested":  true,
+    "dco_requested":  false,
+    "security_level":  "preferred",
+    "service":  {
+                    "Name":  "OVPNConnectorService",
+                    "State":  "Stopped",
+                    "StartMode":  "Auto",
+                    "StartName":  "LocalSystem",
+                    "PathName":  "\"C:\\Program Files\\OpenVPN Connect\\ovpnconnector.exe\" run"
+                }
+}

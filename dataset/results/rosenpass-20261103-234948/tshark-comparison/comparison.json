@@ -1,0 +1,81 @@
+{
+  "tshark_version": "TShark (Wireshark) 4.2.2 (v4.2.2-0-g404592842786).",
+  "command": [
+    "C:\\Program Files\\Wireshark\\tshark.exe",
+    "-n",
+    "-2",
+    "-r",
+    "vm-data\\wg-rosenpass-20261103-234948\\traffic.pcap",
+    "-d",
+    "udp.port==51820,wg",
+    "-d",
+    "udp.port==51821,wg",
+    "-Y",
+    "wg",
+    "-T",
+    "fields",
+    "-E",
+    "header=y",
+    "-e",
+    "frame.number",
+    "-e",
+    "frame.time_epoch",
+    "-e",
+    "ip.src",
+    "-e",
+    "udp.srcport",
+    "-e",
+    "ip.dst",
+    "-e",
+    "udp.dstport",
+    "-e",
+    "udp.length",
+    "-e",
+    "wg.type",
+    "-e",
+    "wg.sender",
+    "-e",
+    "wg.receiver",
+    "-e",
+    "wg.mac1"
+  ],
+  "pcap_sha256": "87b77e2fe0c37b64c0c1f86d3bdad0637d98cfea96944a0ce545c7b71314e49c",
+  "counts": {
+    "initiation": 1,
+    "response": 1,
+    "keepalive": 2,
+    "transport": 13
+  },
+  "checks": {
+    "all_handshake_fields_match": true,
+    "same_handshake_count": true,
+    "same_transport_and_keepalive_flows": true,
+    "capture_hash_unchanged": true
+  },
+  "handshake_comparisons": [
+    {
+      "case_finding": "F00003",
+      "frame": 15,
+      "checks": {
+        "frame_present": true,
+        "direction_and_ports": true,
+        "message_type": true,
+        "sender_index": true,
+        "timestamp_within_1_microsecond": true
+      }
+    },
+    {
+      "case_finding": "F00004",
+      "frame": 16,
+      "checks": {
+        "frame_present": true,
+        "direction_and_ports": true,
+        "message_type": true,
+        "sender_index": true,
+        "receiver_index": true,
+        "timestamp_within_1_microsecond": true
+      }
+    }
+  ],
+  "scope": "Lab UDP ports 51820/51821 are explicitly decoded as WireGuard. Dissector agreement does not prove authentication or validate MAC1 computation."
+}

@@ -1,0 +1,8 @@
+﻿[
+    {
+        "utc":  "2026-11-27T10:37:48.8541311Z",
+        "id":  7045,
+        "record_id":  866,
+        "message":  "A service was installed in the system.\r\n\r\nService Name:  Tailscale\r\nService File Name:  \"C:\\Program Files\\Tailscale\\tailscaled.exe\"\r\nService Type:  user mode service\r\nService Start Type:  auto start\r\nService Account:  LocalSystem"
+    }
+]

@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "installed_manifest_verified": true,
+    "active_manifest_verified": true,
+    "stopped_manifest_verified": true,
+    "service_lifecycle": true,
+    "active_has_u24_direct_endpoint": true,
+    "adapter_and_address_removed_on_stop": true,
+    "stop_observation_ge_60s": true,
+    "peer_received_four_requests_from_windows": true,
+    "active_http_dns_matches_peer": true,
+    "active_before_direct_probe": true,
+    "active_after_direct_probe": true,
+    "hostonly_http_dns_matches_peer": true,
+    "hostonly_before_direct_probe": true,
+    "hostonly_after_direct_probe": true,
+    "peer-capture.sha256_matches": true,
+    "peer-witness/manifest.sha256_matches": true,
+    "both_http_and_dns_visible_in_inner_pcap": true,
+    "type4_headers_seen_during_repeat_on_hostonly": true,
+    "kernel_capture_drops_zero": true
+  },
+  "passed": 19,
+  "total": 19
+}

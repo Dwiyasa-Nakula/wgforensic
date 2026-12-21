@@ -1,0 +1,131 @@
+{
+  "case_id": "case-c23ae8782912c1cf",
+  "correlations": [
+    {
+      "authentication_proven": false,
+      "initiation_packet": 691,
+      "initiator_candidate_receiver_public_key": null,
+      "responder_candidate_receiver_public_key": null,
+      "response_packet": 692,
+      "type": "initiation_response_observed"
+    }
+  ],
+  "created": "2026-11-11T03:06:29.154293Z",
+  "evidence": [
+    {
+      "kind": "pcap",
+      "note": "",
+      "path": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c23ae8782912c1cf\\outer.pcap",
+      "sha256": "d97596a36b524f6c589ce1a608572d6c1f4ad5db28aae052f8f026d53ce8d9dd",
+      "size": 3141381
+    }
+  ],
+  "examiner": "Forensic Analyst",
+  "findings": [
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "destination_ip": "192.168.56.20",
+        "destination_port": 51820,
+        "packet_bytes": 148,
+        "sender_index": 390390175,
+        "source_ip": "192.168.56.10",
+        "source_port": 44213
+      },
+      "description": "Packet observation; MAC1 or packet structure alone does not prove peer authentication.",
+      "id": "F00001",
+      "level": "handshake",
+      "locator": "packet 691",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c23ae8782912c1cf\\outer.pcap",
+      "source_sha256": "d97596a36b524f6c589ce1a608572d6c1f4ad5db28aae052f8f026d53ce8d9dd",
+      "timestamp": "1970-01-01T00:03:50.933125Z",
+      "timestamp_note": "capture timestamp (UTC)",
+      "title": "WireGuard handshake initiation observed (outer 192.168.56.10:44213 -> 192.168.56.20:51820)"
+    },
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "correlated_initiation_packet": 691,
+        "destination_ip": "192.168.56.10",
+        "destination_port": 44213,
+        "packet_bytes": 92,
+        "receiver_index": 390390175,
+        "sender_index": 2202576723,
+        "source_ip": "192.168.56.20",
+        "source_port": 51820
+      },
+      "description": "Packet observation; MAC1 or packet structure alone does not prove peer authentication.",
+      "id": "F00002",
+      "level": "handshake",
+      "locator": "packet 692",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c23ae8782912c1cf\\outer.pcap",
+      "source_sha256": "d97596a36b524f6c589ce1a608572d6c1f4ad5db28aae052f8f026d53ce8d9dd",
+      "timestamp": "1970-01-01T00:03:50.934826Z",
+      "timestamp_note": "capture timestamp (UTC)",
+      "title": "WireGuard handshake response observed (outer 192.168.56.20:51820 -> 192.168.56.10:44213)"
+    },
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "count": 4,
+        "destination_ip": "192.168.56.20",
+        "destination_port": 51820,
+        "last_timestamp": "1970-01-01T00:05:06.299704+00:00",
+        "receiver_index": 2202576723,
+        "source_ip": "192.168.56.10",
+        "source_port": 44213,
+        "udp_payload_bytes": 128
+      },
+      "description": "4 packet(s), 128 UDP payload bytes; encrypted contents are unknown.",
+      "id": "F00003",
+      "level": "context",
+      "locator": "packet 693",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c23ae8782912c1cf\\outer.pcap",
+      "source_sha256": "d97596a36b524f6c589ce1a608572d6c1f4ad5db28aae052f8f026d53ce8d9dd",
+      "timestamp": "1970-01-01T00:03:50.935991Z",
+      "timestamp_note": "first capture timestamp (UTC)",
+      "title": "WireGuard keepalive packets observed (outer 192.168.56.10:44213 -> 192.168.56.20:51820)"
+    }
+  ],
+  "os_profile": "linux",
+  "peers": [],
+  "redacted": true,
+  "sessions": [],
+  "timeline": [
+    {
+      "confidence": "probable",
+      "description": "WireGuard handshake initiation observed (outer 192.168.56.10:44213 -> 192.168.56.20:51820)",
+      "event": "wg_initiation",
+      "finding_id": "F00001",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c23ae8782912c1cf\\outer.pcap @ packet 691",
+      "timestamp": "1970-01-01T00:03:50.933125Z",
+      "timestamp_note": "capture timestamp (UTC)"
+    },
+    {
+      "confidence": "probable",
+      "description": "WireGuard handshake response observed (outer 192.168.56.20:51820 -> 192.168.56.10:44213)",
+      "event": "wg_response",
+      "finding_id": "F00002",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c23ae8782912c1cf\\outer.pcap @ packet 692",
+      "timestamp": "1970-01-01T00:03:50.934826Z",
+      "timestamp_note": "capture timestamp (UTC)"
+    },
+    {
+      "confidence": "probable",
+      "description": "WireGuard keepalive packets observed (outer 192.168.56.10:44213 -> 192.168.56.20:51820)",
+      "event": "wg_keepalive",
+      "finding_id": "F00003",
+      "source": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c23ae8782912c1cf\\outer.pcap @ packet 693",
+      "timestamp": "1970-01-01T00:03:50.935991Z",
+      "timestamp_note": "first capture timestamp (UTC)"
+    }
+  ],
+  "tool_version": "0.1.0",
+  "warnings": []
+}

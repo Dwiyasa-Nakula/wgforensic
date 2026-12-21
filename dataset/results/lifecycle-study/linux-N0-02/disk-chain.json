@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-11-10T04:31:06.123603+00:00",
+  "vm_config": "<VBOX_VMS>/WGCleanENV\\WGCleanENV.vbox",
+  "vm_config_sha256": "003126f9ec5456a728f1006d451e5055f41cb4f7da714a6305034b20526e9593",
+  "machine_uuid": "e33069de-fa34-4081-abfa-694814331a1c",
+  "snapshot_name": "linux-N0-02-post",
+  "snapshot_uuid": "78a3c930-6715-44ba-aea8-cce6039937e8",
+  "snapshot_disk_controller": "SATA",
+  "metadata_only": false,
+  "chain_root_to_snapshot": [
+    {
+      "uuid": "76d1fe5b-a9da-494f-a577-cfef08abe798",
+      "parent_uuid": null,
+      "path": "<DOWNLOADS>/Ubuntu_24.04_WGCleanENV\\Ubuntu_24.04_WGCleanENV.COM.vdi",
+      "bytes": 7739539456,
+      "mtime_ns": 1794150045993945500,
+      "sha256": "61a4e7ff5a40c2dcdb5cf6129af31467ed4f0d60f345fcaeb1bd525085a51008"
+    },
+    {
+      "uuid": "49b6c0c4-16d6-489e-9149-03babe1abd58",
+      "parent_uuid": "76d1fe5b-a9da-494f-a577-cfef08abe798",
+      "path": "<VBOX_VMS>/WGCleanENV\\Snapshots\\{49b6c0c4-16d6-489e-9149-03babe1abd58}.vdi",
+      "bytes": 111149056,
+      "mtime_ns": 1794221225985898400,
+      "sha256": "3ce9baecb538443777eadea3157e08a3240c36c9210cc2a1a7ff7c89e75cc2a2"
+    },
+    {
+      "uuid": "3db76dcb-1f19-4992-92bd-8ece732b364d",
+      "parent_uuid": "49b6c0c4-16d6-489e-9149-03babe1abd58",
+      "path": "<VBOX_VMS>/WGCleanENV\\Snapshots\\{3db76dcb-1f19-4992-92bd-8ece732b364d}.vdi",
+      "bytes": 96468992,
+      "mtime_ns": 1794225735145159600,
+      "sha256": "062286cc78276f9af3a8b1fe9b3c5dce5f2575810311e3d290805f12b84bb44d"
+    },
+    {
+      "uuid": "c6f9a4af-ffde-4405-8a3c-b562b838ea2e",
+      "parent_uuid": "3db76dcb-1f19-4992-92bd-8ece732b364d",
+      "path": "<VBOX_VMS>/WGCleanENV\\Snapshots\\{c6f9a4af-ffde-4405-8a3c-b562b838ea2e}.vdi",
+      "bytes": 85983232,
+      "mtime_ns": 1794285041900927100,
+      "sha256": "03a335c45a1721bbb5712edc0530dbfe5215168aacd3bec18c1351909c4e78a0"
+    }
+  ],
+  "note": "Every listed parent VDI is required to reconstruct this snapshot's disk. Hashes identify original source files; do not delete or merge a parent."
+}

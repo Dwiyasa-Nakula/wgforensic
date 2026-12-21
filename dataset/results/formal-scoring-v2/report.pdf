@@ -1,0 +1,333 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 10053 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  FORMAL STUDY REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 19.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 762.00 Tm (WireGuard lifecycle study) Tj ET
+BT /F1 9.00 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 741.00 Tm (Formal Linux matrix | 11 November 2026 | 30 valid runs across 10 conditions) Tj ET
+0.920 0.960 0.970 rg 44.00 671.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 53.00 698.60 Tm (30) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 53.00 682.30 Tm (VALID RUNS) Tj ET
+0.920 0.960 0.970 rg 172.25 671.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 181.25 698.60 Tm (150) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 181.25 682.30 Tm (CLAIM UNITS) Tj ET
+0.920 0.960 0.970 rg 300.50 671.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 309.50 698.60 Tm (108) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 309.50 682.30 Tm (CLI ANALYSES) Tj ET
+0.920 0.960 0.970 rg 428.75 671.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 437.75 698.60 Tm (15) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 437.75 682.30 Tm (LIFECYCLE PAIRS) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 648.60 Tm (This report summarizes narrow, predefined claims from controlled lab runs. It is a study-level companion to the) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 636.20 Tm (individual case reports. Counts are run-level claim units, not packet counts or general-population accuracy) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 623.80 Tm (estimates.) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 602.40 Tm (Key result: 108 true positives and 42 true negatives across five main-view claims, with no observed false positives) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 590.00 Tm (or false negatives under the stated capture-bounded rules. Packet timestamps are not anchored to absolute UTC.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 554.20 Tm (1  Evidence and scoring method) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 543.60 m 551.00 543.60 l S
+0.090 0.160 0.240 rg 44.00 508.60 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 519.60 Tm (EVIDENCE VIEW) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 176.00 519.60 Tm (WHAT WAS SUPPLIED) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 340.00 519.60 Tm (WHAT IT CAN SUPPORT) Tj ET
+0.970 0.980 0.990 rg 44.00 473.20 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 494.80 Tm (Main filesystem) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 176.00 494.80 Tm (30 sanitized client evidence trees) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 340.00 494.80 Tm (Current package and readable configuration state at) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 340.00 483.60 Tm (export.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 473.20 m 551.00 473.20 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 459.40 Tm (Main packet capture) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 176.00 459.40 Tm (30 copied outer PCAPs) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 340.00 459.40 Tm (Packet structure, direction, receiver-index) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 340.00 448.20 Tm (correlation, transport.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 437.80 m 551.00 437.80 l S
+0.970 0.980 0.990 rg 44.00 413.60 507.00 24.20 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 424.00 Tm (Post-action filesystem) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 176.00 424.00 Tm (15 separate client evidence trees) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 340.00 424.00 Tm (Package/configuration state after lifecycle action.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 413.60 m 551.00 413.60 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 399.80 Tm (Post-restart packet capture) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 176.00 399.80 Tm (3 separate S4b PCAPs) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 340.00 399.80 Tm (Negative packet-claim check after restart.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 389.40 m 551.00 389.40 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 372.70 Tm (Inputs used opaque IDs. Evaluator mapping, ground truth, live-state bundles, peer witness records, and action records) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 360.30 Tm (stayed outside the analyzer input folders. The unchanged CLI completed 108 invocations without process failure; saved) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 347.90 Tm (outputs were scored afterward.) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 326.70 Tm (Eligible unit: one run, one narrow claim, the relevant identity, and the specified main or post observation segment. Precision) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 314.30 Tm (= TP/\(TP+FP\); recall = TP/\(TP+FN\); false-positive rate = FP/\(FP+TN\).) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 278.00 Tm (2  Main-view claim results) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 267.40 m 551.00 267.40 l S
+0.090 0.160 0.240 rg 44.00 232.40 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 243.40 Tm (CLAIM) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 211.00 243.40 Tm (TP) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 243.00 243.40 Tm (FP) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 275.00 243.40 Tm (FN) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 307.00 243.40 Tm (TN) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 339.00 243.40 Tm (PREC.) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 409.00 243.40 Tm (RECALL) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 479.00 243.40 Tm (FP RATE) Tj ET
+0.970 0.980 0.990 rg 44.00 208.20 507.00 24.20 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 218.60 Tm (Pinned package installed) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 211.00 218.60 Tm (24) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 243.00 218.60 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 275.00 218.60 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 307.00 218.60 Tm (6) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 339.00 218.60 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 409.00 218.60 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 479.00 218.60 Tm (0.00) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 208.20 m 551.00 208.20 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 194.40 Tm (Readable wg0.conf present) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 211.00 194.40 Tm (24) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 243.00 194.40 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 275.00 194.40 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 307.00 194.40 Tm (6) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 339.00 194.40 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 409.00 194.40 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 479.00 194.40 Tm (0.00) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 184.00 m 551.00 184.00 l S
+0.970 0.980 0.990 rg 44.00 159.80 507.00 24.20 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 170.20 Tm (Handshake initiation) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 211.00 170.20 Tm (21) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 243.00 170.20 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 275.00 170.20 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 307.00 170.20 Tm (9) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 339.00 170.20 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 409.00 170.20 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 479.00 170.20 Tm (0.00) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 159.80 m 551.00 159.80 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 146.00 Tm (Correlated response) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 211.00 146.00 Tm (21) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 243.00 146.00 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 275.00 146.00 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 307.00 146.00 Tm (9) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 339.00 146.00 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 409.00 146.00 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 479.00 146.00 Tm (0.00) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 135.60 m 551.00 135.60 l S
+0.970 0.980 0.990 rg 44.00 111.40 507.00 24.20 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 121.80 Tm (Non-empty tunnel transport) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 211.00 121.80 Tm (18) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 243.00 121.80 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 275.00 121.80 Tm (0) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 307.00 121.80 Tm (12) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 339.00 121.80 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 409.00 121.80 Tm (1.00) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 479.00 121.80 Tm (0.00) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 111.40 m 551.00 111.40 l S
+BT /F1 8.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 95.10 Tm (Each claim has 30 eligible runs. Filesystem-only and combined agree for file state; PCAP-only and combined agree for packet) Tj ET
+BT /F1 8.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 83.80 Tm (claims. The 15 post-action filesystem views yielded 12 TP and 3 TN for each file-state claim. Three S4b post-restart) Tj ET
+BT /F1 8.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 72.50 Tm (captures supplied 9 TN and 0 FP across the packet claims; precision and recall are undefined for those all-negative groups.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (FORMAL LINUX STUDY  |  PAGE 1 OF 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6813 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  FORMAL STUDY REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 764.60 Tm (3  Trace-clock finding and rule amendment) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 754.00 m 551.00 754.00 l S
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 735.00 Tm (The original v1 rule required decoded packet timestamps inside the collector's 2026 UTC trace interval. All 21) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 722.60 Tm (WireGuard-positive main captures instead decoded into 1970. V1 therefore rejected their network findings on time) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 710.20 Tm (alone; its zero network recall documents a clock-domain compatibility failure.) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 688.80 Tm (The dated v2 amendment rescored the saved, unchanged CLI outputs by capture membership, packet locator, type,) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 676.40 Tm (direction, port, and handshake index. The table above uses that capture-bounded network score. No absolute packet) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 664.00 Tm (UTC or packet-to-device timeline accuracy was scored.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 628.20 Tm (4  Lifecycle observations) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 617.60 m 551.00 617.60 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 598.90 Tm (Fifteen matched pre/post live and export pairs compare the same client collector views before and after the specified) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 586.50 Tm (action. Each scenario has three valid pairs. A post value means directly observed in that view, not recovered from a disk) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 574.10 Tm (image.) Tj ET
+0.090 0.160 0.240 rg 44.00 536.40 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 547.40 Tm (ACTION) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 210.00 547.40 Tm (PAIRS) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 253.00 547.40 Tm (wg0) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 333.00 547.40 Tm (PACKAGE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 443.00 547.40 Tm (wg0.conf) Tj ET
+0.970 0.980 0.990 rg 44.00 512.20 507.00 24.20 re f
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 522.40 Tm (S3 wg-quick down) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 210.00 522.40 Tm (3) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 522.40 Tm (3 -> 0) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 333.00 522.40 Tm (3 -> 3) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 443.00 522.40 Tm (3 -> 3) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 512.20 m 551.00 512.20 l S
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 498.20 Tm (S4a normal reboot) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 210.00 498.20 Tm (3) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 498.20 Tm (3 -> 0) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 333.00 498.20 Tm (3 -> 3) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 443.00 498.20 Tm (3 -> 3) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 488.00 m 551.00 488.00 l S
+0.970 0.980 0.990 rg 44.00 463.80 507.00 24.20 re f
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 474.00 Tm (S4b abrupt restart) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 210.00 474.00 Tm (3) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 474.00 Tm (3 -> 0) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 333.00 474.00 Tm (3 -> 3) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 443.00 474.00 Tm (3 -> 3) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 463.80 m 551.00 463.80 l S
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 449.80 Tm (S5a delete files) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 210.00 449.80 Tm (3) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 449.80 Tm (3 -> 0) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 333.00 449.80 Tm (3 -> 3) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 443.00 449.80 Tm (3 -> 0) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 439.60 m 551.00 439.60 l S
+0.970 0.980 0.990 rg 44.00 415.40 507.00 24.20 re f
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 425.60 Tm (S5b purge package) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 210.00 425.60 Tm (3) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 425.60 Tm (3 -> 0) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 333.00 425.60 Tm (3 -> 0) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 443.00 425.60 Tm (3 -> 3) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 415.40 m 551.00 415.40 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 398.70 Tm (Across pairs, live wg0 fell from 15/15 to 0/15; package presence fell from 15/15 to 12/15; readable wg0.conf fell from) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 386.30 Tm (15/15 to 12/15. These are action-specific live/export observations, not a disk persistence or deleted-file recovery rate.) Tj ET
+BT /F1 8.70 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 364.90 Tm (All 15 lifecycle runs also have powered-off post-run snapshots with hashed four-VDI chain records. These form a) Tj ET
+BT /F1 8.70 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 352.50 Tm (separate post-mortem view; the targeted disk examination below was scored separately from the live pairs.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 316.40 Tm (5  Independent packet dissection) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 305.80 m 551.00 305.80 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 287.10 Tm (TShark 4.2.2 independently checked all 30 main captures and three S4b post-restart segments against the saved) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 274.70 Tm (analyzer observations: 33/33 segments agreed. It identified 21 initiations, 21 responses, 253 non-empty transport) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 262.30 Tm (packets, and 85 empty encrypted keepalives. This validates structural dissection, not peer authentication.) Tj ET
+BT /F1 8.70 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 240.90 Tm (Every segment's raw PCAP counter begins near zero, but its span does not align with the collector UTC interval. The) Tj ET
+BT /F1 8.70 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 228.50 Tm (frozen v1 reports retain their 1970 rendering with an adjacent timestamp notice; those times must not be cited as UTC) Tj ET
+BT /F1 8.70 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 216.10 Tm (events.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (FORMAL LINUX STUDY  |  PAGE 2 OF 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 8401 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  FORMAL STUDY REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 764.60 Tm (6  Post-run disk artifacts) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 754.00 m 551.00 754.00 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 735.30 Tm (The read-only examiner followed each snapshot's VDI parent chain, mapped the root LV, and read current ext4 files. It) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 722.90 Tm (did not mount images, replay journals, or export private-key bytes. A prior derived image gave 5/5 file-hash agreement) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 710.50 Tm (with 7-Zip.) Tj ET
+0.090 0.160 0.240 rg 44.00 672.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 683.80 Tm (ACTION) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 231.00 683.80 Tm (DISKS) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 279.00 683.80 Tm (CONFIG) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 337.00 683.80 Tm (PACKAGE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 403.00 683.80 Tm (INSTALL LOG) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 482.00 683.80 Tm (PURGE LOG) Tj ET
+0.970 0.980 0.990 rg 44.00 648.60 507.00 24.20 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 659.10 Tm (S3 wg-quick down) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 231.00 659.10 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 279.00 659.10 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 337.00 659.10 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 403.00 659.10 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 482.00 659.10 Tm (0) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 648.60 m 551.00 648.60 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 634.90 Tm (S4a normal reboot) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 231.00 634.90 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 279.00 634.90 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 337.00 634.90 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 403.00 634.90 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 482.00 634.90 Tm (0) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 624.40 m 551.00 624.40 l S
+0.970 0.980 0.990 rg 44.00 600.20 507.00 24.20 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 610.70 Tm (S4b abrupt restart) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 231.00 610.70 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 279.00 610.70 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 337.00 610.70 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 403.00 610.70 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 482.00 610.70 Tm (0) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 600.20 m 551.00 600.20 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 586.50 Tm (S5a delete files) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 231.00 586.50 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 279.00 586.50 Tm (0) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 337.00 586.50 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 403.00 586.50 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 482.00 586.50 Tm (0) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 576.00 m 551.00 576.00 l S
+0.970 0.980 0.990 rg 44.00 551.80 507.00 24.20 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 562.30 Tm (S5b purge package) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 231.00 562.30 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 279.00 562.30 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 337.00 562.30 Tm (0) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 403.00 562.30 Tm (3) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 482.00 562.30 Tm (3) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 551.80 m 551.00 551.80 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 535.10 Tm (Current disk state matched its action/checkpoint reference: configuration 12 TP, 3 TN, 0 FP/FN; package 12 TP, 3 TN, 0) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 522.70 Tm (FP/FN. All 75 selected file or absence checks matched post-action exports. Install log entries persisted in 15/15; purge) Tj ET
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 510.30 Tm (entries in the three S5b disks. Historical logs do not prove current use.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 474.20 Tm (7  Limits and next work) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 463.60 m 551.00 463.60 l S
+0.090 0.160 0.240 rg 44.00 428.60 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 439.60 Tm (LIMIT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 177.00 439.60 Tm (INTERPRETATION) Tj ET
+0.970 0.980 0.990 rg 44.00 393.20 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 414.80 Tm (Packet clock) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 177.00 414.80 Tm (The VirtualBox capture clock origin is unverified. 22/30 host/client/peer clock checks met the) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 177.00 403.60 Tm (subsecond criterion, but none anchors PCAP time to absolute UTC.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 393.20 m 551.00 393.20 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 379.40 Tm (Claim scope) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 177.00 379.40 Tm (The CLI did not ingest client live state or peer HTTP/DNS logs. It did not score authenticated) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 177.00 368.20 Tm (completion or application actions. Encrypted transport reveals no payload type.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 357.80 m 551.00 357.80 l S
+0.970 0.980 0.990 rg 44.00 322.40 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 344.00 Tm (Disk scope) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 177.00 344.00 Tm (Only current selected files were read; deleted-file recovery, journal replay, and full filesystem) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 177.00 332.80 Tm (integrity were not measured. VDI bytes were not rehashed in this follow-up.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 322.40 m 551.00 322.40 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 308.60 Tm (Population) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 177.00 308.60 Tm (Three valid runs per condition. No manual examiner baseline or examiner-time comparison. Zero) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 177.00 297.40 Tm (observed lab false positives does not imply a zero field rate.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 287.00 m 551.00 287.00 l S
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 270.00 Tm (Next: fix future CLI timestamp labeling in a new tool version, establish a measured trace-clock conversion if) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 257.60 Tm (possible, and study deleted artifacts and manual examiner performance separately.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 221.80 Tm (Appendix  Source records) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 211.20 m 551.00 211.20 l S
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 193.20 Tm (Detailed narrative: report/formal-linux-scoring-results-20261111.md. Rules: docs/evidence-rules.md and) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 182.70 Tm (docs/formal-linux-scoring-v1.md with the dated v2 timestamp amendment. Population: results/run-register.csv.) Tj ET
+BT /F1 8.00 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 167.20 Tm (Scores: results/formal-scoring-v1/evaluator/metrics.json and results/formal-scoring-v2/metrics.json. Follow-up:) Tj ET
+BT /F1 8.00 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 156.70 Tm (results/formal-independent-pcap-audit/audit.json and results/formal-disk-analysis-v1/score.json. Exact cases, claim units, and) Tj ET
+BT /F1 8.00 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 146.20 Tm (source hashes remain in the adjacent JSON/CSV records.) Tj ET
+BT /F1 7.60 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 132.10 Tm (Frozen v1 tool source SHA-256: d054e775ee3d03208126dc429ee4315e77c2fcd80d55d85cf5b301a6e516f905) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (FORMAL LINUX STUDY  |  PAGE 3 OF 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000332 00000 n 
+0000000468 00000 n 
+0000010573 00000 n 
+0000010709 00000 n 
+0000017573 00000 n 
+0000017710 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+26163
+%%EOF

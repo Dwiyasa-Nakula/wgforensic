@@ -1,0 +1,9 @@
+﻿
+Pinging 10.239.0.2 with 32 bytes of data:
+Reply from 10.239.0.2: bytes=32 time=72ms TTL=64
+Reply from 10.239.0.2: bytes=32 time=2ms TTL=64
+
+Ping statistics for 10.239.0.2:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 72ms, Average = 37ms

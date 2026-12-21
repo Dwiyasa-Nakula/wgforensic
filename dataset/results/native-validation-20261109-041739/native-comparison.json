@@ -1,0 +1,40 @@
+{
+  "started_utc": "2026-11-09T04:17:39.737598+00:00",
+  "project": "<WORKSPACE>",
+  "note": "Native validation must be reviewed; nonzero verification/fsck statuses are preserved, not treated as proof of a repair or automatically ignored.",
+  "filesystem": {
+    "image": "<WORKSPACE>/vm-data/analysis-clones/WGCleanENV-S2-02-analysis/root-lv.img",
+    "input_size": 130992308224,
+    "header": {
+      "command": [
+        "dumpe2fs",
+        "-h",
+        "<WORKSPACE>/vm-data/analysis-clones/WGCleanENV-S2-02-analysis/root-lv.img"
+      ],
+      "exit_code": 0,
+      "log": "dumpe2fs-header.txt"
+    },
+    "check": {
+      "command": [
+        "e2fsck",
+        "-f",
+        "-n",
+        "<WORKSPACE>/vm-data/analysis-clones/WGCleanENV-S2-02-analysis/root-lv.img"
+      ],
+      "exit_code": 0,
+      "log": "e2fsck-read-only.txt"
+    },
+    "version": {
+      "command": [
+        "e2fsck",
+        "-V"
+      ],
+      "exit_code": 0,
+      "log": "e2fsck-version.txt"
+    },
+    "note": "-n opens the image read-only and declines repairs. Journal replay is skipped; reported inconsistencies can reflect pending journal transactions. This is a derived image, not the VDI."
+  },
+  "review_issues": [],
+  "status": "checks_agree",
+  "completed_utc": "2026-11-09T04:17:50.953209+00:00"
+}

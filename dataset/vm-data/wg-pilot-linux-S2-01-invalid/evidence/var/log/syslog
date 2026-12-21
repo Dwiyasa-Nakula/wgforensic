@@ -1,0 +1,3 @@
+2026-11-09T16:49:29.891667+00:00 ubuntu2204 kernel: wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+2026-11-09T16:49:29.891792+00:00 ubuntu2204 kernel: wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+2026-11-09T16:49:29.895601+00:00 ubuntu2204 NetworkManager: <info>  [1794242969.8934] manager: (wg0): new WireGuard device (/org/freedesktop/NetworkManager/Devices/4)

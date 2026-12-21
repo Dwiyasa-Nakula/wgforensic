@@ -1,0 +1,65 @@
+{
+  "run_id": "4fdc890c",
+  "created_utc": "2026-10-26T17:01:14.516693+00:00",
+  "status": "complete",
+  "scenario": [
+    "S1-pilot",
+    "S2-pilot"
+  ],
+  "topology": {
+    "client_namespace": "wf-c-4fdc890c",
+    "server_namespace": "wf-s-4fdc890c",
+    "outer_client": "172.31.254.1",
+    "outer_server": "172.31.254.2",
+    "inner_client": "10.239.0.1",
+    "inner_server": "10.239.0.2"
+  },
+  "events": [
+    {
+      "event": "tunnel_interfaces_up",
+      "time_utc": "2026-10-26T17:01:15.101931+00:00"
+    },
+    {
+      "event": "handshake_confirmed_by_both_endpoints",
+      "time_utc": "2026-10-26T17:01:20.708157+00:00",
+      "client_unix_seconds": 1793034080,
+      "server_unix_seconds": 1793034080
+    },
+    {
+      "event": "http_file_request_started",
+      "time_utc": "2026-10-26T17:01:20.923803+00:00",
+      "url": "http://10.239.0.2:18080/workload.bin"
+    },
+    {
+      "event": "http_file_transfer_completed",
+      "time_utc": "2026-10-26T17:01:21.110304+00:00",
+      "bytes": 1024,
+      "sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"
+    },
+    {
+      "event": "dns_query_started",
+      "time_utc": "2026-10-26T17:01:21.110328+00:00",
+      "query_name": "pilot.test"
+    },
+    {
+      "event": "dns_response_received",
+      "time_utc": "2026-10-26T17:01:21.230204+00:00",
+      "query": "pilot.test",
+      "answer": "10.239.0.2",
+      "response_bytes": 44
+    },
+    {
+      "event": "pilot_traffic_complete",
+      "time_utc": "2026-10-26T17:01:22.119299+00:00"
+    }
+  ],
+  "limitations": [
+    "Ephemeral namespaces: no disk-image or lifecycle-persistence result"
+  ],
+  "client_public_key": "b3mmvU0mQTMafg6r1+R4MXy7LWey3UJ+oWwo/iPSU3U=",
+  "server_public_key": "G9/l2SWinubLxfbvaCv18bkd62aTgaC+xKBMGLHK3ik=",
+  "client_transfer": "G9/l2SWinubLxfbvaCv18bkd62aTgaC+xKBMGLHK3ik=\t1900\t1128",
+  "server_transfer": "b3mmvU0mQTMafg6r1+R4MXy7LWey3UJ+oWwo/iPSU3U=\t980\t1900",
+  "capture_sha256": "03ba91a35824f405ef0558c13626442abb0fb7ee0ec26d899746aa9041fd192f",
+  "capture_size": 5480
+}

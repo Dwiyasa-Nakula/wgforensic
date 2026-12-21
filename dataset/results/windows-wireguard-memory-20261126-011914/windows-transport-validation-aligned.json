@@ -1,0 +1,66 @@
+{
+  "created_utc": "2026-11-26T01:30:19.199873+00:00",
+  "memory_sha256": "3007803805581d1008bcde7bba9add9e72e40fb96ee86a6c7203a3425b40075f",
+  "pcap_sha256": "17c10440d899e536e603560826c97efab26f04831874fd96c14f255d97b468b5",
+  "pt_load_segments": 18,
+  "candidate_radius_bytes": 1536,
+  "results": [
+    {
+      "initiation_frame": 1,
+      "response_frame": 2,
+      "index_occurrences": [
+        149,
+        107
+      ],
+      "unique_candidate_fields": 11270,
+      "matched_echo_request_reply_pairs": 0,
+      "directions": [
+        {
+          "source": "192.168.56.104",
+          "destination": "192.168.56.105",
+          "captured_packets": 32,
+          "authenticated_frames": [],
+          "checksum_valid_lab_ping_frames": [],
+          "keepalives": 0
+        },
+        {
+          "source": "192.168.56.105",
+          "destination": "192.168.56.104",
+          "captured_packets": 30,
+          "authenticated_frames": [],
+          "checksum_valid_lab_ping_frames": [],
+          "keepalives": 0
+        }
+      ]
+    },
+    {
+      "initiation_frame": 68,
+      "response_frame": 69,
+      "index_occurrences": [
+        4,
+        1
+      ],
+      "unique_candidate_fields": 646,
+      "matched_echo_request_reply_pairs": 0,
+      "directions": [
+        {
+          "source": "192.168.56.105",
+          "destination": "192.168.56.104",
+          "captured_packets": 57,
+          "authenticated_frames": [],
+          "checksum_valid_lab_ping_frames": [],
+          "keepalives": 0
+        },
+        {
+          "source": "192.168.56.104",
+          "destination": "192.168.56.105",
+          "captured_packets": 56,
+          "authenticated_frames": [],
+          "checksum_valid_lab_ping_frames": [],
+          "keepalives": 0
+        }
+      ]
+    }
+  ],
+  "scope": "Only the two saved lab sessions with nominal dump overlap. Negative results apply to the bounded search."
+}

@@ -1,0 +1,40 @@
+﻿{
+    "acquisition_type":  "windows_live",
+    "started_utc":  "2026-11-23T02:17:17.5864612Z",
+    "completed_utc":  "2026-11-23T02:17:24.2169333Z",
+    "memory_status":  "not_requested",
+    "memory_tool_path":  null,
+    "memory_tool_sha256":  null,
+    "files":  [
+                  {
+                      "path":  "interface-addresses.json",
+                      "size":  1501,
+                      "sha256":  "5fe2413228deadcb7a8070332a84527fbd8dd9f7206327de3daea96dbd81b217"
+                  },
+                  {
+                      "path":  "os.json",
+                      "size":  200,
+                      "sha256":  "a269eb10ff1d9f525938c59cc60a3dd65d610357ecf74b3e043ddcbeb5d2e4f2"
+                  },
+                  {
+                      "path":  "routes.json",
+                      "size":  4657,
+                      "sha256":  "4a66019bdc96af25020a38616826c5abb40dfedfc1a1c5245d3bcf169dc6fbd7"
+                  },
+                  {
+                      "path":  "eventlogs\\Application.evtx",
+                      "size":  1118208,
+                      "sha256":  "6d3ca2595da387d684ec9afd1d66094457880114eb2de473526ef80fed8bf27c"
+                  },
+                  {
+                      "path":  "eventlogs\\System.evtx",
+                      "size":  1118208,
+                      "sha256":  "52b817b9c04042dfcd8c87fc0846379bae58f6d75573b9a6e9a5431f3fb18192"
+                  }
+              ],
+    "warnings":  [
+                     "WireGuard for Windows executable not found in Program Files.",
+                     "WireGuard configuration directory not found or inaccessible."
+                 ],
+    "note":  "Live commands and physical RAM acquisition alter target state. RAM and logs may contain secrets. DPAPI configurations remain encrypted."
+}

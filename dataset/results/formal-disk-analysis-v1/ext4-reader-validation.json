@@ -1,0 +1,44 @@
+{
+  "created_utc": "2026-11-11T03:41:56.919633+00:00",
+  "source": "<WORKSPACE>/vm-data\\analysis-clones\\WGCleanENV-S2-02-analysis\\root-lv.img",
+  "method": "targeted ext4 reader vs 7-Zip 24.x",
+  "comparisons": [
+    {
+      "path": "/etc/wireguard/wg0.conf",
+      "bytes": 242,
+      "reader_sha256": "3ea0a84a1cfa6dd1a6bff7d518489b0aa189117d59b6e0824ca0bcb6449b201e",
+      "seven_zip_sha256": "3ea0a84a1cfa6dd1a6bff7d518489b0aa189117d59b6e0824ca0bcb6449b201e",
+      "matches": true
+    },
+    {
+      "path": "/var/lib/dpkg/status",
+      "bytes": 1618009,
+      "reader_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+      "seven_zip_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+      "matches": true
+    },
+    {
+      "path": "/var/log/dpkg.log",
+      "bytes": 870910,
+      "reader_sha256": "2bd63dae7de3c9e0d526c637ea8ff2640bc121ca764e8ac51cd92bada5e3cd7a",
+      "seven_zip_sha256": "2bd63dae7de3c9e0d526c637ea8ff2640bc121ca764e8ac51cd92bada5e3cd7a",
+      "matches": true
+    },
+    {
+      "path": "/var/log/apt/history.log",
+      "bytes": 82354,
+      "reader_sha256": "cd04601e504c9517c91a1cc7dee3c82477a9aca7947ee8eb8f1e554cc38f33d2",
+      "seven_zip_sha256": "cd04601e504c9517c91a1cc7dee3c82477a9aca7947ee8eb8f1e554cc38f33d2",
+      "matches": true
+    },
+    {
+      "path": "/etc/timezone",
+      "bytes": 17,
+      "reader_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+      "seven_zip_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+      "matches": true
+    }
+  ],
+  "all_match": true,
+  "limitation": "Checks selected allocated files on one prior derived LV; does not validate deleted-file recovery or every ext4 feature."
+}

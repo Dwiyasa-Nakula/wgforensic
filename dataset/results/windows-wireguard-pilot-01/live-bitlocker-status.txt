@@ -1,0 +1,20 @@
+﻿Observed UTC: 2026-11-23T17:47:33.0466124Z
+Source: live Windows guest after the post-run snapshot
+
+Win11-VM
+BitLocker Drive Encryption: Configuration Tool version 10.0.26100
+Copyright (C) 2013 Microsoft Corporation. All rights reserved.
+
+Volume C: [Windows]
+[OS Volume]
+
+    Size:                 78.60 GB
+    BitLocker Version:    2.0
+    Conversion Status:    Used Space Only Encrypted
+    Percentage Encrypted: 100.0%
+    Encryption Method:    XTS-AES 128
+    Protection Status:    Protection Off
+    Lock Status:          Unlocked
+    Identification Field: Unknown
+    Key Protectors:       None Found
+

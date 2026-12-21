@@ -1,0 +1,422 @@
+[
+  {
+    "kind": "directory",
+    "note": "Verified offline VDI copy, selected-file extraction via sparse LVM view and 7-Zip 24.09 with Headers Error warning; not full filesystem recovery. Matched namespace live bundle and VM core documented separately.",
+    "path": "<WORKSPACE>/vm-data\\disk-extract\\ubuntu-offline-20261030-155319",
+    "sha256": null,
+    "size": null
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/tmp/wg-netlab-20261030-223825/evidence/etc/wireguard/wg-lab.conf",
+    "sha256": "ecae6dec3f897e9fc945434a96447277d6fb25b69b35ab06e070586641a5d01c",
+    "size": 214
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/lib/dpkg/status",
+    "sha256": "ca6b306be731e63a13c85cc520bca95cf8abdf3a894707cde7b9f1699d1638b3",
+    "size": 1661563
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/apt/history.log",
+    "sha256": "6a5f433f335f37565a948bc0043e082a8e6e363731d6e4ee208446371ea8a203",
+    "size": 136612
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/dpkg.log",
+    "sha256": "258dde75dd1d4985283e3a17705afce8c9ce77ac867e9bc290b03cf7db7547c4",
+    "size": 1353039
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system.journal",
+    "sha256": "439a438a8263ddc385af1931aac8655df833a283b219d81e2a65a2d1e6fd744a",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065dd999c56488-06bad5d0508fe677.journal~",
+    "sha256": "f3a6eda963218b61a5b21b70f3972648aee56098d1eaee0891e967cfdbb0ceaf",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065dd9bba7ceea-4ed5c9e7523e2d20.journal~",
+    "sha256": "62104fd31925183f2d9d06c760c946d66b28f6325be9d9b9236c9bc4a9686691",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065dda204eb686-334e7939e772abd1.journal~",
+    "sha256": "33a4d9985a9454eda1b415d721148b3529a0a264270cff27241af2150908c72b",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065df71ccc8505-f6d40eadd1cc71a3.journal~",
+    "sha256": "8c1c69b456af42057d4427ca50a5220c15af6d14ae15c8c7577f682aa9bd96d8",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065e2a77ef741c-707138a3278b9fa2.journal~",
+    "sha256": "ea0d47e502c4dfdc8e17b30cc45ee21df5ca6dfd1862da2843af7c907dc4a0b4",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065ec0ed92666d-e97d58f62ea67a7a.journal~",
+    "sha256": "7f7a02a9d0e4a0b5007d9a93dba13f71116f0164856b4c0a60e8b4479c2ceee9",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065edd81b1f18f-95d29e41ce1360b9.journal~",
+    "sha256": "8ca982bc345e4e417b083261209ab0628cc2526a07017488a90e03d8191cc7c1",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065edda44da33e-4c187de2f683bef6.journal~",
+    "sha256": "11418efafa8b441f056b16ccbf4fb3c229bcbe36d80c64289cf0ac73fc6a6c85",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065eddb25f34f1-9917a7fb31d7697e.journal~",
+    "sha256": "9bf6324a968949bae1a65978a39eb472d22dee8fce8fbc510dd0ec8859733f31",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065ede432f1e50-0ad6e4e191c11f3c.journal~",
+    "sha256": "371c0953a58761bbd402d1312c3ae31149d528fc027c7aa01a1fbb0efe342503",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065ede8c34a621-041ac2fbdeb09d0b.journal~",
+    "sha256": "2c105aaba6362279d89e9d8b67dc127b88f71ad60f244930589a55ff70e5541b",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065ef6fcb05961-4965a38994898b17.journal~",
+    "sha256": "c7a93c565ae1f895ee87b38f5f8b9d15d462d545888b17468c23c5ec8cc79915",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065ef71fd7559c-631454cffb16dc6c.journal~",
+    "sha256": "2e881e858a3ad0bb7f98c0a7c9b093482f6e25b5629a7e7ba6339a02aa3cc33f",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065ef75320c8c7-1689392237516516.journal~",
+    "sha256": "1b433d0fc024d7780679ca9aba550370baf9fc5a24b42ddf040cb7a532f5ac0c",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065f104ca5eeb3-7c664629d1f5ab7f.journal~",
+    "sha256": "576a12ca87e004e995874398f1f0f1834219731f330b4e6aa3668c77bb271865",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@0668a2bd1235483b95449346c8673c2b-000000000000c86c-00065ede4329a52d.journal",
+    "sha256": "60aa5e1f777bf960467f02ee74dc4d84bd7e0f38db181ae08dae4b40be4b59db",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@0b729d280cba4a89805c8cddcd1cd610-0000000000007e53-00065e2a77e6d4bc.journal",
+    "sha256": "353f08a8942283611218b61700ea4166a0471580bca84ea1c4d2a904f4a0d18b",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@1d7f0fa547204d62bc998a11f990341f-00000000000028f0-000617422093e9a2.journal",
+    "sha256": "5a97f21f203511e68fb90f3c57eeb6bfad786240f8ceee32c2e1dd7ea209c3c7",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@1d7f0fa547204d62bc998a11f990341f-0000000000002e77-000617422251f417.journal",
+    "sha256": "b8891c91ee90653806557febfeb2927b0448272a2546bda96a181af36e6eb7dd",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@38ed121971a3412395710ad5306834e0-000000000000172e-00061742074c08de.journal",
+    "sha256": "336d28644cd450f6d5d9412ba65d8a2aa5659c16c62c54b0a407ab42c7c99539",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@38ed121971a3412395710ad5306834e0-0000000000001c80-000617420837dc55.journal",
+    "sha256": "071218f7657eb512253219f1345e07a677d0b41ede62c701389a6d02ee8b5e23",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@4a7a5f028f394b6fb8a7be536da996f1-0000000000000d72-00061741f83bbbc1.journal",
+    "sha256": "7ef5ffee8d0ef48bb2566bbe593f10baf21a3abdb45383a00b43c80ea86bf038",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@4a7a5f028f394b6fb8a7be536da996f1-00000000000012bf-00061741f909278e.journal",
+    "sha256": "b1989cfd126077cb3ca3e837393413f06369a183442caec0b3904b522c6a673a",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@54be784c9e4a4f8ead15ccc59f0a0b97-0000000000001eaa-000617420b3c8642.journal",
+    "sha256": "1d476833628c0424639ef4acb9c094e055d3093dd1eefd4a4cc3b2531e668e83",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@54be784c9e4a4f8ead15ccc59f0a0b97-00000000000023bd-0006174212b194ee.journal",
+    "sha256": "12f4b865aaae4a82578e58bff51ff6da3c867da8b589f0f8f8fd0ea55b6dc2ca",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@60c43f77d51b42a98c36588f520349a9-0000000000004d9a-00065dda204b81ac.journal",
+    "sha256": "4e58cd5ba73d8f8567fc727747bbc00487f2ea01d97384bca6bfdcaa047caf9d",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@7692939644a245e9bd79087bbdd21184-0000000000000257-0006174197c575b1.journal",
+    "sha256": "9d5f3bc584adb0093d6c9befcd4d2a104e2756119c3a5cc4f987fdb9144fb686",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@7c7404cf2c5b4825a60db4f79f3f1a01-000000000000331b-00065dd8d8250a5f.journal",
+    "sha256": "099a5a6d9207b052b845b4c00b913cec92cbb226d47fd58ed97469b9a1a9e0ed",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@8f411b2adca74d1eb53e3d787aa960d7-000000000000a2d1-00065edd81aa7764.journal",
+    "sha256": "605a68b68e4d53fb7436226a158cb5c226de2541de0beae9089a318888eb8e23",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@b66c73ff981148dd9ce091d5abc8a11d-0000000000005cd8-00065df71cc8bab7.journal",
+    "sha256": "099c5f0b57485fafadcd609294495a8969cd0aa71308256eb77f160a4f52d8b9",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@ba8ccf636cdc4417ac92580c00e72935-0000000000009863-00065ec0ed8bafcb.journal",
+    "sha256": "c2f9e3095addb140f7b96c0f1d980df36ac311a4630f6eea0cdb8d595f3846e7",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@c2d454ec3f6d407c9c2877cf4a0584f8-0000000000008efb-00065eb5f8290ddf.journal",
+    "sha256": "8dbfd791525e3eee10f2c65e805040b6869bacbec9e4e980beaffc9d9153f4ca",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system@c494d82fa74f4b1c9398fbc5944f4d27-000000000000edcf-00065ef75318d2ea.journal",
+    "sha256": "3d17b5ea6e3d1b91de2301a8b084c8e6d73cde7ec45e4f74ea1d8c3f3aa64bed",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000.journal",
+    "sha256": "b160d7f96317927eeafc9530348bdc41b6fb082caf6014d846b4dcda2dfaec11",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@00065dd999c92012-925933c92657a0aa.journal~",
+    "sha256": "81afd3b187b3cf0c9f01e076b60638273b6443f7e6345820023f9bfe5948a68d",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@00065dd9bd31a76f-5a3e25633d19e640.journal~",
+    "sha256": "0dfd2af50519855108b1de2cafef58cc935b57cacae974539fa6184ad07fbd07",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@00065dda21878652-75d7e77e2c36d485.journal~",
+    "sha256": "78f2845602daab84f121ccfcd560a5065686725c52f90e45822e14932dcd48b3",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@00065e2a8eb86d86-23663a92271eeda1.journal~",
+    "sha256": "90e08da6fa2e52ca0ea453771dd3428b0290e5265025931c05d045ebae6c7faa",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@00065eddbb79824c-ee72c2a5644d0ff1.journal~",
+    "sha256": "9fd18b9603f66cbca931a2c74c6c578b7bb2ce5a71487db2c98a8575216e01d0",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@00065ef71a548038-800de6e265a6e141.journal~",
+    "sha256": "1f534aa9a0fdc1cbac249f643f939f0987f072ec89c622d9c0a47be6f572df6e",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@00065ef727cbcdc1-86fcfa4bd6622e93.journal~",
+    "sha256": "af8c14c62ef5315f826a5e58dbc2746d6fea536860011f084195c6a700f27f4d",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@00065f1057ece46c-cdf60a660890e31b.journal~",
+    "sha256": "e83586c584c98722e1c8460335e95d2a4a1588448639fdb73f2140ebee5f29d8",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@0b729d280cba4a89805c8cddcd1cd610-000000000000843c-00065e2a8eb86885.journal",
+    "sha256": "6b486161a478dab6c5b216414acc3179a22e2995161c420f7567d7d67cd27c90",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@1bacb3ba137b49f8810567c02872795a-000000000000e57e-00065ef727cbc8bf.journal",
+    "sha256": "169ecfc77beb97ec5c303603043a925d69fd03621acb2d25387debe55bab36db",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@1d7f0fa547204d62bc998a11f990341f-0000000000002e76-0006174222503f43.journal",
+    "sha256": "e30536643038843c8b1a9447034cb85c92a3802d3bfd6bd33d097c8bf30e65a3",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@38ed121971a3412395710ad5306834e0-0000000000001c7f-0006174208367197.journal",
+    "sha256": "8719a0a02159cc28d3ae150a11fd688c1272f6a42a840c660eebb7256d8310ac",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@4a7a5f028f394b6fb8a7be536da996f1-00000000000012be-00061741f90773f3.journal",
+    "sha256": "428a427c93986b01f36d9bda5d82b188087ba6e876d00aad8344d4f17bac2508",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@4e6986e116664822baffa58f0024aa4d-000000000000bcbf-00065eddbb797913.journal",
+    "sha256": "85f79d4f67edb8aeb1a9b0584403454e394ccca846259be9773b762d6825cf53",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@54be784c9e4a4f8ead15ccc59f0a0b97-00000000000023bc-0006174212afcacf.journal",
+    "sha256": "6106feb21874f75b21c37a45b7636dc2d886d235386e78d1972ffeced38b9138",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@60c43f77d51b42a98c36588f520349a9-000000000000530f-00065dda2187848e.journal",
+    "sha256": "0f8f90fdf59f3ed1da21f0bcf1f7c54f17ad0dc612ec001c8482215a4aa4a466",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@7692939644a245e9bd79087bbdd21184-00000000000008bd-000617419c78cd20.journal",
+    "sha256": "2c8739ff260a2ad416d0d5470d2cd6bc44dd2805b08e51aff19d20c46d150307",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@ba8ccf636cdc4417ac92580c00e72935-0000000000009e15-00065ec0f0008249.journal",
+    "sha256": "c3c62731cd88e558e3ba8b1d136151012dc3388db7dddb13da87b8c3989c6d67",
+    "size": 8388608
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000@c2d454ec3f6d407c9c2877cf4a0584f8-0000000000009494-00065eb5fb943800.journal",
+    "sha256": "1dd63cfd986108e18a091cee2f30c87f531b18f6ccc5d684673f8ec72e820642",
+    "size": 8388608
+  },
+  {
+    "kind": "pcap",
+    "note": "",
+    "path": "<WORKSPACE>/vm-data\\disk-extract\\ubuntu-offline-20261030-155319\\tmp\\wg-netlab-20261030-223825\\traffic.pcap",
+    "sha256": "0669763afa6cce06a5cf86bdab0dadd2a4b1100a31f35aef3f89ccc92e537329",
+    "size": 6760
+  }
+]

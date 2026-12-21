@@ -1,0 +1,8 @@
+﻿{
+    "Name":  "Tailscale",
+    "State":  "Stopped",
+    "StartMode":  "Auto",
+    "StartName":  "LocalSystem",
+    "ProcessId":  0,
+    "PathName":  "\"C:\\Program Files\\Tailscale\\tailscaled.exe\""
+}

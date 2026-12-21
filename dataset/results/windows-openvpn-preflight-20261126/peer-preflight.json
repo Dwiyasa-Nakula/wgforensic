@@ -1,0 +1,44 @@
+{
+  "server": {
+    "verified_utc": "2026-11-26T01:41:30.681075+00:00",
+    "vm": "U24",
+    "package_version": "2.6.9-1ubuntu4",
+    "interface": "enp0s8",
+    "listen_address": "192.168.56.105",
+    "listen_port": 1194,
+    "transport": "UDP",
+    "tunnel_interface": "ovpnwinpilot",
+    "tunnel_address": "10.240.0.1/24",
+    "allowed_data_cipher": "AES-256-GCM",
+    "control_channel_protection": "tls-crypt",
+    "server_dco_enabled": false,
+    "active_service": "openvpn-server@windows-openvpn-pilot-01.service"
+  },
+  "profile": {
+    "path_on_peer": "/home/ubuntu/windows-openvpn-pilot-01.ovpn",
+    "mode": "0600",
+    "bytes": 2471,
+    "sha256": "ccfd9d24693927c9f4c5c2eebb83c2d1289226c5e8cc7697ee055546f43fc444",
+    "server_and_client_certificate_purposes_verified": true
+  },
+  "installer": {
+    "path_on_peer": "/home/ubuntu/windows-openvpn-pilot-download/openvpn-connect-3.9.0.5008_signed.msi",
+    "source": "https://packages.openvpn.net/connect/v3/openvpn-connect-3.9.0.5008_signed.msi",
+    "published_checksums": "https://openvpn.net/connect-docs/windows-release-notes/",
+    "bytes": 125444096,
+    "sha256": "31347812dd37dbbb69bc47de842eb179827266e9dfb45e7f6ce10c5d71a5bad6",
+    "matches_publisher_sha256": true
+  },
+  "local_peer_workload_check": {
+    "started_utc": "2026-11-26T01:42:39.488135+00:00",
+    "ended_utc": "2026-11-26T01:42:40.228156+00:00",
+    "witness_path_on_peer": "/tmp/openvpn-peer-windows-pilot-99",
+    "http_responses_verified": 1,
+    "http_body_bytes": 1024,
+    "http_body_sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9",
+    "dns_responses_verified": 1,
+    "dns_question": "pilot.test",
+    "dns_answer": "10.240.0.1"
+  },
+  "scope": "Ubuntu server preparation and local workload check. Windows installation, connection, and evidence collection await the clean VM branch."
+}

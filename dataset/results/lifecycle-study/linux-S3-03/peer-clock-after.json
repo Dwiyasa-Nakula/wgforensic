@@ -1,0 +1,101 @@
+{
+  "method": "SSH persistent-session bracketed host/guest UTC sampling",
+  "round_trip_timer": "Python perf_counter_ns (high-resolution performance counter)",
+  "remote": "ubuntu@192.168.56.20",
+  "host_w32tm_exit_code": 0,
+  "host_w32tm_status": "Leap Indicator: 0(no warning)\nStratum: 5 (secondary reference - syncd by (S)NTP)\nPrecision: -23 (119.209ns per tick)\nRoot Delay: 0.0314665s\nRoot Dispersion: 7.9729910s\nReferenceId: 0x349472BC (source IP:  52.148.114.188)\nLast Successful Sync Time: 10/11/2026 12:13:58\nSource: time.windows.com,0x9 \nPoll Interval: 10 (1024s)",
+  "samples": [
+    {
+      "sample": 1,
+      "host_before_utc": "2026-11-10T06:56:53.568498+00:00",
+      "guest_utc": "2026-11-10T06:56:53.731865+00:00",
+      "host_after_utc": "2026-11-10T06:56:53.586853+00:00",
+      "guest_minus_host_ms": 154.189,
+      "round_trip_ms": 17.989,
+      "half_round_trip_bound_ms": 8.995
+    },
+    {
+      "sample": 2,
+      "host_before_utc": "2026-11-10T06:56:53.687568+00:00",
+      "guest_utc": "2026-11-10T06:56:53.838157+00:00",
+      "host_after_utc": "2026-11-10T06:56:53.692577+00:00",
+      "guest_minus_host_ms": 148.084,
+      "round_trip_ms": 5.231,
+      "half_round_trip_bound_ms": 2.616
+    },
+    {
+      "sample": 3,
+      "host_before_utc": "2026-11-10T06:56:53.793404+00:00",
+      "guest_utc": "2026-11-10T06:56:53.945762+00:00",
+      "host_after_utc": "2026-11-10T06:56:53.800518+00:00",
+      "guest_minus_host_ms": 148.801,
+      "round_trip_ms": 7.556,
+      "half_round_trip_bound_ms": 3.778
+    },
+    {
+      "sample": 4,
+      "host_before_utc": "2026-11-10T06:56:53.901594+00:00",
+      "guest_utc": "2026-11-10T06:56:54.052150+00:00",
+      "host_after_utc": "2026-11-10T06:56:53.906610+00:00",
+      "guest_minus_host_ms": 148.048,
+      "round_trip_ms": 5.211,
+      "half_round_trip_bound_ms": 2.606
+    },
+    {
+      "sample": 5,
+      "host_before_utc": "2026-11-10T06:56:54.007060+00:00",
+      "guest_utc": "2026-11-10T06:56:54.158066+00:00",
+      "host_after_utc": "2026-11-10T06:56:54.012261+00:00",
+      "guest_minus_host_ms": 148.405,
+      "round_trip_ms": 5.912,
+      "half_round_trip_bound_ms": 2.956
+    },
+    {
+      "sample": 6,
+      "host_before_utc": "2026-11-10T06:56:54.113576+00:00",
+      "guest_utc": "2026-11-10T06:56:54.266152+00:00",
+      "host_after_utc": "2026-11-10T06:56:54.120667+00:00",
+      "guest_minus_host_ms": 149.031,
+      "round_trip_ms": 7.29,
+      "half_round_trip_bound_ms": 3.645
+    },
+    {
+      "sample": 7,
+      "host_before_utc": "2026-11-10T06:56:54.221484+00:00",
+      "guest_utc": "2026-11-10T06:56:54.372057+00:00",
+      "host_after_utc": "2026-11-10T06:56:54.226327+00:00",
+      "guest_minus_host_ms": 148.152,
+      "round_trip_ms": 5.397,
+      "half_round_trip_bound_ms": 2.698
+    },
+    {
+      "sample": 8,
+      "host_before_utc": "2026-11-10T06:56:54.327353+00:00",
+      "guest_utc": "2026-11-10T06:56:54.478697+00:00",
+      "host_after_utc": "2026-11-10T06:56:54.333360+00:00",
+      "guest_minus_host_ms": 148.341,
+      "round_trip_ms": 6.177,
+      "half_round_trip_bound_ms": 3.088
+    },
+    {
+      "sample": 9,
+      "host_before_utc": "2026-11-10T06:56:54.433772+00:00",
+      "guest_utc": "2026-11-10T06:56:54.584478+00:00",
+      "host_after_utc": "2026-11-10T06:56:54.438919+00:00",
+      "guest_minus_host_ms": 148.133,
+      "round_trip_ms": 5.41,
+      "half_round_trip_bound_ms": 2.705
+    },
+    {
+      "sample": 10,
+      "host_before_utc": "2026-11-10T06:56:54.539846+00:00",
+      "guest_utc": "2026-11-10T06:56:54.690457+00:00",
+      "host_after_utc": "2026-11-10T06:56:54.544531+00:00",
+      "guest_minus_host_ms": 148.268,
+      "round_trip_ms": 5.4,
+      "half_round_trip_bound_ms": 2.7
+    }
+  ],
+  "shortest_round_trip_sample": 4,
+  "interpretation": "Half the round trip bounds midpoint error if the guest timestamp occurs between host send and receive; add wall-clock read and rounding error. Repeat before and after each run, and check clock synchronization."
+}

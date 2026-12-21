@@ -1,0 +1,29 @@
+﻿[
+    {
+        "Name":  "agent_ovpnconnect",
+        "DisplayName":  "OpenVPN Agent agent_ovpnconnect",
+        "State":  "Running",
+        "StartMode":  "Auto",
+        "StartName":  "LocalSystem",
+        "ProcessId":  6700,
+        "PathName":  "\"C:\\Program Files\\OpenVPN Connect\\agent_ovpnconnect.exe\""
+    },
+    {
+        "Name":  "ovpnhelper_service",
+        "DisplayName":  "OpenVPN Connect Helper Service",
+        "State":  "Running",
+        "StartMode":  "Auto",
+        "StartName":  "LocalSystem",
+        "ProcessId":  6852,
+        "PathName":  "\"C:\\Program Files\\OpenVPN Connect\\ovpnhelper_service.exe\""
+    },
+    {
+        "Name":  "OVPNConnectorService",
+        "DisplayName":  "OpenVPN Connect 3.x Connector",
+        "State":  "Stopped",
+        "StartMode":  "Auto",
+        "StartName":  "LocalSystem",
+        "ProcessId":  0,
+        "PathName":  "\"C:\\Program Files\\OpenVPN Connect\\ovpnconnector.exe\" run"
+    }
+]

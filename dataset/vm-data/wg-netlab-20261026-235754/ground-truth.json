@@ -1,0 +1,46 @@
+{
+  "run_id": "e369dfcc",
+  "created_utc": "2026-10-26T16:58:07.821271+00:00",
+  "status": "failed",
+  "scenario": [
+    "S1-pilot",
+    "S2-pilot"
+  ],
+  "topology": {
+    "client_namespace": "wf-c-e369dfcc",
+    "server_namespace": "wf-s-e369dfcc",
+    "outer_client": "172.31.254.1",
+    "outer_server": "172.31.254.2",
+    "inner_client": "10.239.0.1",
+    "inner_server": "10.239.0.2"
+  },
+  "events": [
+    {
+      "event": "tunnel_interfaces_up",
+      "time_utc": "2026-10-26T16:58:09.071977+00:00"
+    },
+    {
+      "event": "handshake_confirmed_by_both_endpoints",
+      "time_utc": "2026-10-26T16:58:14.585870+00:00",
+      "client_unix_seconds": 1793033894,
+      "server_unix_seconds": 1793033894
+    },
+    {
+      "event": "http_file_request_started",
+      "time_utc": "2026-10-26T16:58:14.827963+00:00",
+      "url": "http://10.239.0.2:18080/workload.bin"
+    },
+    {
+      "event": "http_file_transfer_completed",
+      "time_utc": "2026-10-26T16:58:15.027201+00:00",
+      "bytes": 1024,
+      "sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"
+    }
+  ],
+  "limitations": [
+    "Ephemeral namespaces: no disk-image or lifecycle-persistence result"
+  ],
+  "client_public_key": "4F58Tf1JNQhH0EALfEaupQ8ziWLD49U36rbXsRNSH34=",
+  "server_public_key": "Ogv5yY4MeS1zLNq5bsnJlGe5QgLLP4PjTpgsa0WTTgg=",
+  "error": "TypeError: main.<locals>.event() got multiple values for argument 'name'"
+}

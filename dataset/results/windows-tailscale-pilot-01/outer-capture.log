@@ -1,0 +1,8 @@
+2026-11-29T16:04:24.913152+00:00 ubuntu2204 systemd[1]: Started windows-tailscale-pilot-01-outer.service - /usr/bin/tcpdump -i enp0s3 -nn -s0 -U -Z ubuntu -w /tmp/tailscale-evidence-windows-pilot-01/outer.pcap "udp port 41641 or (tcp port 443 and (host 172.237.72.43 or host 199.165.136.101))".
+2026-11-29T16:04:25.423399+00:00 ubuntu2204 tcpdump[7410]: tcpdump: listening on enp0s3, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+2026-11-29T16:07:22.371920+00:00 ubuntu2204 systemd[1]: Stopping windows-tailscale-pilot-01-outer.service - /usr/bin/tcpdump -i enp0s3 -nn -s0 -U -Z ubuntu -w /tmp/tailscale-evidence-windows-pilot-01/outer.pcap "udp port 41641 or (tcp port 443 and (host 172.237.72.43 or host 199.165.136.101))"...
+2026-11-29T16:07:22.387565+00:00 ubuntu2204 tcpdump[7410]: 643 packets captured
+2026-11-29T16:07:22.387565+00:00 ubuntu2204 tcpdump[7410]: 643 packets received by filter
+2026-11-29T16:07:22.387565+00:00 ubuntu2204 tcpdump[7410]: 0 packets dropped by kernel
+2026-11-29T16:07:22.445391+00:00 ubuntu2204 systemd[1]: windows-tailscale-pilot-01-outer.service: Deactivated successfully.
+2026-11-29T16:07:22.446355+00:00 ubuntu2204 systemd[1]: Stopped windows-tailscale-pilot-01-outer.service - /usr/bin/tcpdump -i enp0s3 -nn -s0 -U -Z ubuntu -w /tmp/tailscale-evidence-windows-pilot-01/outer.pcap "udp port 41641 or (tcp port 443 and (host 172.237.72.43 or host 199.165.136.101))".

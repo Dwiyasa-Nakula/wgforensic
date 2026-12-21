@@ -1,0 +1,18 @@
+{
+    "run_id":  "linux-S2-01",
+    "status":  "invalid",
+    "reason":  "Peer witness and control scripts rejected the formal run ID before HTTP/DNS workload.",
+    "collection_started_utc":  "2026-11-09T16:55:54.0877537Z",
+    "collection_ended_utc":  "2026-11-09T16:56:38.3922348Z",
+    "original_capture_sha256":  "3126b33eb3e4db72b6b59e3a9ac121a04d44e8d4fd0c0e17915f693e5976abf1",
+    "live_manifest":  "<WORKSPACE>/vm-data\\wg-live-linux-S2-01-invalid\\manifest.json",
+    "live_manifest_sha256":  "a7f1bb43d4048c36161cd09839ea94a8ce5db1dfa8b1ff45cd9c77d74b39f65d",
+    "sanitized_export_manifest":  "<WORKSPACE>/vm-data\\wg-pilot-linux-S2-01-invalid\\export-manifest.json",
+    "sanitized_export_manifest_sha256":  "d1a45b965078c55c95e51bbfa62ffbde456d7e25a50081edde9a4521c4e6f6ef",
+    "clock_after_failure":  "<WORKSPACE>/results\\lifecycle-study\\linux-S2-01\\clock-after-failure.json",
+    "post_snapshot_name":  "linux-S2-01-invalid-post",
+    "post_snapshot_uuid":  "80b5c4ee-d233-4007-876e-5b7a5e77a105",
+    "disk_chain":  "<WORKSPACE>/results\\lifecycle-study\\linux-S2-01\\invalid-disk-chain.json",
+    "disk_chain_sha256":  "e88b6fde65035eb9504e1a64a09e278764691e86cadeb14ced354ef52430f189",
+    "note":  "Acquisition happened after the failed workload start and after NIC tracing had stopped. It is not an S2 completion or a formal replicate."
+}

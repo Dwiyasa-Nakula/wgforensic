@@ -1,0 +1,158 @@
+{
+  "run_id": "linux-S1-02",
+  "scenario_id": "S1",
+  "rehearsal_only": false,
+  "checks": {
+    "capture_manifest_hash_and_size": true,
+    "live_file_hashes": true,
+    "sanitized_export_hashes": true,
+    "post_snapshot_present": true,
+    "wireguard_tools_installed": true,
+    "wg0_config_exported": true,
+    "config_private_key_redacted": true,
+    "live_wg0_interface": true,
+    "client_handshake_recorded": true,
+    "peer_handshake_recorded": true,
+    "outer_initiation_and_response": true,
+    "peer_clock_records": true
+  },
+  "all_checks_passed": true,
+  "pcap": {
+    "path": "<WORKSPACE>/results\\lifecycle-study\\linux-S1-02\\outer.pcap",
+    "bytes": 3136306,
+    "sha256": "2d14bc0ae5ac0923a36815f643f02913b90018faff90207ff4ed0c3daec1f8d7",
+    "udp_packets": 54,
+    "udp_packets_on_51820": 6,
+    "packets_on_51820": [
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 54281,
+        "destination_port": 51820,
+        "payload_sha256": "291ee2866c82b5eb7630e3ebd39df4ffc19a7698d653e55d08da9cd40782aba2",
+        "payload_bytes": 148
+      },
+      {
+        "source_ip": "192.168.56.20",
+        "destination_ip": "192.168.56.10",
+        "source_port": 51820,
+        "destination_port": 54281,
+        "payload_sha256": "57769894a6afdd2dddb25d4303f2e7fe75c55c074a771e5847585feb564bc6c0",
+        "payload_bytes": 92
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 54281,
+        "destination_port": 51820,
+        "payload_sha256": "54511bfa2a31aacfe26680b9f6e678ae17b907f9ef33952512c8b002d1fe44e0",
+        "payload_bytes": 32
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 54281,
+        "destination_port": 51820,
+        "payload_sha256": "e855da36ca2ad806cfb827accd4b308ff8c7150b35b6e93f04f85b3315c0344e",
+        "payload_bytes": 32
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 54281,
+        "destination_port": 51820,
+        "payload_sha256": "d4dd95ac15f5c52623503c48076e46f24d45b89c8cc680ff9922019d3890c288",
+        "payload_bytes": 32
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 54281,
+        "destination_port": 51820,
+        "payload_sha256": "b0cd13bdae32534d607b11bab697daf820266dace1f67b23ba5df11cfeecaf4e",
+        "payload_bytes": 32
+      }
+    ],
+    "wireguard_structures": {
+      "initiation": 1,
+      "response": 1,
+      "keepalive": 4
+    }
+  },
+  "live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S1-02",
+    "verified_file_hashes": 26,
+    "failures": [],
+    "wireguard_interfaces_text": "wg0",
+    "wireguard_link_has_wg0": true
+  },
+  "sanitized_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S1-02",
+    "verified_file_hashes": 7,
+    "failures": [],
+    "wireguard_tools_installed": true,
+    "wireguard_config_sources": [
+      "/etc/wireguard/wg0.conf"
+    ],
+    "journal_record_count": 3
+  },
+  "post_snapshot_uuid": "f9717c09-c212-4428-aa78-a092563127b5",
+  "stimulus": null,
+  "client_setup": {
+    "created_utc": "2026-11-10T06:18:00.555963+00:00",
+    "scenario_id": "S0",
+    "client_public_key": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=",
+    "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+    "wireguard_package": "1.0.20210914-1ubuntu4",
+    "package_index_mode": "frozen_v3_baseline_indices_no_update",
+    "wireguard_version": "wireguard-tools v1.0.20210914 - https://git.zx2c4.com/wireguard-tools/",
+    "client_wg_interface_present": false,
+    "config_path": "/etc/wireguard/wg0.conf",
+    "config_mode": "0o600",
+    "note": "Client private key and configuration are not exported in this ground-truth record."
+  },
+  "client_handshake": {
+    "time_utc": "2026-11-10T06:18:07.278786+00:00",
+    "scenario_stage": "S1_handshake",
+    "client_public_key": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=",
+    "interfaces": "wg0",
+    "endpoints": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t192.168.56.20:51820",
+    "latest_handshakes": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t1794291486",
+    "transfer": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t92\t180",
+    "hostonly_ip": "192.168.56.10",
+    "tunnel_ip": "10.239.0.1",
+    "application_workload_started": false
+  },
+  "peer_activation": {
+    "time_utc": "2026-11-10T06:18:05.439928+00:00",
+    "role": "wireguard_peer",
+    "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+    "client_public_key": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=",
+    "hostonly_ip": "192.168.56.20",
+    "tunnel_ip": "10.239.0.2",
+    "wg_interfaces": "wg0",
+    "wg_endpoints": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=\t(none)",
+    "wg_latest_handshakes": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=\t0",
+    "wg_transfer": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=\t0\t0",
+    "note": "Public peer-side setup witness; private key remains on peer."
+  },
+  "peer_state": {
+    "time_utc": "2026-11-10T06:19:10.082778+00:00",
+    "role": "wireguard_peer",
+    "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+    "interfaces": "wg0",
+    "endpoints": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=\t192.168.56.10:54281",
+    "latest_handshakes": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=\t1794291487",
+    "transfer": "Yy2hCCvs3eYIwlTlnXDyf4NJKKzTB/bWjvN6cRlTtxs=\t244\t92",
+    "hostonly_interface": "enp0s9",
+    "hostonly_ip": "192.168.56.20",
+    "tunnel_ip": "10.239.0.2"
+  },
+  "client_workload": null,
+  "peer_ground_truth": null,
+  "limitations": [
+    "Evidence verification checks integrity and scenario consistency; it does not calculate research accuracy or persistence rates.",
+    "The sanitized export is not a post-mortem disk image.",
+    "A negative PCAP result applies only to this captured interval."
+  ]
+}

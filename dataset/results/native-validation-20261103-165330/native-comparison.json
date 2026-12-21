@@ -1,0 +1,110 @@
+{
+  "started_utc": "2026-11-03T16:53:30.281750+00:00",
+  "project": "<WORKSPACE>",
+  "note": "Native validation must be reviewed; nonzero verification/fsck statuses are preserved, not treated as proof of a repair or automatically ignored.",
+  "inode_review": {
+    "image": "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img",
+    "path_lookup": {
+      "command": [
+        "debugfs",
+        "-R",
+        "ncheck 657894 2621504 2621508 2621510 2621593 2621604",
+        "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img"
+      ],
+      "exit_code": 0,
+      "log": "inode-paths.txt"
+    },
+    "inodes": [
+      {
+        "inode": 657894,
+        "stat": {
+          "command": [
+            "debugfs",
+            "-R",
+            "stat <657894>",
+            "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img"
+          ],
+          "exit_code": 0,
+          "log": "inode-657894-stat.txt"
+        }
+      },
+      {
+        "inode": 2621504,
+        "stat": {
+          "command": [
+            "debugfs",
+            "-R",
+            "stat <2621504>",
+            "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img"
+          ],
+          "exit_code": 0,
+          "log": "inode-2621504-stat.txt"
+        }
+      },
+      {
+        "inode": 2621508,
+        "stat": {
+          "command": [
+            "debugfs",
+            "-R",
+            "stat <2621508>",
+            "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img"
+          ],
+          "exit_code": 0,
+          "log": "inode-2621508-stat.txt"
+        }
+      },
+      {
+        "inode": 2621510,
+        "stat": {
+          "command": [
+            "debugfs",
+            "-R",
+            "stat <2621510>",
+            "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img"
+          ],
+          "exit_code": 0,
+          "log": "inode-2621510-stat.txt"
+        }
+      },
+      {
+        "inode": 2621593,
+        "stat": {
+          "command": [
+            "debugfs",
+            "-R",
+            "stat <2621593>",
+            "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img"
+          ],
+          "exit_code": 0,
+          "log": "inode-2621593-stat.txt"
+        }
+      },
+      {
+        "inode": 2621604,
+        "stat": {
+          "command": [
+            "debugfs",
+            "-R",
+            "stat <2621604>",
+            "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img"
+          ],
+          "exit_code": 0,
+          "log": "inode-2621604-stat.txt"
+        }
+      }
+    ],
+    "version": {
+      "command": [
+        "debugfs",
+        "-V"
+      ],
+      "exit_code": 0,
+      "log": "debugfs-version.txt"
+    },
+    "note": "debugfs opens read-only without -w. Only ncheck/stat metadata requests are issued. Command exit codes alone do not establish that each inode was resolved; inspect logs. No repair or journal replay was requested."
+  },
+  "review_issues": [],
+  "status": "diagnostics_collected",
+  "completed_utc": "2026-11-03T16:53:33.417372+00:00"
+}

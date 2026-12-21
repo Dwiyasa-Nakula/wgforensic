@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-11-23T17:45:53.198469+00:00",
+  "snapshot_uuid": "662fe203-3aaf-46e7-a3e8-8e9486a36bf2",
+  "disk_chain_manifest_sha256": "7a29e416513f0b6e950105fd46898b7d8c8a5fe18d80ece186abca193687b598",
+  "partition_number": 4,
+  "metadata_copies": [
+    {
+      "partition_relative_offset_bytes": 44040192,
+      "encryption_method_id": "0x8004",
+      "vmk_protection_types": [
+        "0x0000"
+      ],
+      "clear_protector_present": true,
+      "recovery_password_protector_present": false
+    },
+    {
+      "partition_relative_offset_bytes": 1646415872,
+      "encryption_method_id": "0x8004",
+      "vmk_protection_types": [
+        "0x0000"
+      ],
+      "clear_protector_present": true,
+      "recovery_password_protector_present": false
+    },
+    {
+      "partition_relative_offset_bytes": 2191523840,
+      "encryption_method_id": "0x8004",
+      "vmk_protection_types": [
+        "0x0000"
+      ],
+      "clear_protector_present": true,
+      "recovery_password_protector_present": false
+    }
+  ],
+  "all_copies_have_clear_protector": true,
+  "recovery_password_protector_observed": false,
+  "inspection_scope": "Metadata entry types only. No key bytes were exported. File-level examination is pending."
+}

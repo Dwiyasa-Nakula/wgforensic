@@ -1,0 +1,33 @@
+{
+    "created_utc":  "2026-11-23T17:27:35.9635238Z",
+    "vm_config":  "<VBOX_VMS>/Win11-VM\\Win11-VM.vbox",
+    "vm_config_sha256":  "cdf2bb24db3157e7de8a203d4e772f1575856c56ddfdd13da68934e4d0aa6d4a",
+    "machine_uuid":  "f406f760-12d0-4d3d-97cd-f11d9d3334d0",
+    "snapshot_name":  "windows-wireguard-pilot-01-post",
+    "snapshot_uuid":  "662fe203-3aaf-46e7-a3e8-8e9486a36bf2",
+    "snapshot_utc":  "2026-11-23T17:24:59Z",
+    "snapshot_disk_controller":  "SATA",
+    "metadata_only":  false,
+    "chain_root_to_snapshot":  [
+                                   {
+                                       "uuid":  "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+                                       "parent_uuid":  null,
+                                       "path":  "<VBOX_VMS>/Win11-VM\\Win11-VM.vdi",
+                                       "bytes":  33334231040,
+                                       "mtime_ns":  1795400464597439800,
+                                       "sha256":  "e906e0cf0b3736e1dfb39e92a011ae197447c005a47b386cc638217a126151a5",
+                                       "hash_source":  "powered-off measurement before snapshot",
+                                       "matches_pre_snapshot_hash":  true
+                                   },
+                                   {
+                                       "uuid":  "e49a8201-05fe-44c2-a9a0-b71a99c6c4a1",
+                                       "parent_uuid":  "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+                                       "path":  "<VBOX_VMS>/Win11-VM\\Snapshots\\{e49a8201-05fe-44c2-a9a0-b71a99c6c4a1}.vdi",
+                                       "bytes":  21429747712,
+                                       "mtime_ns":  1795454694819245700,
+                                       "sha256":  "38172a1f8d23aec3a151ba8198f3822cbf69b29f15e6344b03f6f48e8dc3e8a4",
+                                       "hash_source":  "measured again after snapshot",
+                                       "matches_pre_snapshot_hash":  true
+                                   }
+                               ]
+}

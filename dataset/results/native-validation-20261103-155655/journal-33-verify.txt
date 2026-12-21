@@ -1,0 +1,1 @@
+PASS: <WORKSPACE>/vm-data/disk-extract/ubuntu-offline-20261030-155319/var/log/journal/825a90c416e44700920474daac55bf6d/system@c494d82fa74f4b1c9398fbc5944f4d27-000000000000edcf-00065ef75318d2ea.journal

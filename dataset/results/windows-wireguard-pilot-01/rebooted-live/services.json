@@ -1,0 +1,8 @@
+﻿{
+    "Name":  "WireGuardTunnel$wg-winpilot-01",
+    "DisplayName":  "WireGuard Tunnel: wg-winpilot-01",
+    "State":  "Running",
+    "StartMode":  "Auto",
+    "PathName":  "\"C:\\Program Files\\WireGuard\\wireguard.exe\" /tunnelservice C:\\ProgramData\\WG-Forensics-Pilot-01\\tunnel-identity\\wg-winpilot-01.conf",
+    "ProcessId":  3664
+}

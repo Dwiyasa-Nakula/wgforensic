@@ -1,0 +1,64 @@
+{
+  "analysis_type": "targeted_virtualbox_wireguard_static_key_scan",
+  "analyzed_utc": "2026-11-04T03:24:30.817784+00:00",
+  "core": "<WORKSPACE>/vm-data\\vmcore-20261030-223841\\ubuntu-vmcore.elf",
+  "core_size_bytes": 4317911596,
+  "core_sha256": "3d551e77a73d2e6473c900160d7e8ce2a40d999c8b5d3ea3cf2c7687487af362",
+  "manifest_sha256_match": true,
+  "method": "Search known raw public keys in ELF64 PT_LOAD guest RAM; inspect the immediately following 32 bytes as Linux noise_static_identity.static_private; require clamped scalar and X25519 public-key derivation match.",
+  "public_key_source": "<WORKSPACE>/vm-data\\wg-netlab-20261030-223825\\ground-truth.json",
+  "live_public_key_matches": {
+    "client": true,
+    "server": true
+  },
+  "pt_load_segments": 14,
+  "roles": {
+    "client": {
+      "expected_public_key_base64": "iMeMrJK7nS7cWbo+mjri9qAekkVjqYnJqTKd64CGqVE=",
+      "raw_public_key_hits": 5,
+      "validated_static_private_key_copies": 1,
+      "unique_effective_static_private_key_found": true,
+      "locations": [
+        {
+          "public_key_file_offset": 834009156,
+          "private_key_file_offset": 834009188,
+          "private_key_guest_physical_address": "0x31b91e38",
+          "same_pt_load_segment": true,
+          "private_key_clamped": true,
+          "derived_public_matches_expected": true
+        }
+      ]
+    },
+    "server": {
+      "expected_public_key_base64": "YE7xHykZWrEuPyiMUfgFnjoA7jJqX4KgFjQZG2rw+l0=",
+      "raw_public_key_hits": 6,
+      "validated_static_private_key_copies": 2,
+      "unique_effective_static_private_key_found": true,
+      "locations": [
+        {
+          "public_key_file_offset": 1230420036,
+          "private_key_file_offset": 1230420068,
+          "private_key_guest_physical_address": "0x4959de38",
+          "same_pt_load_segment": true,
+          "private_key_clamped": true,
+          "derived_public_matches_expected": true
+        },
+        {
+          "public_key_file_offset": 1597361380,
+          "private_key_file_offset": 1597361412,
+          "private_key_guest_physical_address": "0x5f38f2d8",
+          "same_pt_load_segment": true,
+          "private_key_clamped": true,
+          "derived_public_matches_expected": true
+        }
+      ]
+    }
+  },
+  "static_private_keys_found": 2,
+  "secret_export": "<WORKSPACE>/vm-data\\recovered-secrets-20261030-223841\\wireguard-static-private-keys.json",
+  "limits": [
+    "A validated adjacent scalar is the effective clamped kernel static private key. It may differ in clamp bits from an original user-supplied config value.",
+    "This targeted scan does not recover WireGuard session keys, Rosenpass PSKs or plaintext, and a miss would not prove their absence.",
+    "The ground-truth and live identifiers came from the controlled guest pilot; host/guest clock offset was not independently measured."
+  ]
+}

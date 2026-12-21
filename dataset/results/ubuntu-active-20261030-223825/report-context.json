@@ -1,0 +1,69 @@
+{
+  "case_id": "ubuntu-active-20261030-223825",
+  "scope": "This automated PDF covers the synthetic public WireGuard configuration and outer PCAP. The linked live-state bundle, VirtualBox ELF memory core and later offline VDI are analyzed in pilot-findings.md and their own manifests, not inside this case JSON.",
+  "related_artifacts": [
+    {
+      "file": "wg-endpoints.txt (both namespace folders)",
+      "value": "Peer public keys and outer IP:port endpoints observed in both live namespaces. They help corroborate the capture direction and configured peer.",
+      "limit": "Runtime endpoint values are snapshots and can change."
+    },
+    {
+      "file": "wg-latest-handshakes.txt and wg-transfer.txt (both peers)",
+      "value": "Last-handshake timestamps and reciprocal byte counters. They support that both endpoints exchanged traffic during the pilot.",
+      "limit": "Counters do not reveal encrypted application content."
+    },
+    {
+      "file": "vmcore-20261030-223841/ubuntu-vmcore.elf + manifest",
+      "value": "VirtualBox ELF snapshot of guest memory, with recorded hash and capture time. It preserves volatile state for later analysis.",
+      "limit": "A later targeted analysis recovered both effective static private keys. No transport session key was recovered; the core ended before the second WG handshake."
+    },
+    {
+      "file": "ubuntu-offline-20261030-155319.vdi + manifest",
+      "value": "Disk copy acquired after shutdown. Selected saved pilot files were matched to workstation copies.",
+      "limit": "Disk integrity warnings and a historical journal hash failure remain qualified."
+    }
+  ],
+  "network_roles": [
+    {
+      "role": "VM LAN / SSH",
+      "value": "192.168.1.34",
+      "meaning": "Guest adapter address in the October live collection; not the packet source inside the isolated namespace capture."
+    },
+    {
+      "role": "Outer packet source",
+      "value": "172.31.254.1:51821 (client), 172.31.254.2:51820 (server)",
+      "meaning": "Underlay addresses and ports visible in the WireGuard PCAP, depending on direction."
+    },
+    {
+      "role": "WireGuard tunnel IP",
+      "value": "10.239.0.1 (client), 10.239.0.2 (server)",
+      "meaning": "Addresses assigned inside wg0; not public Internet addresses."
+    }
+  ],
+  "validation": [
+    {
+      "check": "TShark",
+      "result": "Agreed on 2 initiations, 2 responses, 3 keepalives and 13 other encrypted transport packets.",
+      "meaning": "Independently supports the compared packet fields, directions and times."
+    },
+    {
+      "check": "Linked acquisition",
+      "result": "59/59 checked sizes and hashes matched: 56 live files, PCAP, workload and ELF core.",
+      "meaning": "Supports copy integrity for the linked pilot evidence."
+    },
+    {
+      "check": "Both live peers",
+      "result": "Public keys, outer endpoints, reciprocal counters and latest-handshake times were consistent.",
+      "meaning": "Corroborates the captured exchange at the observed runtime checkpoint."
+    },
+    {
+      "check": "Static-key memory follow-up",
+      "result": "The full core hash matched. Known public keys were followed by clamped 32-byte candidates deriving the same public keys for both peers.",
+      "meaning": "Supports recovery of the two effective kernel static private keys; offsets and limits are in results/memory-analysis-20261030-223841/findings.md."
+    }
+  ],
+  "limitations": [
+    "The memory core completed about two seconds before the second WG handshake. Static private keys were recovered, but no session key or plaintext has been recovered.",
+    "Guest and host clock offsets were not measured independently. The pilot is outside the 30-run held-out lifecycle study."
+  ]
+}

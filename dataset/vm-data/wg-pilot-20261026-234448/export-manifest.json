@@ -1,0 +1,52 @@
+{
+  "created_utc": "2026-10-26T16:45:00.270129+00:00",
+  "source_root": "/",
+  "output": "/tmp/wg-pilot-20261026-234448",
+  "purpose": "redacted pilot triage, not a forensic disk image",
+  "host": "ubuntu2204",
+  "files": [
+    {
+      "source": "/var/log/apt/history.log",
+      "export_path": "evidence/var/log/apt/history.log",
+      "source_size": 133618,
+      "source_sha256": "23e3eb0ee04a65ec99c37682ddd8b77f835d6d27c78b3109b475708901f77378",
+      "export_sha256": "23e3eb0ee04a65ec99c37682ddd8b77f835d6d27c78b3109b475708901f77378",
+      "transforms": []
+    },
+    {
+      "source": "/var/log/dpkg.log",
+      "export_path": "evidence/var/log/dpkg.log",
+      "source_size": 1332266,
+      "source_sha256": "0e64fab82d920f9c0a7e696ee672d3279f7279fe87a4cfd5a76bd506a8d2a1d1",
+      "export_sha256": "0e64fab82d920f9c0a7e696ee672d3279f7279fe87a4cfd5a76bd506a8d2a1d1",
+      "transforms": []
+    },
+    {
+      "source": "/var/lib/dpkg/status",
+      "export_path": "evidence/var/lib/dpkg/status",
+      "source_size": 1661526,
+      "source_sha256": "acfc0335b6abf445246a58809bef8be1518660adadd763090e24529eb19a6ffb",
+      "export_sha256": "acfc0335b6abf445246a58809bef8be1518660adadd763090e24529eb19a6ffb",
+      "transforms": []
+    },
+    {
+      "source": "/etc/timezone",
+      "export_path": "evidence/etc/timezone",
+      "source_size": 17,
+      "source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+      "export_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+      "transforms": []
+    },
+    {
+      "source": "journalctl",
+      "export_path": "evidence/var/log/syslog",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transforms": [
+        "WireGuard-related records only",
+        "secret redaction"
+      ],
+      "record_count": 0,
+      "days": 7
+    }
+  ]
+}

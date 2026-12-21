@@ -1,0 +1,13 @@
+﻿{
+    "stage":  "active",
+    "boot_utc":  "2026-11-27T03:23:32.4612520Z",
+    "service_status":  "Running",
+    "service_start_mode":  "Auto",
+    "tunnel_addresses":  [
+                             "10.240.0.2"
+                         ],
+    "native_log_path":  "C:\\ProgramData\\OpenVpnForensicsPilot-01\\ovpnconnector.log",
+    "native_log_present":  true,
+    "native_profile_path":  "C:\\ProgramData\\OpenVpnForensicsPilot-01\\windows-openvpn-pilot-01.ovpn",
+    "native_profile_sha256":  "ccfd9d24693927c9f4c5c2eebb83c2d1289226c5e8cc7697ee055546f43fc444"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "directory",
+    "note": "Sanitized selected-source export; not a disk image.",
+    "path": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-8569a2b98f92fe43\\evidence",
+    "sha256": null,
+    "size": null
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/lib/dpkg/status",
+    "sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188",
+    "size": 1616841
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/apt/history.log",
+    "sha256": "59556441e3bc38b43bc0e3f7d07f8b948765862c4eff194b44b695884c7f23c2",
+    "size": 82158
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/dpkg.log",
+    "sha256": "46ef18355ab777a215c892de03cfb089e8524af4942ae8fefc32fbbcbbe4c4f6",
+    "size": 869973
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/syslog",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  }
+]

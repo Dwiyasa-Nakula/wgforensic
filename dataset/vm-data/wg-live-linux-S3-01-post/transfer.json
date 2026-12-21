@@ -1,0 +1,8 @@
+{
+    "transferred_utc":  "2026-11-10T06:43:32.5797304Z",
+    "source":  "ubuntu@192.168.56.10:/tmp/wg-live-linux-S3-01-post",
+    "destination":  "<WORKSPACE>/vm-data\\wg-live-linux-S3-01-post",
+    "remote_access_change":  "sudo chown -R -- ubuntu /tmp/wg-live-linux-S3-01-post",
+    "metadata_effect":  "Remote ownership and ctime changed; contents and file modification times were preserved.",
+    "verified_file_hashes":  26
+}

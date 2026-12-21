@@ -1,0 +1,74 @@
+{
+  "case_id": "rosenpass-20261103-234948",
+  "scope": "This automated case parses the public WireGuard configuration and outer PCAP. Rosenpass process logs, public identities, instrumented PSK checks and release provenance are documented in pilot-findings.md and pilot-verification.json. The PDF does not decode Rosenpass messages or disclose secret PSKs.",
+  "related_artifacts": [
+    {
+      "file": "client.rosenpass.stdout.log + server.rosenpass.stdout.log",
+      "value": "Two exchanged notifications at each peer, supporting that the separate Rosenpass processes ran through two key epochs.",
+      "limit": "Notifications alone do not prove the same PSK was installed in WireGuard."
+    },
+    {
+      "file": "client.rosenpass.public + server.rosenpass.public",
+      "value": "Public Rosenpass identities, distinct from WireGuard public keys. They identify which exchange peers were configured in this controlled run.",
+      "limit": "Public keys do not reveal secret PSKs or a human identity."
+    },
+    {
+      "file": "ground-truth.json + pilot-verification.json",
+      "value": "Instrumented guest observations record PSK equality/installation gates, workload results and copy-integrity checks.",
+      "limit": "PSK equality cannot be independently recomputed from the public export."
+    },
+    {
+      "file": "tool-provenance.json + official-release.json",
+      "value": "Pinned version, commit, asset metadata and hashes connect the run to Rosenpass v0.2.3.",
+      "limit": "The archive digest matched metadata from the same GitHub source, not an independent publisher signature."
+    }
+  ],
+  "network_roles": [
+    {
+      "role": "VM LAN / SSH",
+      "value": "192.168.1.22",
+      "meaning": "Guest adapter used for SSH transfer during the November run; not the packet source inside the namespace capture."
+    },
+    {
+      "role": "Outer WG source",
+      "value": "172.31.254.1:51821 (client), 172.31.254.2:51820 (server)",
+      "meaning": "Underlay addresses and ports visible in the WG capture."
+    },
+    {
+      "role": "Rosenpass source",
+      "value": "172.31.254.1:9999 (client), 172.31.254.2:9999 (server)",
+      "meaning": "Separate UDP path associated with the controlled Rosenpass processes."
+    },
+    {
+      "role": "WireGuard tunnel IP",
+      "value": "10.239.0.1 (client), 10.239.0.2 (server)",
+      "meaning": "Addresses assigned inside wg0; not public Internet addresses."
+    }
+  ],
+  "validation": [
+    {
+      "check": "Copied bundle",
+      "result": "16/16 source-manifest file sizes and SHA-256 values matched after transfer.",
+      "meaning": "Supports integrity of the exported files; the guest's transient secret comparisons are not reproducible from the public bundle."
+    },
+    {
+      "check": "Initial PSK gate",
+      "result": "Guest checks confirmed equal Rosenpass outputs installed at both WG peers before the first WG handshake.",
+      "meaning": "Supports the initial integration claim for this controlled run."
+    },
+    {
+      "check": "Second PSK epoch",
+      "result": "A distinct matching PSK was installed at both peers about 130.36 seconds later.",
+      "meaning": "Shows runtime key update. The existing WG session was not shown to renegotiate with that newer PSK."
+    },
+    {
+      "check": "TShark",
+      "result": "Agreed on 1 WG initiation, 1 response, 2 keepalives and 13 other transport packets; 8 UDP/9999 datagrams observed.",
+      "meaning": "Supports packet observations. Port-based grouping does not authenticate Rosenpass messages."
+    }
+  ],
+  "limitations": [
+    "No Rosenpass-specific RAM image or offline disk checkpoint was supplied with this run.",
+    "This pilot and the earlier plain-WireGuard run have different observation windows; packet-count differences are not causal or performance estimates."
+  ]
+}

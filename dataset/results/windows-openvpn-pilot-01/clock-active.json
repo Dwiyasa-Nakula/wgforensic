@@ -1,0 +1,125 @@
+﻿{
+    "measured_utc":  "2026-11-27T03:35:07.6314274Z",
+    "stage":  "post-workload before service stop",
+    "method":  "Each fresh SSH call brackets a guest time read in host UTC. Network and command startup time are included in the bound.",
+    "targets":  [
+                    {
+                        "target":  "windows",
+                        "lowest_round_trip":  {
+                                                  "host_start_ms":  1795750487643,
+                                                  "guest_ms":  1795750478216,
+                                                  "host_end_ms":  1795750492302,
+                                                  "midpoint_offset_ms":  -11756.5,
+                                                  "lower_offset_ms":  -14086,
+                                                  "upper_offset_ms":  -9427,
+                                                  "round_trip_ms":  4659
+                                              },
+                        "samples":  [
+                                        {
+                                            "host_start_ms":  1795750475345,
+                                            "guest_ms":  1795750469441,
+                                            "host_end_ms":  1795750482132,
+                                            "midpoint_offset_ms":  -9297.5,
+                                            "lower_offset_ms":  -12691,
+                                            "upper_offset_ms":  -5904,
+                                            "round_trip_ms":  6787
+                                        },
+                                        {
+                                            "host_start_ms":  1795750482189,
+                                            "guest_ms":  1795750474182,
+                                            "host_end_ms":  1795750487643,
+                                            "midpoint_offset_ms":  -10734,
+                                            "lower_offset_ms":  -13461,
+                                            "upper_offset_ms":  -8007,
+                                            "round_trip_ms":  5454
+                                        },
+                                        {
+                                            "host_start_ms":  1795750487643,
+                                            "guest_ms":  1795750478216,
+                                            "host_end_ms":  1795750492302,
+                                            "midpoint_offset_ms":  -11756.5,
+                                            "lower_offset_ms":  -14086,
+                                            "upper_offset_ms":  -9427,
+                                            "round_trip_ms":  4659
+                                        },
+                                        {
+                                            "host_start_ms":  1795750492302,
+                                            "guest_ms":  1795750482939,
+                                            "host_end_ms":  1795750497603,
+                                            "midpoint_offset_ms":  -12013.5,
+                                            "lower_offset_ms":  -14664,
+                                            "upper_offset_ms":  -9363,
+                                            "round_trip_ms":  5301
+                                        },
+                                        {
+                                            "host_start_ms":  1795750497603,
+                                            "guest_ms":  1795750487941,
+                                            "host_end_ms":  1795750502987,
+                                            "midpoint_offset_ms":  -12354,
+                                            "lower_offset_ms":  -15046,
+                                            "upper_offset_ms":  -9662,
+                                            "round_trip_ms":  5384
+                                        }
+                                    ]
+                    },
+                    {
+                        "target":  "ubuntu",
+                        "lowest_round_trip":  {
+                                                  "host_start_ms":  1795750506904,
+                                                  "guest_ms":  1795750506119,
+                                                  "host_end_ms":  1795750507631,
+                                                  "midpoint_offset_ms":  -1148.5,
+                                                  "lower_offset_ms":  -1512,
+                                                  "upper_offset_ms":  -785,
+                                                  "round_trip_ms":  727
+                                              },
+                        "samples":  [
+                                        {
+                                            "host_start_ms":  1795750503282,
+                                            "guest_ms":  1795750502665,
+                                            "host_end_ms":  1795750504171,
+                                            "midpoint_offset_ms":  -1061.5,
+                                            "lower_offset_ms":  -1506,
+                                            "upper_offset_ms":  -617,
+                                            "round_trip_ms":  889
+                                        },
+                                        {
+                                            "host_start_ms":  1795750504173,
+                                            "guest_ms":  1795750503501,
+                                            "host_end_ms":  1795750505000,
+                                            "midpoint_offset_ms":  -1085.5,
+                                            "lower_offset_ms":  -1499,
+                                            "upper_offset_ms":  -672,
+                                            "round_trip_ms":  827
+                                        },
+                                        {
+                                            "host_start_ms":  1795750505001,
+                                            "guest_ms":  1795750504340,
+                                            "host_end_ms":  1795750505844,
+                                            "midpoint_offset_ms":  -1082.5,
+                                            "lower_offset_ms":  -1504,
+                                            "upper_offset_ms":  -661,
+                                            "round_trip_ms":  843
+                                        },
+                                        {
+                                            "host_start_ms":  1795750505844,
+                                            "guest_ms":  1795750505389,
+                                            "host_end_ms":  1795750506904,
+                                            "midpoint_offset_ms":  -985,
+                                            "lower_offset_ms":  -1515,
+                                            "upper_offset_ms":  -455,
+                                            "round_trip_ms":  1060
+                                        },
+                                        {
+                                            "host_start_ms":  1795750506904,
+                                            "guest_ms":  1795750506119,
+                                            "host_end_ms":  1795750507631,
+                                            "midpoint_offset_ms":  -1148.5,
+                                            "lower_offset_ms":  -1512,
+                                            "upper_offset_ms":  -785,
+                                            "round_trip_ms":  727
+                                        }
+                                    ]
+                    }
+                ]
+}

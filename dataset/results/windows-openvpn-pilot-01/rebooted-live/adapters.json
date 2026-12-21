@@ -1,0 +1,58 @@
+﻿[
+    {
+        "Name":  "Ethernet 2",
+        "InterfaceDescription":  "Intel(R) PRO/1000 MT Desktop Adapter #2",
+        "InterfaceIndex":  9,
+        "Status":  "Up",
+        "DriverVersion":  "8.4.13.0"
+    },
+    {
+        "Name":  "Ethernet",
+        "InterfaceDescription":  "Intel(R) PRO/1000 MT Desktop Adapter",
+        "InterfaceIndex":  8,
+        "Status":  "Up",
+        "DriverVersion":  "8.4.13.0"
+    },
+    {
+        "Name":  "Teredo Tunneling Pseudo-Interface",
+        "InterfaceDescription":  "",
+        "InterfaceIndex":  7,
+        "Status":  "Not Present",
+        "DriverVersion":  null
+    },
+    {
+        "Name":  "Local Area Connection",
+        "InterfaceDescription":  "TAP-Windows Adapter V9 for OpenVPN Connect",
+        "InterfaceIndex":  6,
+        "Status":  "Up",
+        "DriverVersion":  "9.27.0.0"
+    },
+    {
+        "Name":  "OpenVPN Connect DCO Adapter",
+        "InterfaceDescription":  "OpenVPN Data Channel Offload",
+        "InterfaceIndex":  5,
+        "Status":  "Disconnected",
+        "DriverVersion":  "1.3.3.0"
+    },
+    {
+        "Name":  "Microsoft IP-HTTPS Platform Interface",
+        "InterfaceDescription":  "",
+        "InterfaceIndex":  4,
+        "Status":  "Not Present",
+        "DriverVersion":  null
+    },
+    {
+        "Name":  "Ethernet (Kernel Debugger)",
+        "InterfaceDescription":  "Microsoft Kernel Debug Network Adapter",
+        "InterfaceIndex":  3,
+        "Status":  "Not Present",
+        "DriverVersion":  "10.0.26100.8521"
+    },
+    {
+        "Name":  "6to4 Adapter",
+        "InterfaceDescription":  "",
+        "InterfaceIndex":  2,
+        "Status":  "Not Present",
+        "DriverVersion":  null
+    }
+]

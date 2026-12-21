@@ -1,0 +1,38 @@
+﻿{
+    "stage":  "active",
+    "host":  "WIN11-VM",
+    "start_utc":  "2026-11-29T16:05:03.3613691Z",
+    "end_utc":  "2026-11-29T16:05:24.4283714Z",
+    "files":  [
+                  {
+                      "name":  "native-files.json",
+                      "bytes":  3392,
+                      "sha256":  "5a7c8ad7d4106346bc6f74393e06c130c5eda31b4839f62ec0281c20733da042"
+                  },
+                  {
+                      "name":  "network.json",
+                      "bytes":  3427,
+                      "sha256":  "547b046a6b5b2bb627cf12cdd794a5cc56d049e3acfb9889f2848114c606bc0f"
+                  },
+                  {
+                      "name":  "service.json",
+                      "bytes":  217,
+                      "sha256":  "6fe6cd8ac636bd70183e6aeb818abd9734f23bce920127bd1ca6bc5b1c5f8f5f"
+                  },
+                  {
+                      "name":  "state-file-metadata.json",
+                      "bytes":  361,
+                      "sha256":  "795b6e1dad9bdc840ea6999da2ea3bd6e1ffe7e43e12e4e799dc5beaea20acb3"
+                  },
+                  {
+                      "name":  "status.json",
+                      "bytes":  1323,
+                      "sha256":  "ea68145546d6f431aae0b2e3774ea6c3d21c5d9c879cf7290d9dde33dcca1931"
+                  },
+                  {
+                      "name":  "system-service-events.json",
+                      "bytes":  392,
+                      "sha256":  "2e5278e3be81f17543170b370babf51585fec0d525946cca026e2f0550c38d61"
+                  }
+              ]
+}

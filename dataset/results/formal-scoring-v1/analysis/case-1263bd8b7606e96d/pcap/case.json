@@ -1,0 +1,25 @@
+{
+  "case_id": "case-1263bd8b7606e96d",
+  "correlations": [],
+  "created": "2026-11-11T03:06:53.757315Z",
+  "evidence": [
+    {
+      "kind": "pcap",
+      "note": "",
+      "path": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-1263bd8b7606e96d\\outer.pcap",
+      "sha256": "99f30b8c6a8bd4b084befbf9d5ac0212a62fdb859604cc80591cca543e124e28",
+      "size": 3030164
+    }
+  ],
+  "examiner": "Forensic Analyst",
+  "findings": [],
+  "os_profile": "linux",
+  "peers": [],
+  "redacted": true,
+  "sessions": [],
+  "timeline": [],
+  "tool_version": "0.1.0",
+  "warnings": [
+    "No structurally valid WireGuard UDP messages found; this does not establish absence of WireGuard activity."
+  ]
+}

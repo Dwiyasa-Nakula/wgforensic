@@ -1,0 +1,11 @@
+﻿{
+    "started_utc":  "2026-11-26T01:36:33.0671721Z",
+    "validation_utc":  "2026-11-26T01:36:37.5906188Z",
+    "protected_profile":  "C:\\Program Files\\WireGuard\\Data\\Configurations\\wg-winpilot-dpapi-01.conf.dpapi",
+    "app_load_method":  "WireGuard /installtunnelservice from native .conf.dpapi",
+    "public_identity_matches_input":  true,
+    "lab_echo_replies":  2,
+    "nonzero_handshake":  true,
+    "original_service_restored":  true,
+    "temporary_service_removed":  true
+}

@@ -1,0 +1,12 @@
+{
+  "time_utc": "2026-11-10T06:41:07.076997+00:00",
+  "scenario_stage": "S1_handshake",
+  "client_public_key": "xSffUFcOhbFPiVcQOu3Kjyzlk6QJpe1IwTjV/o94nnk=",
+  "interfaces": "wg0",
+  "endpoints": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t192.168.56.20:51820",
+  "latest_handshakes": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t1794292866",
+  "transfer": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t92\t180",
+  "hostonly_ip": "192.168.56.10",
+  "tunnel_ip": "10.239.0.1",
+  "application_workload_started": false
+}

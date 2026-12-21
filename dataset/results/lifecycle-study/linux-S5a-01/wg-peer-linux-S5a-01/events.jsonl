@@ -1,0 +1,2 @@
+{"time_utc": "2026-11-10T09:21:00.962296+00:00", "event": "http_get", "source_ip": "10.239.0.1", "source_port": 44936, "path": "/workload.bin", "response_status": 200, "response_bytes": 1024, "payload_sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"}
+{"time_utc": "2026-11-10T09:21:01.029782+00:00", "event": "dns_query", "source_ip": "10.239.0.1", "source_port": 42444, "query": "pilot.test", "answer": "10.239.0.2", "response_bytes": 44}

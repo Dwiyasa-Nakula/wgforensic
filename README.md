@@ -2,7 +2,7 @@
 
 This repository contains **wgforensic**, a Python prototype for examining selected WireGuard artifacts, plus acquisition, validation, and controlled-study tools. The parser organizes findings from Linux filesystems and PCAP/PCAPNG captures, and supports the project's Windows collector format. It does not decrypt WireGuard tunnel traffic or identify a person from an IP address.
 
-## Curated results
+## Curated results and inspectable dataset
 
 [`public-data/`](public-data/README.md) contains compact aggregate JSON summaries for:
 
@@ -11,7 +11,14 @@ This repository contains **wgforensic**, a Python prototype for examining select
 - the Windows WireGuard/OpenVPN memory pilots; and
 - the Rosenpass-assisted WireGuard pilot.
 
-These summaries include limits and provenance digests. Raw `results/` and `vm-data/` are deliberately excluded: they contain large disk and memory images, packet captures, ground-truth and peer-witness records, and other case material. The aggregates do not replace that underlying evidence or provide enough information to independently recompute every score.
+[`dataset/`](dataset/README.md) contains the path-redacted, inspectable copy of `results/`, key `vm-data/` bundles, and `report/` (with local Windows/WSL host paths and local host identity redacted while IPs, ports, timestamps, public keys, PCAPs, and guest evidence are preserved). Key entry points:
+
+- [Complete artifact guide PDF](dataset/results/complete-artifact-report-20261112/C-report.pdf)
+- [Formal Linux study scoring PDF](dataset/results/formal-scoring-v2/report.pdf)
+- [Artifact content index (2,439 rows)](dataset/results/complete-artifact-report-20261112/artifact-content-index.csv)
+- [Dataset integrity manifest (`SHA256SUMS.txt`)](dataset/SHA256SUMS.txt)
+
+Raw local `results/` and `vm-data/` remain excluded from Git; oversized/restricted artifacts (the two 6.15 GiB Windows RAM cores, rehearsal VDIs, `disk-extract/`, `blind-inputs/` duplicates, and `recovered-secrets-20261030-223841/`) are documented in [`dataset/README.md`](dataset/README.md).
 
 ## Tool and study documentation
 

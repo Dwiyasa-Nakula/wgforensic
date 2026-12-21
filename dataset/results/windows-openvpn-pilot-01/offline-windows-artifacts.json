@@ -1,0 +1,109 @@
+{
+  "created_utc": "2026-11-27T03:53:57.757648+00:00",
+  "snapshot_uuid": null,
+  "disk_chain_manifest_sha256": "ec4b931e6d9052a6c2be1d8fa5665ba8c73658f0f7b0372baa63de43e178c5e3",
+  "method": "Read-only VDI overlay, BitLocker clear protector, and allocated NTFS paths",
+  "parser_versions": {
+    "dissect.fve": "4.6",
+    "dissect.ntfs": "3.16"
+  },
+  "artifacts": [
+    {
+      "path": "\\Program Files\\OpenVPN Connect\\ovpnconnector.exe",
+      "status": "file present",
+      "bytes": 6773384,
+      "sha256": "615119b012cd0f8f242e87dc9e35b66d307b0f5e0064c9f1afbaead509aa52ef"
+    },
+    {
+      "path": "\\Program Files\\OpenVPN Connect\\OpenVPNConnect.exe",
+      "status": "file present",
+      "bytes": 210977416,
+      "sha256": "d1f509ecb02e3807967cff73770d68a77c5b888b49841c76e0ef02e6bf74ccd9"
+    },
+    {
+      "path": "\\Program Files\\OpenVPN Connect\\ovpnconnector.cfg",
+      "status": "file present",
+      "bytes": 460,
+      "sha256": "47936397f5a33359fb2970a1a06e023c346b959840e8f4b6463308d25c1d4ce1"
+    },
+    {
+      "path": "\\Program Files\\OpenVPN Connect\\system_profiles",
+      "status": "directory present",
+      "entries": []
+    },
+    {
+      "path": "\\ProgramData\\OpenVpnForensicsPilot-01\\windows-openvpn-pilot-01.ovpn",
+      "status": "file present",
+      "bytes": 2471,
+      "sha256": "ccfd9d24693927c9f4c5c2eebb83c2d1289226c5e8cc7697ee055546f43fc444"
+    },
+    {
+      "path": "\\ProgramData\\OpenVpnForensicsPilot-01\\ovpnconnector.log",
+      "status": "file present",
+      "bytes": 10352,
+      "sha256": "04ded99c6698b0b20f0f793941672122c84f9ea4489afeb499183b064c1c4f38"
+    },
+    {
+      "path": "\\Windows\\System32\\drivers\\tap_ovpnconnect.sys",
+      "status": "file present",
+      "bytes": 41112,
+      "sha256": "652c6d5832d2e47b6e7a990643ef21a677ea1876665f933a06b277e1bce0bdfd"
+    },
+    {
+      "path": "\\Windows\\System32\\config\\SYSTEM",
+      "status": "file present",
+      "bytes": 12845056,
+      "sha256": "7203c283e6d5884ba60fd104232a21bc5d7e03d5f7df263fe060ac2e8408c218"
+    },
+    {
+      "path": "\\Windows\\System32\\winevt\\Logs\\System.evtx",
+      "status": "file present",
+      "bytes": 1118208,
+      "sha256": "046b5d175f35f7b39040b5f1c24924805ca8f3440deba4558b6cc45c96619022"
+    },
+    {
+      "path": "\\Windows\\System32\\winevt\\Logs\\Application.evtx",
+      "status": "file present",
+      "bytes": 1118208,
+      "sha256": "62bdb44397e37cc77bbd111221e8eb601decbdaa2ab7104fd176175776e1fa58"
+    }
+  ],
+  "comparison": {
+    "openvpn_executable_install_sha256": "615119b012cd0f8f242e87dc9e35b66d307b0f5e0064c9f1afbaead509aa52ef",
+    "openvpn_executable_matches_install": true,
+    "openvpn_profile_matches_live_hash": true
+  },
+  "acquisition_type": "current_powered_off_disk",
+  "partition": {
+    "offset_bytes": 554696704,
+    "size_bytes": 84398833664,
+    "boot_sector_sha256": "1017199945227c05c1b9eaf4ef73964b96743855b263a5e8233dc8fc953e3cc7"
+  },
+  "selected_metadata": {
+    "connector_settings": {
+      "dco": "N",
+      "is_installed": "Y",
+      "is_running": "Y",
+      "security_level": "preferred",
+      "vpn_protocol": "udp"
+    },
+    "profile_fields": [
+      "dev tun",
+      "proto udp",
+      "remote 192.168.56.105 1194",
+      "remote-cert-tls server",
+      "cipher AES-256-GCM"
+    ],
+    "inline_blocks_present": [
+      "ca",
+      "cert",
+      "key",
+      "tls-crypt"
+    ],
+    "connector_log_events": {
+      "connected": 3,
+      "disconnected": 1,
+      "aes_256_gcm_data_channel": 3
+    }
+  }
+}

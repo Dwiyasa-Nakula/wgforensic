@@ -1,0 +1,405 @@
+{
+  "created_utc": "2026-11-11T03:44:24.742521+00:00",
+  "unit": "one post-run powered-off snapshot, one current disk artifact claim",
+  "population": 15,
+  "truth_sources": "successful action after-state for S3/S5a/S5b; verified paired post export for S4a/S4b",
+  "metrics": {
+    "config_present": {
+      "TP": 12,
+      "FP": 0,
+      "FN": 0,
+      "TN": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "package_installed": {
+      "TP": 12,
+      "FP": 0,
+      "FN": 0,
+      "TN": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    }
+  },
+  "scenario_summary": {
+    "S3": {
+      "runs": 3,
+      "config_present": 3,
+      "package_installed": 3,
+      "dpkg_install": 3,
+      "dpkg_remove": 0,
+      "dpkg_purge": 0,
+      "apt_install": 3,
+      "apt_purge": 0
+    },
+    "S4a": {
+      "runs": 3,
+      "config_present": 3,
+      "package_installed": 3,
+      "dpkg_install": 3,
+      "dpkg_remove": 0,
+      "dpkg_purge": 0,
+      "apt_install": 3,
+      "apt_purge": 0
+    },
+    "S4b": {
+      "runs": 3,
+      "config_present": 3,
+      "package_installed": 3,
+      "dpkg_install": 3,
+      "dpkg_remove": 0,
+      "dpkg_purge": 0,
+      "apt_install": 3,
+      "apt_purge": 0
+    },
+    "S5a": {
+      "runs": 3,
+      "config_present": 0,
+      "package_installed": 3,
+      "dpkg_install": 3,
+      "dpkg_remove": 0,
+      "dpkg_purge": 0,
+      "apt_install": 3,
+      "apt_purge": 0
+    },
+    "S5b": {
+      "runs": 3,
+      "config_present": 3,
+      "package_installed": 0,
+      "dpkg_install": 3,
+      "dpkg_remove": 3,
+      "dpkg_purge": 3,
+      "apt_install": 3,
+      "apt_purge": 3
+    }
+  },
+  "selected_path_concordance": {
+    "matching": 75,
+    "tested": 75
+  },
+  "rows": [
+    {
+      "run_id": "linux-S3-01",
+      "scenario_id": "S3",
+      "snapshot_uuid": "69c7da8e-b619-4f4f-a4f2-9f9646de4bf2",
+      "ground_truth_source": "successful lifecycle-action.json after-state",
+      "truth": {
+        "config_present": true,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S3-02",
+      "scenario_id": "S3",
+      "snapshot_uuid": "aca35cce-9a28-450d-9c82-674a7c9d0533",
+      "ground_truth_source": "successful lifecycle-action.json after-state",
+      "truth": {
+        "config_present": true,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S3-03",
+      "scenario_id": "S3",
+      "snapshot_uuid": "f4200993-08e6-4f76-8d21-4ddd1c845756",
+      "ground_truth_source": "successful lifecycle-action.json after-state",
+      "truth": {
+        "config_present": true,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4a-01",
+      "scenario_id": "S4a",
+      "snapshot_uuid": "e745e03c-5ecf-4d34-80d5-47e9be2438a7",
+      "ground_truth_source": "verified paired post live export checkpoint",
+      "truth": {
+        "config_present": true,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4a-02",
+      "scenario_id": "S4a",
+      "snapshot_uuid": "91c07da6-2676-4ddc-8425-986cc91401cf",
+      "ground_truth_source": "verified paired post live export checkpoint",
+      "truth": {
+        "config_present": true,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4a-03",
+      "scenario_id": "S4a",
+      "snapshot_uuid": "d206fce7-6bc7-4e75-b73f-ff68fcfe9c4e",
+      "ground_truth_source": "verified paired post live export checkpoint",
+      "truth": {
+        "config_present": true,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4b-02",
+      "scenario_id": "S4b",
+      "snapshot_uuid": "0e231112-abd2-491b-bafb-10abed57c824",
+      "ground_truth_source": "verified paired post live export checkpoint",
+      "truth": {
+        "config_present": true,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4b-03",
+      "scenario_id": "S4b",
+      "snapshot_uuid": "172bd94b-c309-44a9-8588-24e9ffb4d9c6",
+      "ground_truth_source": "verified paired post live export checkpoint",
+      "truth": {
+        "config_present": true,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4b-04",
+      "scenario_id": "S4b",
+      "snapshot_uuid": "cc1080b1-73af-4613-989b-402f4b769fed",
+      "ground_truth_source": "verified paired post live export checkpoint",
+      "truth": {
+        "config_present": true,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5a-01",
+      "scenario_id": "S5a",
+      "snapshot_uuid": "3cf7b755-1919-45a7-8324-a0fd6922c21b",
+      "ground_truth_source": "successful lifecycle-action.json after-state",
+      "truth": {
+        "config_present": false,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": false,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5a-02",
+      "scenario_id": "S5a",
+      "snapshot_uuid": "a0920e44-cf31-4f91-9f7a-843b7110b59c",
+      "ground_truth_source": "successful lifecycle-action.json after-state",
+      "truth": {
+        "config_present": false,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": false,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5a-03",
+      "scenario_id": "S5a",
+      "snapshot_uuid": "ec2ee94f-ee10-4046-8d23-1deac7dbae23",
+      "ground_truth_source": "successful lifecycle-action.json after-state",
+      "truth": {
+        "config_present": false,
+        "package_installed": true
+      },
+      "disk": {
+        "config_present": false,
+        "package_installed": true,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": false,
+          "dpkg_purge": false,
+          "apt_install": true,
+          "apt_purge": false
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5b-01",
+      "scenario_id": "S5b",
+      "snapshot_uuid": "026a8c6d-d0b2-4f0c-82c5-d4de49405371",
+      "ground_truth_source": "successful lifecycle-action.json after-state",
+      "truth": {
+        "config_present": true,
+        "package_installed": false
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": false,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": true,
+          "dpkg_purge": true,
+          "apt_install": true,
+          "apt_purge": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5b-02",
+      "scenario_id": "S5b",
+      "snapshot_uuid": "fe394f8c-d95d-41f7-ae8a-4e5d0a0f12e9",
+      "ground_truth_source": "successful lifecycle-action.json after-state",
+      "truth": {
+        "config_present": true,
+        "package_installed": false
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": false,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": true,
+          "dpkg_purge": true,
+          "apt_install": true,
+          "apt_purge": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5b-03",
+      "scenario_id": "S5b",
+      "snapshot_uuid": "a3cf33c1-e395-44af-ad75-0976e3887226",
+      "ground_truth_source": "successful lifecycle-action.json after-state",
+      "truth": {
+        "config_present": true,
+        "package_installed": false
+      },
+      "disk": {
+        "config_present": true,
+        "package_installed": false,
+        "log_events": {
+          "dpkg_install": true,
+          "dpkg_remove": true,
+          "dpkg_purge": true,
+          "apt_install": true,
+          "apt_purge": true
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Current allocated files only; no deleted-entry carving, journal replay, or full ext4 integrity examination.",
+    "Post-export reference and post-snapshot disk are temporally close and not fully independent populations.",
+    "Package history log entries show past events, not current package state or tunnel use.",
+    "The disk reader was independently checked against 7-Zip for five selected files on a prior derived LV image."
+  ]
+}

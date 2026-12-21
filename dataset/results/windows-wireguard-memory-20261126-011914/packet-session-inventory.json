@@ -1,0 +1,40 @@
+{
+  "pcap_sha256": "17c10440d899e536e603560826c97efab26f04831874fd96c14f255d97b468b5",
+  "method": "Group decoded WireGuard response and transport frames by public receiver indices and direction.",
+  "episodes": [
+    {
+      "initiator": "192.168.56.104",
+      "responder": "192.168.56.105",
+      "initiation_frame": 1,
+      "response_frame": 2,
+      "initiator_index": "0xa9d7f4c6",
+      "responder_index": "0x67c49fa1",
+      "initiator_to_responder": 32,
+      "responder_to_initiator": 30,
+      "transport_in_nominal_dump_window": 3
+    },
+    {
+      "initiator": "192.168.56.105",
+      "responder": "192.168.56.104",
+      "initiation_frame": 62,
+      "response_frame": 65,
+      "initiator_index": "0xe0989c4d",
+      "responder_index": "0xe3ae9457",
+      "initiator_to_responder": 0,
+      "responder_to_initiator": 0,
+      "transport_in_nominal_dump_window": 0
+    },
+    {
+      "initiator": "192.168.56.105",
+      "responder": "192.168.56.104",
+      "initiation_frame": 68,
+      "response_frame": 69,
+      "initiator_index": "0x8f45347f",
+      "responder_index": "0x3d10e780",
+      "initiator_to_responder": 57,
+      "responder_to_initiator": 56,
+      "transport_in_nominal_dump_window": 1
+    }
+  ],
+  "note": "Capture associations by packet metadata only. Dump overlap compares different clocks and is nominal."
+}

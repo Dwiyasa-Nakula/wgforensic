@@ -1,0 +1,33 @@
+﻿{
+    "provider_registered":  true,
+    "events":  [
+                   {
+                       "utc":  "2026-11-27T03:31:28.0185815Z",
+                       "id":  7045,
+                       "record_id":  954,
+                       "provider":  "Service Control Manager",
+                       "message":  "A service was installed in the system.\r\n\r\nService Name:  OpenVPN Connect 3.x Connector\r\nService File Name:  \"C:\\Program Files\\OpenVPN Connect\\ovpnconnector.exe\" run\r\nService Type:  user mode service\r\nService Start Type:  auto start\r\nService Account:  LocalSystem"
+                   },
+                   {
+                       "utc":  "2026-11-27T03:30:43.5444518Z",
+                       "id":  7045,
+                       "record_id":  952,
+                       "provider":  "Service Control Manager",
+                       "message":  "A service was installed in the system.\r\n\r\nService Name:  OpenVPN Connect Helper Service\r\nService File Name:  \"C:\\Program Files\\OpenVPN Connect\\ovpnhelper_service.exe\"\r\nService Type:  user mode service\r\nService Start Type:  auto start\r\nService Account:  LocalSystem"
+                   },
+                   {
+                       "utc":  "2026-11-27T03:30:42.8271086Z",
+                       "id":  7045,
+                       "record_id":  951,
+                       "provider":  "Service Control Manager",
+                       "message":  "A service was installed in the system.\r\n\r\nService Name:  OpenVPN Agent agent_ovpnconnect\r\nService File Name:  \"C:\\Program Files\\OpenVPN Connect\\agent_ovpnconnect.exe\"\r\nService Type:  user mode service\r\nService Start Type:  auto start\r\nService Account:  LocalSystem"
+                   },
+                   {
+                       "utc":  "2026-11-27T03:30:38.0460853Z",
+                       "id":  7045,
+                       "record_id":  948,
+                       "provider":  "Service Control Manager",
+                       "message":  "A service was installed in the system.\r\n\r\nService Name:  TAP-Windows Adapter V9 for OpenVPN Connect\r\nService File Name:  \\SystemRoot\\System32\\drivers\\tap_ovpnconnect.sys\r\nService Type:  kernel mode driver\r\nService Start Type:  demand start\r\nService Account:  "
+                   }
+               ]
+}

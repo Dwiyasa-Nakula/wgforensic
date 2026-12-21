@@ -1,0 +1,15 @@
+﻿{
+    "run_id":  "linux-S5b-03",
+    "scenario_id":  "S5b",
+    "status":  "trace_collected",
+    "vm_name":  "WGCleanENV",
+    "nic_number":  2,
+    "trace_start_utc":  "2026-11-10T09:53:07.2777865Z",
+    "trace_stop_utc":  "2026-11-10T09:56:31.4810730Z",
+    "segment":  "Main",
+    "pcap_path":  "outer.pcap",
+    "pcap_bytes":  6194588,
+    "pcap_sha256":  "210e50e7d3fe2a0561eca8901e51db6f4872b61d45aae49af4d2efa9e5a81868",
+    "note":  "lifecycle-study collector record; scenario actions and peer ground truth are separate.",
+    "stop_method":  "controlvm trace off"
+}

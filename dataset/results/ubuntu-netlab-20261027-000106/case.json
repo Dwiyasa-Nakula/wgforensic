@@ -1,0 +1,370 @@
+{
+  "case_id": "ubuntu-netlab-20261027-000106",
+  "correlations": [
+    {
+      "authentication_proven": false,
+      "initiation_packet": 16,
+      "initiator_candidate_receiver_public_key": "G9/l2SWinubLxfbvaCv18bkd62aTgaC+xKBMGLHK3ik=",
+      "responder_candidate_receiver_public_key": "b3mmvU0mQTMafg6r1+R4MXy7LWey3UJ+oWwo/iPSU3U=",
+      "response_packet": 17,
+      "type": "initiation_response_observed"
+    }
+  ],
+  "created": "2026-10-29T09:04:25.141760Z",
+  "evidence": [
+    {
+      "kind": "directory",
+      "note": "Synthetic public-key configuration generated for an isolated network lab; not a VM disk extraction. Copied with SCP timestamp preservation.",
+      "path": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\evidence",
+      "sha256": null,
+      "size": null
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/etc/wireguard/wg-lab.conf",
+      "sha256": "371f646c8b1021baa571c6341c3e5dabf2139c8c454609ca37b0da53ec95ee16",
+      "size": 214
+    },
+    {
+      "kind": "pcap",
+      "note": "",
+      "path": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap",
+      "sha256": "03ba91a35824f405ef0558c13626442abb0fb7ee0ec26d899746aa9041fd192f",
+      "size": 5480
+    }
+  ],
+  "examiner": "Research pilot",
+  "findings": [
+    {
+      "category": "config",
+      "confidence": "confirmed",
+      "data": {
+        "addresses": [
+          "10.239.0.1/32"
+        ],
+        "deleted": false,
+        "dns": [],
+        "file_times": {
+          "atime": "2026-10-29T09:04:03.222856Z",
+          "crtime": "2026-10-26T17:05:59.413986Z",
+          "ctime": null,
+          "mtime": "2026-10-26T17:01:14Z"
+        },
+        "format": "wg-quick",
+        "full_tunnel": false,
+        "fwmark": null,
+        "hooks": {},
+        "listen_port": null,
+        "mtu": null,
+        "name": "wg-lab",
+        "peers": [
+          {
+            "allowed_ips": [
+              "10.239.0.2/32"
+            ],
+            "endpoint": "172.31.254.2:51820",
+            "line": 4,
+            "persistent_keepalive": null,
+            "preshared_key": null,
+            "public_key": "G9/l2SWinubLxfbvaCv18bkd62aTgaC+xKBMGLHK3ik="
+          }
+        ],
+        "private_key": null,
+        "public_key": "b3mmvU0mQTMafg6r1+R4MXy7LWey3UJ+oWwo/iPSU3U=",
+        "table": null,
+        "warnings": []
+      },
+      "description": "1 peer(s): G9/l2SWinu… → 172.31.254.2:51820. Addresses: 10.239.0.1/32",
+      "id": "F00001",
+      "level": "configuration",
+      "locator": null,
+      "method": "wg-quick config parser",
+      "source": "/etc/wireguard/wg-lab.conf",
+      "source_sha256": "371f646c8b1021baa571c6341c3e5dabf2139c8c454609ca37b0da53ec95ee16",
+      "timestamp": "2026-10-26T17:01:14Z",
+      "timestamp_note": "file mtime",
+      "title": "WireGuard wg-quick configuration 'wg-lab'"
+    },
+    {
+      "category": "config",
+      "confidence": "confirmed",
+      "data": {
+        "atime": "2026-10-29T09:04:25.158184Z",
+        "crtime": "2026-10-26T17:05:59.406482Z",
+        "ctime": null,
+        "mtime": "2026-10-26T17:01:14Z"
+      },
+      "description": "",
+      "id": "F00002",
+      "level": "presence",
+      "locator": null,
+      "method": "file inventory",
+      "source": "/etc/wireguard",
+      "source_sha256": null,
+      "timestamp": "2026-10-26T17:01:14Z",
+      "timestamp_note": "directory mtime (last add/remove)",
+      "title": "/etc/wireguard directory exists"
+    },
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "candidate_receiver_public_key": "G9/l2SWinubLxfbvaCv18bkd62aTgaC+xKBMGLHK3ik=",
+        "destination_ip": "172.31.254.2",
+        "destination_port": 51820,
+        "mac1_matches_candidate_key": true,
+        "packet_bytes": 148,
+        "sender_index": 308559592,
+        "source_ip": "172.31.254.1",
+        "source_port": 51821
+      },
+      "description": "Packet observation; MAC1 or packet structure alone does not prove peer authentication.",
+      "id": "F00003",
+      "level": "handshake",
+      "locator": "packet 3",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap",
+      "source_sha256": "03ba91a35824f405ef0558c13626442abb0fb7ee0ec26d899746aa9041fd192f",
+      "timestamp": "2026-10-26T17:01:15.062930Z",
+      "timestamp_note": "capture timestamp (UTC)",
+      "title": "WireGuard handshake initiation observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820)"
+    },
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "candidate_receiver_public_key": "G9/l2SWinubLxfbvaCv18bkd62aTgaC+xKBMGLHK3ik=",
+        "destination_ip": "172.31.254.2",
+        "destination_port": 51820,
+        "mac1_matches_candidate_key": true,
+        "packet_bytes": 148,
+        "sender_index": 794236999,
+        "source_ip": "172.31.254.1",
+        "source_port": 51821
+      },
+      "description": "Packet observation; MAC1 or packet structure alone does not prove peer authentication.",
+      "id": "F00004",
+      "level": "handshake",
+      "locator": "packet 16",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap",
+      "source_sha256": "03ba91a35824f405ef0558c13626442abb0fb7ee0ec26d899746aa9041fd192f",
+      "timestamp": "2026-10-26T17:01:20.248644Z",
+      "timestamp_note": "capture timestamp (UTC)",
+      "title": "WireGuard handshake initiation observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820)"
+    },
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "candidate_receiver_public_key": "b3mmvU0mQTMafg6r1+R4MXy7LWey3UJ+oWwo/iPSU3U=",
+        "correlated_initiation_packet": 16,
+        "destination_ip": "172.31.254.1",
+        "destination_port": 51821,
+        "mac1_matches_candidate_key": true,
+        "packet_bytes": 92,
+        "receiver_index": 794236999,
+        "sender_index": 1090716708,
+        "source_ip": "172.31.254.2",
+        "source_port": 51820
+      },
+      "description": "Packet observation; MAC1 or packet structure alone does not prove peer authentication.",
+      "id": "F00005",
+      "level": "handshake",
+      "locator": "packet 17",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap",
+      "source_sha256": "03ba91a35824f405ef0558c13626442abb0fb7ee0ec26d899746aa9041fd192f",
+      "timestamp": "2026-10-26T17:01:20.251330Z",
+      "timestamp_note": "capture timestamp (UTC)",
+      "title": "WireGuard handshake response observed (outer 172.31.254.2:51820 -> 172.31.254.1:51821)"
+    },
+    {
+      "category": "network",
+      "confidence": "probable",
+      "data": {
+        "count": 1,
+        "destination_ip": "172.31.254.2",
+        "destination_port": 51820,
+        "last_timestamp": "2026-10-26T17:01:20.251408+00:00",
+        "receiver_index": 1090716708,
+        "source_ip": "172.31.254.1",
+        "source_port": 51821,
+        "udp_payload_bytes": 32
+      },
+      "description": "1 packet(s), 32 UDP payload bytes; encrypted contents are unknown.",
+      "id": "F00006",
+      "level": "context",
+      "locator": "packet 18",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap",
+      "source_sha256": "03ba91a35824f405ef0558c13626442abb0fb7ee0ec26d899746aa9041fd192f",
+      "timestamp": "2026-10-26T17:01:20.251408Z",
+      "timestamp_note": "first capture timestamp (UTC)",
+      "title": "WireGuard keepalive packets observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820)"
+    },
+    {
+      "category": "network",
+      "confidence": "possible",
+      "data": {
+        "count": 7,
+        "destination_ip": "172.31.254.2",
+        "destination_port": 51820,
+        "last_timestamp": "2026-10-26T17:01:21.212688+00:00",
+        "receiver_index": 1090716708,
+        "source_ip": "172.31.254.1",
+        "source_port": 51821,
+        "udp_payload_bytes": 800
+      },
+      "description": "7 packet(s), 800 UDP payload bytes; encrypted contents are unknown.",
+      "id": "F00007",
+      "level": "activity",
+      "locator": "packet 20",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap",
+      "source_sha256": "03ba91a35824f405ef0558c13626442abb0fb7ee0ec26d899746aa9041fd192f",
+      "timestamp": "2026-10-26T17:01:21.077713Z",
+      "timestamp_note": "first capture timestamp (UTC)",
+      "title": "WireGuard transport packets observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820)"
+    },
+    {
+      "category": "network",
+      "confidence": "possible",
+      "data": {
+        "count": 6,
+        "destination_ip": "172.31.254.1",
+        "destination_port": 51821,
+        "last_timestamp": "2026-10-26T17:01:21.213519+00:00",
+        "receiver_index": 794236999,
+        "source_ip": "172.31.254.2",
+        "source_port": 51820,
+        "udp_payload_bytes": 1808
+      },
+      "description": "6 packet(s), 1808 UDP payload bytes; encrypted contents are unknown.",
+      "id": "F00008",
+      "level": "activity",
+      "locator": "packet 21",
+      "method": "PCAP protocol structure parser",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap",
+      "source_sha256": "03ba91a35824f405ef0558c13626442abb0fb7ee0ec26d899746aa9041fd192f",
+      "timestamp": "2026-10-26T17:01:21.080178Z",
+      "timestamp_note": "first capture timestamp (UTC)",
+      "title": "WireGuard transport packets observed (outer 172.31.254.2:51820 -> 172.31.254.1:51821)"
+    }
+  ],
+  "os_profile": "linux",
+  "peers": [
+    {
+      "allowed_ips": [],
+      "endpoint": null,
+      "has_psk": false,
+      "name": "wg-lab",
+      "public_key": "b3mmvU0mQTMafg6r1+R4MXy7LWey3UJ+oWwo/iPSU3U=",
+      "role": "interface",
+      "sources": [
+        "/etc/wireguard/wg-lab.conf"
+      ]
+    },
+    {
+      "allowed_ips": [
+        "10.239.0.2/32"
+      ],
+      "endpoint": "172.31.254.2:51820",
+      "has_psk": false,
+      "name": "wg-lab",
+      "public_key": "G9/l2SWinubLxfbvaCv18bkd62aTgaC+xKBMGLHK3ik=",
+      "role": "peer",
+      "sources": [
+        "/etc/wireguard/wg-lab.conf"
+      ]
+    }
+  ],
+  "redacted": true,
+  "sessions": [],
+  "timeline": [
+    {
+      "confidence": "confirmed",
+      "description": "WireGuard wg-quick configuration 'wg-lab'",
+      "event": "config_file_modified",
+      "finding_id": "F00001",
+      "source": "/etc/wireguard/wg-lab.conf",
+      "timestamp": "2026-10-26T17:01:14Z",
+      "timestamp_note": "file mtime"
+    },
+    {
+      "confidence": "confirmed",
+      "description": "/etc/wireguard directory exists",
+      "event": "wireguard_dir_changed",
+      "finding_id": "F00002",
+      "source": "/etc/wireguard",
+      "timestamp": "2026-10-26T17:01:14Z",
+      "timestamp_note": "directory mtime (last add/remove)"
+    },
+    {
+      "confidence": "probable",
+      "description": "WireGuard handshake initiation observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820)",
+      "event": "wg_initiation",
+      "finding_id": "F00003",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap @ packet 3",
+      "timestamp": "2026-10-26T17:01:15.062930Z",
+      "timestamp_note": "capture timestamp (UTC)"
+    },
+    {
+      "confidence": "probable",
+      "description": "WireGuard handshake initiation observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820)",
+      "event": "wg_initiation",
+      "finding_id": "F00004",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap @ packet 16",
+      "timestamp": "2026-10-26T17:01:20.248644Z",
+      "timestamp_note": "capture timestamp (UTC)"
+    },
+    {
+      "confidence": "probable",
+      "description": "WireGuard handshake response observed (outer 172.31.254.2:51820 -> 172.31.254.1:51821)",
+      "event": "wg_response",
+      "finding_id": "F00005",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap @ packet 17",
+      "timestamp": "2026-10-26T17:01:20.251330Z",
+      "timestamp_note": "capture timestamp (UTC)"
+    },
+    {
+      "confidence": "probable",
+      "description": "WireGuard keepalive packets observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820)",
+      "event": "wg_keepalive",
+      "finding_id": "F00006",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap @ packet 18",
+      "timestamp": "2026-10-26T17:01:20.251408Z",
+      "timestamp_note": "first capture timestamp (UTC)"
+    },
+    {
+      "confidence": "possible",
+      "description": "WireGuard transport packets observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820)",
+      "event": "wg_transport",
+      "finding_id": "F00007",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap @ packet 20",
+      "timestamp": "2026-10-26T17:01:21.077713Z",
+      "timestamp_note": "first capture timestamp (UTC)"
+    },
+    {
+      "confidence": "possible",
+      "description": "WireGuard transport packets observed (outer 172.31.254.2:51820 -> 172.31.254.1:51821)",
+      "event": "wg_transport",
+      "finding_id": "F00008",
+      "source": "<WORKSPACE>/vm-data\\preserved\\wg-netlab-20261027-000106\\traffic.pcap @ packet 21",
+      "timestamp": "2026-10-26T17:01:21.080178Z",
+      "timestamp_note": "first capture timestamp (UTC)"
+    },
+    {
+      "confidence": "probable",
+      "description": "Config 'wg-lab' created",
+      "event": "config_file_created",
+      "finding_id": "F00001",
+      "source": "/etc/wireguard/wg-lab.conf",
+      "timestamp": "2026-10-26T17:05:59.413986Z",
+      "timestamp_note": "file crtime"
+    }
+  ],
+  "tool_version": "0.1.0",
+  "warnings": []
+}

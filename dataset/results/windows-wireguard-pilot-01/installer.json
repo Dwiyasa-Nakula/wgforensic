@@ -1,0 +1,15 @@
+﻿{
+    "download_utc":  "2026-11-23T03:32:05.2112225Z",
+    "source":  "https://download.wireguard.com/windows-client/wireguard-amd64-1.1.1.msi",
+    "msi_sha256":  "7BFED60AD61B785C914B38B61555A975488E1D3EC472DBFB2FCDF498FCA75242",
+    "signature_status":  "Valid",
+    "signer":  "CN=WireGuard LLC, O=WireGuard LLC, S=Colorado, C=US, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Ohio, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=4227913",
+    "signer_thumbprint":  "1B3AFA5E2A76BB51F00020002DCCADB165689C33",
+    "msi_exit_code":  0,
+    "product_version":  "1.1.1",
+    "binary_sha256":  "04C71FB1A555A6ACE40D3AE9113C90C4829D7CA1D6C903FD20A8D41A0E2BEF94",
+    "install_utc":  "2026-11-23T03:33:11.5242035Z",
+    "services":  [
+
+                 ]
+}

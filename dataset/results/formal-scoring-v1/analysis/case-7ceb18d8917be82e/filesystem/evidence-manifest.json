@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "directory",
+    "note": "Sanitized selected-source export; not a disk image.",
+    "path": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-7ceb18d8917be82e\\evidence",
+    "sha256": null,
+    "size": null
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/etc/wireguard/wg0.conf",
+    "sha256": "b6cc9762aaa76626442016e3e5fffcbad997c672269552a6c014263a76469adf",
+    "size": 229
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/lib/dpkg/status",
+    "sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283",
+    "size": 1616835
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/apt/history.log",
+    "sha256": "c27086584b31ab223d95d9607a74480413d6872bf6f76d6455f6fcd7c0e8b9df",
+    "size": 82568
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/dpkg.log",
+    "sha256": "fe29fc978e747c7ed69a62231aad160f951afd76cedb62927594e830b8770407",
+    "size": 872010
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/syslog",
+    "sha256": "eba8baf636fe55290d63f6583c1e97c5557932067fc2e847502f718dbb337877",
+    "size": 439
+  }
+]

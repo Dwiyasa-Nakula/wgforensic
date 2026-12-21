@@ -1,0 +1,3 @@
+run_id,scenario,status,evidence_or_findings,pcap_sha256,installed_psk_epochs,notes
+rosenpass-preflight-20261103-233839,S7-development-preflight,preflight_failed,results/rosenpass-preflight-20261103-233839/findings.md,,,Native/OCI archive selection ambiguity; no network run; selector corrected.
+rosenpass-20261103-234948,S7-development-pilot,complete,vm-data/wg-rosenpass-20261103-234948,87b77e2fe0c37b64c0c1f86d3bdad0637d98cfea96944a0ce545c7b71314e49c,2,"Excluded from 30 held-out runs. Initial PSK gate, hybrid WG workload and two native installed-key epochs verified; no matching S7 RAM/disk checkpoint provided."

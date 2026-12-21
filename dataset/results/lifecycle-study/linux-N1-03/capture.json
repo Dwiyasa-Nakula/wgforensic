@@ -1,0 +1,15 @@
+﻿{
+    "run_id":  "linux-N1-03",
+    "scenario_id":  "N1",
+    "status":  "trace_collected",
+    "vm_name":  "WGCleanENV",
+    "nic_number":  2,
+    "trace_start_utc":  "2026-11-10T04:43:23.8245114Z",
+    "trace_stop_utc":  "2026-11-10T04:44:49.6340451Z",
+    "segment":  "Main",
+    "pcap_path":  "outer.pcap",
+    "pcap_bytes":  3021523,
+    "pcap_sha256":  "2499bead3532a86ccb6a1698c7a90433d1a7c395e2c15c63c310a750c3373626",
+    "note":  "lifecycle-study collector record; scenario actions and peer ground truth are separate.",
+    "stop_method":  "controlvm trace off"
+}

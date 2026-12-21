@@ -1,0 +1,8 @@
+2026-11-29T16:04:25.037093+00:00 ubuntu2204 systemd[1]: Started windows-tailscale-pilot-01-inner.service - /usr/bin/tcpdump -i tailscale0 -nn -s0 -U -Z ubuntu -w /tmp/tailscale-evidence-windows-pilot-01/inner.pcap "host 100.69.83.46 and host 100.103.23.90 and (tcp port 18080 or udp port 15353)".
+2026-11-29T16:04:25.404369+00:00 ubuntu2204 tcpdump[7414]: tcpdump: listening on tailscale0, link-type RAW (Raw IP), snapshot length 262144 bytes
+2026-11-29T16:07:22.371524+00:00 ubuntu2204 systemd[1]: Stopping windows-tailscale-pilot-01-inner.service - /usr/bin/tcpdump -i tailscale0 -nn -s0 -U -Z ubuntu -w /tmp/tailscale-evidence-windows-pilot-01/inner.pcap "host 100.69.83.46 and host 100.103.23.90 and (tcp port 18080 or udp port 15353)"...
+2026-11-29T16:07:22.384141+00:00 ubuntu2204 tcpdump[7414]: 24 packets captured
+2026-11-29T16:07:22.384141+00:00 ubuntu2204 tcpdump[7414]: 24 packets received by filter
+2026-11-29T16:07:22.384141+00:00 ubuntu2204 tcpdump[7414]: 0 packets dropped by kernel
+2026-11-29T16:07:22.413632+00:00 ubuntu2204 systemd[1]: windows-tailscale-pilot-01-inner.service: Deactivated successfully.
+2026-11-29T16:07:22.418702+00:00 ubuntu2204 systemd[1]: Stopped windows-tailscale-pilot-01-inner.service - /usr/bin/tcpdump -i tailscale0 -nn -s0 -U -Z ubuntu -w /tmp/tailscale-evidence-windows-pilot-01/inner.pcap "host 100.69.83.46 and host 100.103.23.90 and (tcp port 18080 or udp port 15353)".

@@ -1,0 +1,8 @@
+2026-11-27T03:44:01.578497+00:00 ubuntu2204 systemd[1]: Started windows-openvpn-pilot-01-inner.service - /usr/bin/tcpdump -i ovpnwinpilot -nn -s0 -U -Z ubuntu -w /tmp/ovpn-evidence-windows-openvpn-pilot-01/inner-memory-icmp.pcap "icmp and host 10.240.0.1 and host 10.240.0.2".
+2026-11-27T03:44:01.735789+00:00 ubuntu2204 tcpdump[12264]: tcpdump: listening on ovpnwinpilot, link-type RAW (Raw IP), snapshot length 262144 bytes
+2026-11-27T03:48:50.776728+00:00 ubuntu2204 systemd[1]: Stopping windows-openvpn-pilot-01-inner.service - /usr/bin/tcpdump -i ovpnwinpilot -nn -s0 -U -Z ubuntu -w /tmp/ovpn-evidence-windows-openvpn-pilot-01/inner-memory-icmp.pcap "icmp and host 10.240.0.1 and host 10.240.0.2"...
+2026-11-27T03:48:50.810700+00:00 ubuntu2204 tcpdump[12264]: 210 packets captured
+2026-11-27T03:48:50.810700+00:00 ubuntu2204 tcpdump[12264]: 210 packets received by filter
+2026-11-27T03:48:50.810700+00:00 ubuntu2204 tcpdump[12264]: 0 packets dropped by kernel
+2026-11-27T03:48:50.843761+00:00 ubuntu2204 systemd[1]: windows-openvpn-pilot-01-inner.service: Deactivated successfully.
+2026-11-27T03:48:50.844209+00:00 ubuntu2204 systemd[1]: Stopped windows-openvpn-pilot-01-inner.service - /usr/bin/tcpdump -i ovpnwinpilot -nn -s0 -U -Z ubuntu -w /tmp/ovpn-evidence-windows-openvpn-pilot-01/inner-memory-icmp.pcap "icmp and host 10.240.0.1 and host 10.240.0.2".

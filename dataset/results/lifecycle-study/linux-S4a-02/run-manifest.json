@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-11-10T07:16:00.886699+00:00",
+  "run_id": "linux-S4a-02",
+  "scenario_id": "S4a",
+  "replicate": 2,
+  "status": "collected",
+  "baseline_snapshot_uuid": "d136ee20-41b8-4c48-98f7-f6700fb2500a",
+  "preflight_path": "<WORKSPACE>/results\\formal-preflight\\preflight-20261110-060258.json",
+  "preflight_sha256": "cfbb5f06c0ec319469d72ed07d3ece62ad4692646d17f3884740b3c028411a62",
+  "post_snapshot_uuid": "91c07da6-2676-4ddc-8425-986cc91401cf",
+  "verification_path": "<WORKSPACE>/results\\lifecycle-study\\linux-S4a-02\\verification.json",
+  "verification_sha256": "b6d0f93c4abd2671a054cbe69a07b620972ca781caf7d97619557ffc1e8472d1",
+  "disk_chain_path": "<WORKSPACE>/results\\lifecycle-study\\linux-S4a-02\\disk-chain.json",
+  "disk_chain_sha256": "942611a1167702db3c136de5568e7eb439ccfb9a2dd8a679565686dbcc260aa4",
+  "baseline_disk_chain_sha256": "0e00870dfd96ae417fadbac07ad284df93c3350d9884b11d45af4a7302ada665",
+  "pcap_sha256": "0d865ead3f4b0b4b5fac535414ccdfb564aa1adba46fa80ec34de6ee23413a74",
+  "after_restart_pcap_sha256": null,
+  "paired_views": {
+    "pre": {
+      "live_manifest": "<WORKSPACE>/vm-data\\wg-live-linux-S4a-02-pre\\manifest.json",
+      "live_manifest_sha256": "b4b85b757c8fce04cb8b987dceb8346e61aee166405778efcb7cb9d8519ee510",
+      "sanitized_export_manifest": "<WORKSPACE>/vm-data\\wg-pilot-linux-S4a-02-pre\\export-manifest.json",
+      "sanitized_export_manifest_sha256": "b0e1ae35843a7892404752855510af6a21559464565436c7546bf4987cbdf096"
+    },
+    "post": {
+      "live_manifest": "<WORKSPACE>/vm-data\\wg-live-linux-S4a-02-post\\manifest.json",
+      "live_manifest_sha256": "4068a86cf03927d905bd22f0b68082452cff116020e88206a6af138d51cf1a2e",
+      "sanitized_export_manifest": "<WORKSPACE>/vm-data\\wg-pilot-linux-S4a-02-post\\export-manifest.json",
+      "sanitized_export_manifest_sha256": "3397f604ad943102c4de2a90201aa4e2555921a38e2a8538422b6b13109c5932"
+    }
+  },
+  "ground_truth_manifest": "<WORKSPACE>/results\\lifecycle-study\\linux-S4a-02\\ground-truth-manifest.json",
+  "clock_checks": {
+    "client": {
+      "guest_minus_host_before_ms": -85.227,
+      "guest_minus_host_after_ms": 21.204,
+      "offset_shift_ms": 106.431,
+      "best_half_round_trip_before_ms": 3.785,
+      "best_half_round_trip_after_ms": 2.037,
+      "host_synchronized_before": true,
+      "host_synchronized_after": true,
+      "subsecond_timing_qualified": false
+    },
+    "peer": {
+      "guest_minus_host_before_ms": -25.133,
+      "guest_minus_host_after_ms": 67.566,
+      "offset_shift_ms": 92.699,
+      "best_half_round_trip_before_ms": 3.305,
+      "best_half_round_trip_after_ms": 2.618,
+      "host_synchronized_before": true,
+      "host_synchronized_after": true,
+      "subsecond_timing_qualified": true
+    }
+  },
+  "subsecond_timing_qualified": false,
+  "limitations": [
+    "No independent accuracy or persistence score has been calculated.",
+    "The post snapshot VDI chain remains in VirtualBox; no full clone is implied by its hashes."
+  ]
+}

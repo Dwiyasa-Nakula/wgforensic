@@ -1,0 +1,137 @@
+{
+  "run_id": "linux-S5a-02",
+  "scenario_id": "S5a",
+  "rehearsal_only": false,
+  "checks": {
+    "main_capture_hash_and_size": true,
+    "main_capture_identity": true,
+    "main_capture_handshake_and_transport": true,
+    "restart_capture_if_required": true,
+    "restart_capture_identity": true,
+    "pre_live_hashes": true,
+    "post_live_hashes": true,
+    "pre_export_hashes": true,
+    "post_export_hashes": true,
+    "paired_bundle_identity": true,
+    "pre_active_post_inactive": true,
+    "pre_package_pinned": true,
+    "post_package_expected": true,
+    "pre_config_redacted": true,
+    "post_config_expected": true,
+    "client_peer_identity": true,
+    "peer_ground_truth_hashes": true,
+    "http_dns_workload_matches_peer": true,
+    "declared_action_and_boot": true,
+    "post_snapshot_present": true,
+    "client_peer_clock_records": true
+  },
+  "all_checks_passed": true,
+  "post_snapshot_uuid": "a0920e44-cf31-4f91-9f7a-843b7110b59c",
+  "main_capture": {
+    "record": {
+      "run_id": "linux-S5a-02",
+      "scenario_id": "S5a",
+      "status": "trace_collected",
+      "vm_name": "WGCleanENV",
+      "nic_number": 2,
+      "trace_start_utc": "2026-11-10T09:26:48.4753355Z",
+      "trace_stop_utc": "2026-11-10T09:29:57.7224549Z",
+      "segment": "Main",
+      "pcap_path": "outer.pcap",
+      "pcap_bytes": 6174063,
+      "pcap_sha256": "5aedb8f1bb0f26e290818cd2fc6326bfeb8358d4765c9e4cc9573dbcfbcd189c",
+      "note": "lifecycle-study collector record; scenario actions and peer ground truth are separate.",
+      "stop_method": "controlvm trace off"
+    },
+    "valid": true,
+    "wireguard_types": {
+      "initiation": 1,
+      "response": 1,
+      "keepalive": 4,
+      "transport": 14
+    },
+    "udp_51820_packets": 20
+  },
+  "after_restart_capture": null,
+  "pre_live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S5a-02-pre",
+    "verified_file_hashes": 26,
+    "wg0": true
+  },
+  "post_live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S5a-02-post",
+    "verified_file_hashes": 26,
+    "wg0": false
+  },
+  "pre_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S5a-02-pre",
+    "verified_file_hashes": 7,
+    "package_version": "1.0.20210914-1ubuntu4",
+    "config_present": true
+  },
+  "post_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S5a-02-post",
+    "verified_file_hashes": 6,
+    "package_version": "1.0.20210914-1ubuntu4",
+    "config_present": false
+  },
+  "peer_ground_truth_hash_failures": [],
+  "action": {
+    "scenario_id": "S5a",
+    "started_utc": "2026-11-10T09:28:40.842767+00:00",
+    "before": {
+      "observed_utc": "2026-11-10T09:28:40.842547+00:00",
+      "boot_id": "e2d8d52a-8e9f-4b6f-9f80-abbe3bbbbab1",
+      "wg0_link_present": true,
+      "wireguard_package": "install ok installed\t1.0.20210914-1ubuntu4",
+      "file_presence": {
+        "/etc/wireguard/wg0.conf": true,
+        "/etc/wireguard/client.key": true,
+        "/etc/wireguard/client.pub": true
+      }
+    },
+    "actions": [
+      {
+        "argv": [
+          "wg-quick",
+          "down",
+          "wg0"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "[#] ip link delete dev wg0\n"
+      },
+      {
+        "argv": [
+          "unlink",
+          "/etc/wireguard/wg0.conf",
+          "/etc/wireguard/client.key",
+          "/etc/wireguard/client.pub"
+        ],
+        "deleted": [
+          "/etc/wireguard/wg0.conf",
+          "/etc/wireguard/client.key",
+          "/etc/wireguard/client.pub"
+        ]
+      }
+    ],
+    "after": {
+      "observed_utc": "2026-11-10T09:28:41.264650+00:00",
+      "boot_id": "e2d8d52a-8e9f-4b6f-9f80-abbe3bbbbab1",
+      "wg0_link_present": false,
+      "wireguard_package": "install ok installed\t1.0.20210914-1ubuntu4",
+      "file_presence": {
+        "/etc/wireguard/wg0.conf": false,
+        "/etc/wireguard/client.key": false,
+        "/etc/wireguard/client.pub": false
+      }
+    },
+    "success": true,
+    "note": "Lab client action record; no private key material was read or exported.",
+    "ended_utc": "2026-11-10T09:28:41.265479+00:00"
+  },
+  "limitations": [
+    "Paired live and sanitized exports do not imply matched pre/post disk images.",
+    "No persistence or accuracy rate is calculated by this integrity verifier."
+  ]
+}

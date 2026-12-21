@@ -1,0 +1,53 @@
+{
+  "outer_pcap_sha256": "100ff6a763e2480a33ff0eccff007cf4016d96b77a77d3677f86dff9ae98dd85",
+  "outer_packets": 475,
+  "outer_opcodes": {
+    "0x07": 3,
+    "0x08": 3,
+    "0x04": 27,
+    "0x05": 14,
+    "0x09": 428
+  },
+  "outer_client_ports": [
+    {
+      "client_port": 51919,
+      "frames": 148,
+      "first_frame": 1,
+      "first_epoch": "1795750359.840859000",
+      "last_frame": 148,
+      "first_client_reset_frame": 1,
+      "first_server_reset_frame": 2
+    },
+    {
+      "client_port": 59369,
+      "frames": 79,
+      "first_frame": 149,
+      "first_epoch": "1795750965.430934000",
+      "last_frame": 227,
+      "first_client_reset_frame": 149,
+      "first_server_reset_frame": 150
+    },
+    {
+      "client_port": 58198,
+      "frames": 248,
+      "first_frame": 228,
+      "first_epoch": "1795751134.024762000",
+      "last_frame": 475,
+      "first_client_reset_frame": 228,
+      "first_server_reset_frame": 229
+    }
+  ],
+  "inner_pcap_sha256": "acaf90bb35765d5a5ea27efde14982cce0efa9f61d21dbc59976f7069d540f18",
+  "inner_packets": 210,
+  "echo_requests": 105,
+  "echo_replies": 105,
+  "paired_echoes": 105,
+  "windows_ping_probe_statuses": {
+    "Success": 105
+  },
+  "kernel_capture_drops": {
+    "outer": 0,
+    "inner": 0
+  },
+  "outer_inner_scope": "Outer capture shows OpenVPN protocol metadata. The inner ICMP capture was taken on the server tunnel interface."
+}

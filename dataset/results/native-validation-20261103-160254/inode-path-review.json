@@ -1,0 +1,31 @@
+{
+  "source": "results/ubuntu-offline-disk-20261030-155319/filesystem-listing.txt",
+  "note": "Names reported by the existing 7-Zip listing, not independent native inode resolution. Unlisted orphan/deleted inodes need further investigation.",
+  "inode_paths": [
+    {
+      "inode": 657894,
+      "path": "var\\log\\syslog"
+    },
+    {
+      "inode": 2621504,
+      "path": "[UNKNOWN]\\2621504"
+    },
+    {
+      "inode": 2621508,
+      "path": "[UNKNOWN]\\2621508"
+    },
+    {
+      "inode": 2621510,
+      "path": "[UNKNOWN]\\2621510"
+    },
+    {
+      "inode": 2621593,
+      "path": "[UNKNOWN]\\2621593"
+    },
+    {
+      "inode": 2621604,
+      "path": "[UNKNOWN]\\2621604"
+    }
+  ],
+  "not_in_directory_listing": []
+}

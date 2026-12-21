@@ -1,0 +1,11 @@
+State  Recv-Q Send-Q    Local Address:Port  Peer Address:PortProcess                                   
+UNCONN 0      0               0.0.0.0:5353       0.0.0.0:*    users:(("avahi-daemon",pid=748,fd=12))   
+UNCONN 0      0               0.0.0.0:631        0.0.0.0:*    users:(("cups-browsed",pid=1291,fd=7))   
+UNCONN 0      0               0.0.0.0:46721      0.0.0.0:*                                             
+UNCONN 0      0               0.0.0.0:46836      0.0.0.0:*    users:(("avahi-daemon",pid=748,fd=14))   
+UNCONN 0      0            127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=489,fd=16))
+UNCONN 0      0         127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=489,fd=14))
+ESTAB  0      0      10.0.2.15%enp0s3:68        10.0.2.2:67   users:(("NetworkManager",pid=847,fd=29)) 
+UNCONN 0      0                  [::]:5353          [::]:*    users:(("avahi-daemon",pid=748,fd=13))   
+UNCONN 0      0                  [::]:46721         [::]:*                                             
+UNCONN 0      0                  [::]:34912         [::]:*    users:(("avahi-daemon",pid=748,fd=15))   

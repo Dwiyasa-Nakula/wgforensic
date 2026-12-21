@@ -1,0 +1,40 @@
+{
+  "hostonly_frames": 89,
+  "hostonly_packet_classes": {
+    "tailscale_discovery_header": 77,
+    "wireguard_type4_header": 12
+  },
+  "hostonly_endpoints": [
+    "192.168.56.1",
+    "192.168.56.105"
+  ],
+  "type4_frames_in_repeat_peer_window": [
+    57,
+    58,
+    59,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "inner_frames": 24,
+  "inner_http_request_frames": [
+    4,
+    16
+  ],
+  "inner_dns_query_frames": [
+    11,
+    23
+  ],
+  "nat_interface_frames": 643,
+  "time_window": "One second on either side of the two repeat workload witness events, measured on U24.",
+  "inner_dns_response_frames": [
+    12,
+    24
+  ]
+}

@@ -1,0 +1,125 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5024 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 19.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 762.00 Tm (WireGuard forensic case) Tj ET
+BT /F1 9.00 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 742.00 Tm (case-1399b5ce7fc069b8 | linux | Examiner: Forensic Analyst | Case created: 2026-11-11T03:06:27.565609Z) Tj ET
+0.920 0.960 0.970 rg 44.00 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 53.00 701.60 Tm (0) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 53.00 685.30 Tm (FINDINGS) Tj ET
+0.920 0.960 0.970 rg 172.25 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 181.25 701.60 Tm (1) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 181.25 685.30 Tm (EVIDENCE ITEMS) Tj ET
+0.920 0.960 0.970 rg 300.50 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 309.50 701.60 Tm (0) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 309.50 685.30 Tm (TIMELINE EVENTS) Tj ET
+0.920 0.960 0.970 rg 428.75 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 437.75 701.60 Tm (1) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 437.75 685.30 Tm (WARNINGS) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 650.60 Tm (This PDF explains the role of each evidence source and presents the observations in a readable order. Counts) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 638.20 Tm (describe records, not independent connections or a measured accuracy rate.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 602.40 Tm (1  What the evidence files mean) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 591.80 m 551.00 591.80 l S
+0.090 0.160 0.240 rg 44.00 556.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 567.80 Tm (FILE TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 567.80 Tm (WHY AN INVESTIGATOR USES IT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 377.00 567.80 Tm (INTERPRETATION LIMIT) Tj ET
+0.970 0.980 0.990 rg 44.00 499.00 507.00 57.80 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 543.00 Tm (Packet capture \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 543.00 Tm (Outer UDP packets with timestamps,) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 531.80 Tm (source/destination IPs, and ports. Shows) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 520.60 Tm (handshake-shaped packets and encrypted traffic) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 509.40 Tm (direction.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 543.00 Tm (Encrypted payload and user activity are not) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 531.80 Tm (visible from outer PCAP alone.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 499.00 m 551.00 499.00 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 482.50 Tm (The evidence register at the end lists every file and SHA-256 that the analyzer recorded. For complete structured fields,) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 470.10 Tm (use case.json.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 433.80 Tm (2  What the findings support) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 423.20 m 551.00 423.20 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 404.70 Tm (A candidate MAC1 match links packet bytes to a possible receiver public key. It does not authenticate the sender. A packet) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 392.30 Tm (source IP is an outer-network address; a WireGuard tunnel IP is a separate address.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 356.00 Tm (4  Investigative highlights) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 345.40 m 551.00 345.40 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 312.00 Tm (6  Timeline) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 301.40 m 551.00 301.40 l S
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 282.40 Tm (No timed events were extracted for this case.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 246.60 Tm (7  Packet correlations) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 236.00 m 551.00 236.00 l S
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 217.00 Tm (No packet correlation was recorded.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 181.20 Tm (8  Warnings and interpretation) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 170.60 m 551.00 170.60 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 151.90 Tm (1 analyzer warning\(s\) are retained. They may limit coverage or confidence; the first entries are below.) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 131.20 Tm (- No structurally valid WireGuard UDP messages found; this does not establish absence of WireGuard activity.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE case-1399b5ce7fc069b8  |  PAGE 1 OF 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2223 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 764.60 Tm (Appendix A  Evidence register) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 754.00 m 551.00 754.00 l S
+0.090 0.160 0.240 rg 44.00 719.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 730.00 Tm (REF / TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 730.00 Tm (FILE OR DIRECTORY) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 362.00 730.00 Tm (INTEGRITY / SIZE) Tj ET
+0.970 0.980 0.990 rg 44.00 672.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 705.70 Tm (E001 Packet capture) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 705.70 Tm (...NMENT/SMT 1/Topik dalam Forensik) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 694.50 Tm (Digital/results/formal-scoring-v1/blind-inputs/cas) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 683.30 Tm (e-1399b5ce7fc069b8/outer.pcap) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 705.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 694.50 Tm (4453613d71cafb4e2991230e45d98805926b02419b246e) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 683.30 Tm (a5ec5c706b209d2fff | 3061575 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 672.40 m 551.00 672.40 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 641.00 Tm (Appendix B  Finding index) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 630.40 m 551.00 630.40 l S
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 611.40 Tm (No findings were extracted.) Tj ET
+BT /F1 8.20 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 590.80 Tm (Source locators, methods, hashes, raw structured fields, and all warnings remain available in case.json and) Tj ET
+BT /F1 8.20 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 578.40 Tm (evidence-manifest.json. This PDF is an explanatory view of those saved records.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE case-1399b5ce7fc069b8  |  PAGE 2 OF 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000005537 00000 n 
+0000005673 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+7947
+%%EOF

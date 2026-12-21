@@ -1,0 +1,4 @@
+Capturing on 'Ethernet 2'
+File: <WORKSPACE>/results\windows-wireguard-pilot-01\host-only-preflight.pcapng
+Packets: 1 Packets: 2 Packets: 3 Packets: 4 Packets captured: 4
+Packets received/dropped on interface 'Ethernet 2': 4/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

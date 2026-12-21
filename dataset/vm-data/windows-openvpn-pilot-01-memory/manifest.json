@@ -1,0 +1,14 @@
+{
+    "acquisition_type":  "virtualbox_running_vm_elf_core",
+    "vm_id":  "f406f760-12d0-4d3d-97cd-f11d9d3334d0",
+    "vm_state_before":  "VMState=\"running\"",
+    "guest_ram_mib":  6163,
+    "started_utc":  "2026-11-27T05:29:42.4866670Z",
+    "completed_utc":  "2026-11-27T05:30:09.2986271Z",
+    "status":  "complete",
+    "vboxmanage_version":  "7.2.22r175245",
+    "core_path":  "<WORKSPACE>/vm-data\\windows-openvpn-pilot-01-memory\\windows-vmcore.elf",
+    "core_size_bytes":  6606241900,
+    "core_sha256":  "cb64a08b5906254f4c21ebf32da97af333ac5b1fc473417aa0007b2b637cfeb0",
+    "note":  "VirtualBox ELF VM core; host-side capture of a running guest, not an AVML LiME or WinPmem raw image."
+}

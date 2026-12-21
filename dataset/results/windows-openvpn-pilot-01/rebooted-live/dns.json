@@ -1,0 +1,37 @@
+﻿[
+    {
+        "InterfaceAlias":  "Local Area Connection",
+        "InterfaceIndex":  6,
+        "ServerAddresses":  [
+
+                            ]
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  8,
+        "ServerAddresses":  [
+                                "192.168.1.1"
+                            ]
+    },
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  9,
+        "ServerAddresses":  [
+
+                            ]
+    },
+    {
+        "InterfaceAlias":  "OpenVPN Connect DCO Adapter",
+        "InterfaceIndex":  5,
+        "ServerAddresses":  [
+
+                            ]
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "ServerAddresses":  [
+
+                            ]
+    }
+]

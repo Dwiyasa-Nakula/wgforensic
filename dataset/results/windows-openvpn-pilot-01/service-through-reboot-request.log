@@ -1,0 +1,30 @@
+2026-11-27T03:32:39.936161+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 VERIFY OK: depth=1, CN=windows-openvpn-pilot-01-ca
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 VERIFY KU OK
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 Validating certificate extended key usage
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 ++ Certificate has EKU (str) TLS Web Client Authentication, expects TLS Web Client Authentication
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 VERIFY EKU OK
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 VERIFY OK: depth=0, CN=windows-openvpn-pilot-01-client
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 peer info: IV_VER=3.11.3
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 peer info: IV_PLAT=win
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 peer info: IV_NCP=2
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 peer info: IV_TCPNL=1
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 peer info: IV_PROTO=8094
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 peer info: IV_MTU=1600
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 peer info: IV_CIPHERS=AES-128-GCM:AES-192-GCM:AES-256-GCM:CHACHA20-POLY1305
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 peer info: IV_AUTO_SESS=1
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 peer info: IV_GUI_VER=ovpnconnect_service_1.2
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 TLS: move_session: dest=TM_ACTIVE src=TM_INITIAL reinit_src=1
+2026-11-27T03:32:39.948409+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 TLS: tls_multi_process: initial untrusted session promoted to trusted
+2026-11-27T03:32:39.959039+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 Control Channel: TLSv1.3, cipher TLSv1.3 TLS_AES_256_GCM_SHA384, peer certificate: 256 bits ECprime256v1, signature: ecdsa-with-SHA256, peer temporary key: 253 bits X25519
+2026-11-27T03:32:39.959039+00:00 ubuntu2204 openvpn[9308]: 192.168.56.106:51919 [windows-openvpn-pilot-01-client] Peer Connection Initiated with [AF_INET]192.168.56.106:51919
+2026-11-27T03:32:39.959039+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 MULTI_sva: pool returned IPv4=10.240.0.2, IPv6=(Not enabled)
+2026-11-27T03:32:39.959039+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 MULTI: Learn: 10.240.0.2 -> windows-openvpn-pilot-01-client/192.168.56.106:51919
+2026-11-27T03:32:39.959039+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 MULTI: primary virtual IP for windows-openvpn-pilot-01-client/192.168.56.106:51919: 10.240.0.2
+2026-11-27T03:32:39.959039+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 SENT CONTROL [windows-openvpn-pilot-01-client]: 'PUSH_REPLY,route-gateway 10.240.0.1,topology subnet,ping 10,ping-restart 60,ifconfig 10.240.0.2 255.255.255.0,peer-id 0,cipher AES-256-GCM,protocol-flags cc-exit tls-ekm dyn-tls-crypt,tun-mtu 1500' (status=1)
+2026-11-27T03:32:39.959039+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 PUSH: Received control message: 'PUSH_REQUEST'
+2026-11-27T03:32:41.018561+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 Data Channel: cipher 'AES-256-GCM', peer-id: 0
+2026-11-27T03:32:41.018561+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 Timers: ping 10, ping-restart 120
+2026-11-27T03:32:41.018561+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt
+2026-11-27T03:37:38.210000+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 CC-EEN exit message received by peer
+2026-11-27T03:37:38.210000+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 Delayed exit in 5 seconds
+2026-11-27T03:37:43.317536+00:00 ubuntu2204 openvpn[9308]: windows-openvpn-pilot-01-client/192.168.56.106:51919 SIGTERM[soft,delayed-exit] received, client-instance exiting

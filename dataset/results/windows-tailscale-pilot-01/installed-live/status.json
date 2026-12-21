@@ -1,0 +1,16 @@
+﻿{
+    "stage":  "installed",
+    "boot_utc":  "2026-11-27T10:31:35.5000000Z",
+    "backend_state":  "NeedsLogin",
+    "service_state":  "Running",
+    "version":  "1.104.7-tfb3b9b296-g0651cc45e",
+    "self":  {
+                 "HostName":  "Win11-VM",
+                 "TailscaleIPs":  null,
+                 "Online":  false,
+                 "InNetworkMap":  false
+             },
+    "lab_peer":  [
+
+                 ]
+}

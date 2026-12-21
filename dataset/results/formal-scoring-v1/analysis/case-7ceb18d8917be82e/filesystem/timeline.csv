@@ -1,0 +1,10 @@
+timestamp,event,description,source,confidence,finding_id,timestamp_note
+2026-11-10T09:53:25Z,package_install,apt install: wireguard-tools,/var/log/apt/history.log @ line 57,confirmed,F00002,apt Start-Date (local time)
+2026-11-10T09:53:26Z,dpkg_install,dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4,/var/log/dpkg.log @ line 11862,confirmed,F00004,dpkg.log (local time)
+2026-11-10T09:53:34Z,config_file_modified,WireGuard wg-quick configuration 'wg0',/etc/wireguard/wg0.conf,confirmed,F00007,file mtime
+2026-11-10T09:53:40.925631Z,module_loaded,WireGuard kernel module 1.0.0 loaded,/var/log/syslog @ line 1,confirmed,F00009,syslog RFC3339
+2026-11-10T09:55:02Z,package_purge,apt purge: wireguard-tools,/var/log/apt/history.log @ line 63,confirmed,F00003,apt Start-Date (local time)
+2026-11-10T09:55:02Z,dpkg_remove,dpkg remove wireguard-tools:amd64 <none>,/var/log/dpkg.log @ line 11876,confirmed,F00005,dpkg.log (local time)
+2026-11-10T09:55:05Z,dpkg_purge,dpkg purge wireguard-tools:amd64 <none>,/var/log/dpkg.log @ line 11886,confirmed,F00006,dpkg.log (local time)
+2026-11-11T03:06:08.670655Z,config_file_created,Config 'wg0' created,/etc/wireguard/wg0.conf,probable,F00007,file crtime
+2026-11-11T03:06:08.670655Z,wireguard_dir_changed,/etc/wireguard directory exists,/etc/wireguard,confirmed,F00008,directory mtime (last add/remove)

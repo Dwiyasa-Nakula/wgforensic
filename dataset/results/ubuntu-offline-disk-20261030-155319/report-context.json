@@ -1,0 +1,70 @@
+{
+  "case_id": "ubuntu-offline-disk-20261030-155319",
+  "scope": "This automated case reads selected files extracted from the 30 October Ubuntu VDI and its saved WireGuard PCAP. The VDI acquisition and later native integrity checks are documented separately in this case's pilot-findings.md and results/independent-validation-20261103/findings.md. The 77 findings include inventory and coverage records; they are not 77 connections.",
+  "related_artifacts": [
+    {
+      "file": "ubuntu-offline-20261030-155319.vdi + acquisition manifest",
+      "value": "Preserved post-mortem disk copy. The manifest records source/copy SHA-256 and acquisition time, anchoring later file extraction to a specific disk state.",
+      "limit": "Matching hashes do not certify filesystem consistency or complete extraction."
+    },
+    {
+      "file": "root-lv.img derivation manifest",
+      "value": "Derived root ext4 working view of the VDI. It allows native filesystem inspection without writing to the preserved VDI.",
+      "limit": "132 sampled mappings matched. The derived image can be deleted and rebuilt from the retained VDI; 7-Zip and read-only fsck still reported issues."
+    },
+    {
+      "file": "/etc/wireguard/ and /tmp/wg-netlab-20261030-223825/",
+      "value": "The system configuration directory was empty in the selected extraction; the public wg-lab.conf and test records were deliberately saved under the pilot directory.",
+      "limit": "The saved synthetic config is not proof of a persistent system tunnel configuration."
+    },
+    {
+      "file": "/var/log/syslog (inode 657894)",
+      "value": "Native debugfs resolved the pathname of the inode with an extent error, directing any future review to a specific system log.",
+      "limit": "Its content was not selected for this automated case; path resolution does not repair the filesystem."
+    }
+  ],
+  "network_roles": [
+    {
+      "role": "VM LAN / SSH",
+      "value": "192.168.1.34",
+      "meaning": "Guest adapter address in the October live collection; not the packet source inside the isolated namespace capture."
+    },
+    {
+      "role": "Outer packet source",
+      "value": "172.31.254.1:51821 (client), 172.31.254.2:51820 (server)",
+      "meaning": "Underlay addresses and ports visible in the WireGuard PCAP, depending on direction."
+    },
+    {
+      "role": "WireGuard tunnel IP",
+      "value": "10.239.0.1 (client), 10.239.0.2 (server)",
+      "meaning": "Addresses assigned inside wg0; not public Internet addresses."
+    }
+  ],
+  "validation": [
+    {
+      "check": "Preserved VDI",
+      "result": "Source and copied VDI SHA-256 matched; 65 comparable saved pilot files on disk matched workstation copies.",
+      "meaning": "Supports provenance for the copied image and those selected files, subject to extraction limits."
+    },
+    {
+      "check": "TShark",
+      "result": "Agreed on 2 initiations, 2 responses, 3 keepalives, 13 other encrypted transport packets and compared handshake fields.",
+      "meaning": "Supports packet classification. MAC1 candidate matches do not authenticate a sender."
+    },
+    {
+      "check": "Native journalctl",
+      "result": "54 files readable; 65,659 entries and 5 module-load timestamps agree. One historical journal failed internal hash verification.",
+      "meaning": "Entry-count agreement does not establish complete journal integrity."
+    },
+    {
+      "check": "Native filesystem",
+      "result": "Read-only e2fsck returned 4. Native debugfs mapped affected inode 657894 to /var/log/syslog.",
+      "meaning": "Filesystem inconsistency and the 7-Zip Headers Error remain unresolved; no repair was performed."
+    }
+  ],
+  "limitations": [
+    "The selected extraction omitted /var/log/syslog. The custom journal parser recorded 32 warnings covering 61 compressed DATA objects it did not decode.",
+    "The public wg-lab.conf under /tmp is a deliberately saved experiment file; /etc/wireguard was empty in this extraction.",
+    "This development case does not measure artifact persistence, recovery rate, precision, recall or memory-key recovery."
+  ]
+}

@@ -1,0 +1,5 @@
+curl	8.5.0-2ubuntu10.16
+tailscale	1.104.7
+active
+/usr/bin/tailscale
+4: tailscale0    inet 100.69.83.46/32 scope global tailscale0\       valid_lft forever preferred_lft forever

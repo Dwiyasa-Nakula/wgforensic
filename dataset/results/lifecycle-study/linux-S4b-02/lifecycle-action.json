@@ -1,0 +1,11 @@
+﻿{
+    "scenario_id":  "S4b",
+    "success":  true,
+    "started_utc":  "2026-11-10T08:51:04.6047606Z",
+    "ssh_returned_utc":  "2026-11-10T08:52:09.2045274Z",
+    "ended_utc":  "2026-11-10T08:55:09.2085040Z",
+    "method":  "VBoxManage controlvm poweroff; startvm",
+    "before_boot_id":  "8dd1dd2b-4e15-417c-a3d2-30e75b3ddf1a",
+    "after_boot_id":  "6c6420d7-8907-47e8-a193-2bf8e39e4bef",
+    "note":  "The S4b pre-restart PCAP was finalized after poweroff; its post-restart PCAP is separate."
+}

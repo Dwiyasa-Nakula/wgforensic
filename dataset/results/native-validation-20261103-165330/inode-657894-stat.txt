@@ -1,0 +1,15 @@
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 657894   Type: regular    Mode:  0640   Flags: 0x80000
+Generation: 1380761062    Version: 0x00000000:00002702
+User:   102   Group:     4   Project:     0   Size: 3657536
+File ACL: 0
+Links: 1   Blockcount: 7152
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6ae4bcb2:a2bc3af8 -- Fri Oct 30 22:50:10 2026
+ atime: 0x6aded042:214da26c -- Mon Oct 26 11:00:02 2026
+ mtime: 0x6ae4bcb2:a2bc3af8 -- Fri Oct 30 22:50:10 2026
+crtime: 0x6aded042:214da26c -- Mon Oct 26 11:00:02 2026
+Size of extra inode fields: 32
+Inode checksum: 0xf1a9470a
+EXTENTS:
+(ETB0):2655862, (0):2705581, (1):2706139, (2):2705621, (3-10):2705636-2705643, (11):3718364, (12-63):42752-42803, (64-511):205760-206207, (512-895):199168-199551

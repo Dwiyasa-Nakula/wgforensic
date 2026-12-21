@@ -1,0 +1,74 @@
+﻿[
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  10,
+        "AddressFamily":  23,
+        "IPAddress":  "fe80::65bc:9b77:dbb3:1f1b%10",
+        "PrefixLength":  64,
+        "Type":  1,
+        "AddressState":  4
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  6,
+        "AddressFamily":  23,
+        "IPAddress":  "fe80::2b97:750d:cc88:1c2%6",
+        "PrefixLength":  64,
+        "Type":  1,
+        "AddressState":  4
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  6,
+        "AddressFamily":  23,
+        "IPAddress":  "fd17:625c:f037:2:d1e8:ef07:f881:3da2",
+        "PrefixLength":  128,
+        "Type":  1,
+        "AddressState":  4
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  6,
+        "AddressFamily":  23,
+        "IPAddress":  "fd17:625c:f037:2:1b91:cbc2:a6d:d3d3",
+        "PrefixLength":  64,
+        "Type":  1,
+        "AddressState":  4
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "AddressFamily":  23,
+        "IPAddress":  "::1",
+        "PrefixLength":  128,
+        "Type":  1,
+        "AddressState":  4
+    },
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  10,
+        "AddressFamily":  2,
+        "IPAddress":  "192.168.56.104",
+        "PrefixLength":  24,
+        "Type":  1,
+        "AddressState":  4
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  6,
+        "AddressFamily":  2,
+        "IPAddress":  "10.0.2.15",
+        "PrefixLength":  24,
+        "Type":  1,
+        "AddressState":  4
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "AddressFamily":  2,
+        "IPAddress":  "127.0.0.1",
+        "PrefixLength":  8,
+        "Type":  1,
+        "AddressState":  4
+    }
+]

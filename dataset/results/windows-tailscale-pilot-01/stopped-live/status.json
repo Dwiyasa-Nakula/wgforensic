@@ -1,0 +1,13 @@
+﻿{
+    "stage":  "stopped",
+    "boot_utc":  "2026-11-29T15:20:09.5000000Z",
+    "backend_state":  null,
+    "service_state":  "Stopped",
+    "version":  null,
+    "self":  {
+
+             },
+    "lab_peer":  [
+
+                 ]
+}

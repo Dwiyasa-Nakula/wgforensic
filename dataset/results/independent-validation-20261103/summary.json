@@ -1,0 +1,36 @@
+{
+  "pcap_checks_agree": true,
+  "packet_counts": {
+    "initiation": 2,
+    "response": 2,
+    "keepalive": 3,
+    "transport": 13
+  },
+  "journal_files": 54,
+  "native_entries": 65659,
+  "custom_entries": 65659,
+  "entry_counts_agree": true,
+  "module_timestamps_agree": true,
+  "all_journal_hashes_unchanged": true,
+  "all_journal_exports_succeeded": true,
+  "journal_verify_passes": 53,
+  "journal_verify_failures": [
+    {
+      "file": "var/log/journal/825a90c416e44700920474daac55bf6d/system@00065ede432f1e50-0ad6e4e191c11f3c.journal~",
+      "native_entries": 2521,
+      "verify_log": "journal-10-verify.txt",
+      "exit_code": 1
+    }
+  ],
+  "filesystem_check_exit_code": 4,
+  "overall": "qualified_agreement_with_unresolved_integrity_issues",
+  "no_repairs_requested": true,
+  "sources": [
+    "independent-pcap-20261103/comparison.json",
+    "native-validation-20261103-155655/native-comparison.json",
+    "native-validation-20261103-160254/native-comparison.json"
+  ],
+  "inode_followup": "native-validation-20261103-165330/findings.md",
+  "syslog_path_confirmed_by_native_debugfs": true,
+  "filesystem_integrity_still_unresolved": true
+}

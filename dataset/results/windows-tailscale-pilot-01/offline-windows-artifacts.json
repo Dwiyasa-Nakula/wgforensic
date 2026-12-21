@@ -1,0 +1,154 @@
+{
+  "created_utc": "2026-11-29T16:30:19.974217+00:00",
+  "snapshot_uuid": null,
+  "disk_chain_manifest_sha256": "81234cabeb908b0cd9a81afdc8092bd889c8ec475ba1b4a7de399cfb6c2bdea5",
+  "method": "Read-only VDI overlay, BitLocker clear protector, and allocated NTFS paths",
+  "parser_versions": {
+    "dissect.fve": "4.6",
+    "dissect.ntfs": "3.16"
+  },
+  "artifacts": [
+    {
+      "path": "\\Program Files\\Tailscale\\tailscale.exe",
+      "status": "file present",
+      "bytes": 17866744,
+      "sha256": "e10279fa2f34996b93525484f14984e8a1afa5ccf713d234f7db9aa33873b007"
+    },
+    {
+      "path": "\\Program Files\\Tailscale\\tailscaled.exe",
+      "status": "file present",
+      "bytes": 26131960,
+      "sha256": "c2382efe345c13d6e1592d6191118c7ecf7abf8a178d071459926e4094492991"
+    },
+    {
+      "path": "\\Program Files\\Tailscale\\tailscale-ipn.exe",
+      "status": "file present",
+      "bytes": 29654008,
+      "sha256": "a9d86321053f50175127ae7af3fb55e87f39d8ef69340f3f59d847b533e68b78"
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\server-state.conf",
+      "status": "file present",
+      "bytes": 2540,
+      "sha256": "f8ed3ff0427c9099da143ce2f5fceee364b11952ce73a464a8c474ccab0280b3"
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\audit-log.json",
+      "status": "file present",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\tailscaled.log.conf",
+      "status": "file present",
+      "bytes": 209,
+      "sha256": "f92e15bc441683022775a7923ae5a55545c232b51bf5aa2090298fe53cec4c89"
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\tailscaled.log1.txt",
+      "status": "file present",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\tailscaled.log2.txt",
+      "status": "file present",
+      "bytes": 498,
+      "sha256": "73f3d35cf76aa0a5dc415879168dae0bdb2e2f363ceccee6857daea11a66b5aa"
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\Logs",
+      "status": "directory present",
+      "entries": [
+        "tailscale-service-20261127T173750-1795775870.txt",
+        "tailscale-service-20261129T213836-1795963116.txt",
+        "tailscale-service-20261129T222049-1795965649.txt"
+      ]
+    },
+    {
+      "path": "\\Users\\vboxuser\\AppData\\Local\\Tailscale",
+      "status": "directory present",
+      "entries": [
+        "Avatars",
+        "tailscale-ipn.log.conf",
+        "tailscale-ipn.log1.txt",
+        "tailscale-ipn.log2.txt"
+      ]
+    },
+    {
+      "path": "\\Windows\\System32\\config\\SYSTEM",
+      "status": "file present",
+      "bytes": 12845056,
+      "sha256": "6979ded5a1787bfb4298eb67881b7acb60f0ec7d56222136c6ef17c93f426a42"
+    },
+    {
+      "path": "\\Windows\\System32\\winevt\\Logs\\System.evtx",
+      "status": "file present",
+      "bytes": 1118208,
+      "sha256": "df5a2dd399b269c29374f0a896e7465cdd4edec76953f987294d74b741ef1c7d"
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261127T173750-1795775870.txt",
+      "status": "file present",
+      "bytes": 25647,
+      "sha256": "1427c7d741c24ce95cb302319cee145dfe4e875e1ee9ef94f32f5a0df3505c08",
+      "selected_marker_counts": {
+        "magicsock": 1,
+        "wgengine": 5,
+        "switching ipn state": 7,
+        "derp": 18
+      }
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261129T213836-1795963116.txt",
+      "status": "file present",
+      "bytes": 8875,
+      "sha256": "80f9a721966180dfc86aafa62b7033f9ed088dbd065e721824902c35db1e3569",
+      "selected_marker_counts": {
+        "magicsock": 1,
+        "wgengine": 5,
+        "switching ipn state": 1,
+        "derp": 3
+      }
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261129T222049-1795965649.txt",
+      "status": "file present",
+      "bytes": 63441,
+      "sha256": "e7e8666fcbe2d18caac54e6e1773d7c8f70734598f630adb9299a6f63266551f",
+      "selected_marker_counts": {
+        "magicsock": 42,
+        "wgengine": 22,
+        "switching ipn state": 10,
+        "derp": 82
+      }
+    }
+  ],
+  "comparison": {
+    "tailscale_executable_install_sha256": "e10279fa2f34996b93525484f14984e8a1afa5ccf713d234f7db9aa33873b007",
+    "tailscale_executable_matches_install": true,
+    "tailscale_state_matches_stopped_live_hash": true
+  },
+  "acquisition_type": "current_powered_off_disk",
+  "partition": {
+    "offset_bytes": 554696704,
+    "size_bytes": 84398833664,
+    "boot_sector_sha256": "1017199945227c05c1b9eaf4ef73964b96743855b263a5e8233dc8fc953e3cc7"
+  },
+  "selected_metadata": {
+    "state_file_examined": true,
+    "json_object": true,
+    "top_level_property_count": 4,
+    "known_field_names_present": [
+      "_machinekey",
+      "_profiles"
+    ],
+    "ntfs_volume": {
+      "volume_information_available": true,
+      "mft_record": 3,
+      "version": "3.1",
+      "flags": 0,
+      "dirty_bit": false
+    }
+  }
+}

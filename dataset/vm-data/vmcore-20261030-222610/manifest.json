@@ -1,0 +1,14 @@
+{
+    "acquisition_type":  "virtualbox_running_vm_elf_core",
+    "vm_id":  "9f2b8c35-8181-436c-bc92-57893c82a5b2",
+    "vm_state_before":  "VMState=\"running\"",
+    "guest_ram_mib":  4096,
+    "started_utc":  "2026-10-30T15:26:11.1519962Z",
+    "completed_utc":  "2026-10-30T15:26:29.0296520Z",
+    "status":  "complete",
+    "vboxmanage_version":  "7.1.8r168469",
+    "core_path":  "<WORKSPACE>/vm-data\\vmcore-20261030-222610\\ubuntu-vmcore.elf",
+    "core_size_bytes":  4317911596,
+    "core_sha256":  "87e8b0f4e95b4022ddcf0ec1112664c87e7be3cc6f387ccb32279c833c7877fd",
+    "note":  "VirtualBox ELF VM core; host-side capture of a running guest, not an AVML LiME or WinPmem raw image."
+}

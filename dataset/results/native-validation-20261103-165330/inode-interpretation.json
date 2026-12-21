@@ -1,0 +1,45 @@
+{
+  "syslog_inode": 657894,
+  "syslog_path_confirmed_by_native_ncheck": true,
+  "orphan_records": [
+    {
+      "inode": 2621604,
+      "size": 4276,
+      "links": 0,
+      "next_orphan": 2621504,
+      "dtime_printed": true
+    },
+    {
+      "inode": 2621504,
+      "size": 4761,
+      "links": 0,
+      "next_orphan": 2621510,
+      "dtime_printed": true
+    },
+    {
+      "inode": 2621510,
+      "size": 32768,
+      "links": 0,
+      "next_orphan": 2621508,
+      "dtime_printed": true
+    },
+    {
+      "inode": 2621508,
+      "size": 64,
+      "links": 0,
+      "next_orphan": 2621593,
+      "dtime_printed": true
+    },
+    {
+      "inode": 2621593,
+      "size": 4276,
+      "links": 0,
+      "next_orphan": 0,
+      "dtime_printed": false
+    }
+  ],
+  "orphans_have_zero_links": true,
+  "original_orphan_paths_resolved": false,
+  "no_repair_or_replay_requested": true,
+  "note": "i_dtime fields in the observed orphan chain are inode pointers, not reliable deletion timestamps. Final zero is also supported by the earlier fsck finding."
+}

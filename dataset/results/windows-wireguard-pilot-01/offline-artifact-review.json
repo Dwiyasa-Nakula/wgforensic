@@ -1,0 +1,95 @@
+﻿{
+    "created_utc":  "2026-11-23T18:00:19.202693+00:00",
+    "snapshot_uuid":  "662fe203-3aaf-46e7-a3e8-8e9486a36bf2",
+    "disk_chain_manifest_sha256":  "7a29e416513f0b6e950105fd46898b7d8c8a5fe18d80ece186abca193687b598",
+    "profile":  {
+                    "path":  "\\ProgramData\\WG-Forensics-Pilot-01\\tunnel-identity\\wg-winpilot-01.conf",
+                    "sha256":  "95298bf0fa564081b7a8e5659b0fde64b36f5b2540f356c67ac9da80b708b264",
+                    "selected_fields":  {
+                                            "private_key_field_present":  true,
+                                            "address":  "10.239.0.1/32",
+                                            "allowedips":  "10.239.0.2/32",
+                                            "endpoint":  "192.168.56.105:51820"
+                                        }
+                },
+    "diagnostic_ring":  {
+                            "path":  "\\Program Files\\WireGuard\\Data\\log.bin",
+                            "sha256":  "d6caa36009078ec4852c8a040c42e89c73e52e5e36c829f676d39643a9715d55",
+                            "format_reference":  "https://git.zx2c4.com/wireguard-windows/tree/ringlogger/ringlogger.go?h=v1.1.1\u0026id=045b6060d57667deaf07b8f0cd32241ed8760916",
+                            "nonempty_records":  63,
+                            "selected_pilot_events":  [
+                                                          {
+                                                              "ring_slot":  0,
+                                                              "unix_ns":  1795452096301962600,
+                                                              "event":  "tunnel startup"
+                                                          },
+                                                          {
+                                                              "ring_slot":  19,
+                                                              "unix_ns":  1795452101104924700,
+                                                              "event":  "startup complete"
+                                                          },
+                                                          {
+                                                              "ring_slot":  20,
+                                                              "unix_ns":  1795452102241642900,
+                                                              "event":  "handshake initiation"
+                                                          },
+                                                          {
+                                                              "ring_slot":  21,
+                                                              "unix_ns":  1795452102251988100,
+                                                              "event":  "handshake response"
+                                                          },
+                                                          {
+                                                              "ring_slot":  24,
+                                                              "unix_ns":  1795452141507190900,
+                                                              "event":  "tunnel shutdown"
+                                                          },
+                                                          {
+                                                              "ring_slot":  42,
+                                                              "unix_ns":  1795453043924842700,
+                                                              "event":  "startup complete"
+                                                          },
+                                                          {
+                                                              "ring_slot":  43,
+                                                              "unix_ns":  1795453177959658600,
+                                                              "event":  "tunnel shutdown"
+                                                          },
+                                                          {
+                                                              "ring_slot":  61,
+                                                              "unix_ns":  1795453585144018200,
+                                                              "event":  "startup complete"
+                                                          },
+                                                          {
+                                                              "ring_slot":  62,
+                                                              "unix_ns":  1795454064522510500,
+                                                              "event":  "tunnel shutdown"
+                                                          }
+                                                      ]
+                        },
+    "event_log_source_hashes":  {
+                                    "\\Windows\\System32\\winevt\\Logs\\System.evtx":  "7733ca1ca3b04c09224eaa423b1df5bc268a445b794d6ae52e8b710a361cc189",
+                                    "\\Windows\\System32\\winevt\\Logs\\Application.evtx":  "2b5951dfeffae052d45fa17238072755b8b9f500a3a54425e831a5bdb6ba662f"
+                                },
+    "selected_windows_events":  [
+                                    {
+                                        "provider":  "MsiInstaller",
+                                        "id":  11707,
+                                        "record_id":  272,
+                                        "utc":  "2026-11-23T03:33:03.4961377Z",
+                                        "scope":  "WireGuard installation"
+                                    },
+                                    {
+                                        "provider":  "MsiInstaller",
+                                        "id":  1033,
+                                        "record_id":  273,
+                                        "utc":  "2026-11-23T03:33:03.4974839Z",
+                                        "scope":  "WireGuard installation"
+                                    },
+                                    {
+                                        "provider":  "Service Control Manager",
+                                        "id":  7045,
+                                        "record_id":  1012,
+                                        "utc":  "2026-11-23T16:41:36.1510767Z",
+                                        "scope":  "pilot tunnel service installed"
+                                    }
+                                ]
+}

@@ -1,0 +1,89 @@
+{
+  "acquisition_type": "rosenpass_namespace_pilot",
+  "status": "complete",
+  "files": [
+    {
+      "path": "_capture.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_dns.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_http.log",
+      "size": 73,
+      "sha256": "61f7a133422a0f7f750af615537efdd75e27197351e0eab81bb23127cf6b0531"
+    },
+    {
+      "path": "client.rosenpass.public",
+      "size": 524160,
+      "sha256": "a30e3bf2af30d616574f73ae37e7d0e8a326fbab4e3b97825282c0102d84a15f"
+    },
+    {
+      "path": "client.rosenpass.stderr.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "client.rosenpass.stdout.log",
+      "size": 262,
+      "sha256": "fa6e5b9cbef5d86f6a1a32499a0bc5bf0b419411651bd840bd381c7de9df41e6"
+    },
+    {
+      "path": "dns-events.jsonl",
+      "size": 96,
+      "sha256": "15d18b6d0b9f710faa2e35b1c96099278df2970a3cbcab986fcc503caad5a725"
+    },
+    {
+      "path": "evidence/etc/wireguard/wg-lab.conf",
+      "size": 214,
+      "sha256": "e4cab8a7ef558a3c837362c411ea1fc2aa99d60f6404807b3af5e12199db8caf"
+    },
+    {
+      "path": "ground-truth.json",
+      "size": 4925,
+      "sha256": "4da39a772294ab505131487638febe7d3ab7250920fe9b659d489f5cf39b5c0c"
+    },
+    {
+      "path": "official-release.json",
+      "size": 10312,
+      "sha256": "b457daaf52957aafad6dec138ba736f0156acc3d4964fe0e0876dcbcd9b5f571"
+    },
+    {
+      "path": "server.rosenpass.public",
+      "size": 524160,
+      "sha256": "c2c9c88f2a94b9451d525543133b08b5bf6328015efb559fbd10bf8bdde9c16d"
+    },
+    {
+      "path": "server.rosenpass.stderr.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "server.rosenpass.stdout.log",
+      "size": 262,
+      "sha256": "17b7ed57df5be4a4bcc46636590c16f7a9f86e7fc669723a09af03bd53b22353"
+    },
+    {
+      "path": "tool-provenance.json",
+      "size": 865,
+      "sha256": "0ffa9c91613690c896a5c4a7de14504b2da1e9dbf9cc03f2af2147e31f07cd16"
+    },
+    {
+      "path": "traffic.pcap",
+      "size": 11650,
+      "sha256": "87b77e2fe0c37b64c0c1f86d3bdad0637d98cfea96944a0ce545c7b71314e49c"
+    },
+    {
+      "path": "workload.bin",
+      "size": 1024,
+      "sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"
+    }
+  ],
+  "private_keys_exported": false,
+  "psk_files_exported": false,
+  "note": "Transient outfile and WG runtime PSKs compared only in memory. Public keys, process notifications and controlled ground truth retained."
+}

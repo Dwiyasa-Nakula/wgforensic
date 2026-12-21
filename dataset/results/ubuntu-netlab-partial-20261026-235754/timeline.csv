@@ -1,0 +1,10 @@
+timestamp,event,description,source,confidence,finding_id,timestamp_note
+2026-10-26T16:58:09.020779Z,wg_initiation,WireGuard handshake initiation observed,<WORKSPACE>/vm-data\wg-netlab-20261026-235754\traffic.pcap @ packet 4,probable,F00003,capture timestamp (UTC)
+2026-10-26T16:58:14.392942Z,wg_initiation,WireGuard handshake initiation observed,<WORKSPACE>/vm-data\wg-netlab-20261026-235754\traffic.pcap @ packet 17,probable,F00004,capture timestamp (UTC)
+2026-10-26T16:58:14.394001Z,wg_response,WireGuard handshake response observed,<WORKSPACE>/vm-data\wg-netlab-20261026-235754\traffic.pcap @ packet 18,probable,F00005,capture timestamp (UTC)
+2026-10-26T16:58:14.395201Z,wg_keepalive,WireGuard keepalive packets observed,<WORKSPACE>/vm-data\wg-netlab-20261026-235754\traffic.pcap @ packet 19,probable,F00006,first capture timestamp (UTC)
+2026-10-26T16:58:14.981648Z,wg_transport,WireGuard transport packets observed,<WORKSPACE>/vm-data\wg-netlab-20261026-235754\traffic.pcap @ packet 22,possible,F00007,first capture timestamp (UTC)
+2026-10-26T16:58:14.983501Z,wg_transport,WireGuard transport packets observed,<WORKSPACE>/vm-data\wg-netlab-20261026-235754\traffic.pcap @ packet 23,possible,F00008,first capture timestamp (UTC)
+2026-10-26T16:58:19.048284Z,config_file_created,Config 'wg-lab' created,/etc/wireguard/wg-lab.conf,probable,F00001,file crtime
+2026-10-26T16:58:19.048284Z,wireguard_dir_changed,/etc/wireguard directory exists,/etc/wireguard,confirmed,F00002,directory mtime (last add/remove)
+2026-10-26T16:58:19.054445Z,config_file_modified,WireGuard wg-quick configuration 'wg-lab',/etc/wireguard/wg-lab.conf,confirmed,F00001,file mtime

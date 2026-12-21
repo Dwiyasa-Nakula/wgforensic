@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-11-09T12:00:50.126158+00:00",
+  "phase": "prepare",
+  "run_id": "20261109-115954",
+  "boot_id": "249e3782-49b4-46d8-b79e-c66023ed2bf5",
+  "kernel": "6.8.0-31-generic",
+  "os_release_sha256": "2535d8287bcc5dc28816ae7b0c917943a0f4baf45a6896e07d99a306c76e8d99",
+  "dpkg_status_sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188",
+  "apt_freeze_path": "/etc/apt/apt.conf.d/99-wg-study-freeze",
+  "apt_freeze_sha256": "77d2fc9523114ea10df5e96a4b0859ef390a01e510c8b1a5f0bd5b2de7b11966",
+  "apt_periodic_effective": [
+    "APT::Periodic::Update-Package-Lists \"0\";",
+    "APT::Periodic::Download-Upgradeable-Packages \"0\";",
+    "APT::Periodic::AutocleanInterval \"0\";",
+    "APT::Periodic::Unattended-Upgrade \"0\";"
+  ],
+  "apt_timer_states": "Id=apt-daily.timer\nActiveState=inactive\nUnitFileState=disabled\n\nId=apt-daily-upgrade.timer\nActiveState=inactive\nUnitFileState=disabled",
+  "apt_service_states": "Id=apt-daily.service\nActiveState=inactive\n\nId=apt-daily-upgrade.service\nActiveState=inactive",
+  "dpkg_audit": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "wireguard_tools_installed": false,
+  "journald_cat_config": {
+    "exit_code": 0,
+    "stdout": "# /etc/systemd/journald.conf\n#  This file is part of systemd.\n#\n#  systemd is free software; you can redistribute it and/or modify it under the\n#  terms of the GNU Lesser General Public License as published by the Free\n#  Software Foundation; either version 2.1 of the License, or (at your option)\n#  any later version.\n#\n# Entries in this file show the compile time defaults. Local configuration\n# should be created by either modifying this file (or a copy of it placed in\n# /etc/ if the original file is shipped in /usr/), or by creating \"drop-ins\" in\n# the /etc/systemd/journald.conf.d/ directory. The latter is generally\n# recommended. Defaults can be restored by simply deleting the main\n# configuration file and all drop-ins located in /etc/.\n#\n# Use 'systemd-analyze cat-config systemd/journald.conf' to display the full config.\n#\n# See journald.conf(5) for details.\n\n[Journal]\n#Storage=auto\n#Compress=yes\n#Seal=yes\n#SplitMode=uid\n#SyncIntervalSec=5m\n#RateLimitIntervalSec=30s\n#RateLimitBurst=10000\n#SystemMaxUse=\n#SystemKeepFree=\n#SystemMaxFileSize=\n#SystemMaxFiles=100\n#RuntimeMaxUse=\n#RuntimeKeepFree=\n#RuntimeMaxFileSize=\n#RuntimeMaxFiles=100\n#MaxRetentionSec=\n#MaxFileSec=1month\n#ForwardToSyslog=no\n#ForwardToKMsg=no\n#ForwardToConsole=no\n#ForwardToWall=yes\n#TTYPath=/dev/console\n#MaxLevelStore=debug\n#MaxLevelSyslog=debug\n#MaxLevelKMsg=notice\n#MaxLevelConsole=info\n#MaxLevelWall=emerg\n#LineMax=48K\n#ReadKMsg=yes\n#Audit=yes\n\n# /usr/lib/systemd/journald.conf.d/syslog.conf\n# Undo upstream commit 46b131574fdd7d77 for now. For details see\n#  http://lists.freedesktop.org/archives/systemd-devel/2014-November/025550.html\n\n[Journal]\nForwardToSyslog=yes",
+    "stderr": ""
+  },
+  "persistent_journal_dir_exists": true,
+  "persistent_journal_file_count": 33,
+  "discard_capabilities": {
+    "exit_code": 0,
+    "stdout": "NAME                      DISC-ALN DISC-GRAN DISC-MAX DISC-ZERO\nloop0                            0        4K       4G         0\nloop1                            0        4K       4G         0\nloop2                            0        4K       4G         0\nloop3                            0        4K       4G         0\nloop4                            0        4K       4G         0\nloop5                            0        4K       4G         0\nloop6                            0        4K       4G         0\nloop7                            0        4K       4G         0\nloop8                            0        4K       4G         0\nsda                              0      512B       0B         0\n\u251c\u2500sda1                           0      512B       0B         0\n\u251c\u2500sda2                           0      512B       0B         0\n\u2514\u2500sda3                           0      512B       0B         0\n  \u2514\u2500ubuntu--vg-ubuntu--lv        0        0B       0B         0\nsr0                              0        2K       0B         0",
+    "stderr": ""
+  },
+  "note": "Disposable client baseline. Automatic updates disabled for the controlled study; restore v2 to undo."
+}

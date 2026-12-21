@@ -1,0 +1,9 @@
+﻿{
+    "time_utc":  "2026-11-10T04:38:53.971746+00:00",
+    "destination_ip":  "192.168.56.1",
+    "destination_port":  51820,
+    "payload_bytes":  22,
+    "payload_sha256":  "d46ae12dab22b0537fa9d4d6baaf506efdb2caf860b8eb3cd461e92b34e38311",
+    "protocol":  "UDP",
+    "expected_wireguard":  false
+}

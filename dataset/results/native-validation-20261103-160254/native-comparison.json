@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-11-03T16:02:54.871830+00:00",
+  "project": "<WORKSPACE>",
+  "note": "Native validation must be reviewed; nonzero verification/fsck statuses are preserved, not treated as proof of a repair or automatically ignored.",
+  "filesystem": {
+    "image": "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img",
+    "input_size": 130992308224,
+    "header": {
+      "command": [
+        "dumpe2fs",
+        "-h",
+        "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img"
+      ],
+      "exit_code": 0,
+      "log": "dumpe2fs-header.txt"
+    },
+    "check": {
+      "command": [
+        "e2fsck",
+        "-f",
+        "-n",
+        "<WORKSPACE>/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img"
+      ],
+      "exit_code": 4,
+      "log": "e2fsck-read-only.txt"
+    },
+    "version": {
+      "command": [
+        "e2fsck",
+        "-V"
+      ],
+      "exit_code": 0,
+      "log": "e2fsck-version.txt"
+    },
+    "note": "-n opens the image read-only and declines repairs. Journal replay is skipped; reported inconsistencies can reflect pending journal transactions. This is a derived image, not the VDI."
+  },
+  "completed_utc": "2026-11-03T16:03:08.204204+00:00"
+}

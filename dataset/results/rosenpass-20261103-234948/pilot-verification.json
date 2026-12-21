@@ -1,0 +1,122 @@
+{
+  "file_checks": [
+    {
+      "path": "_capture.log",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "_dns.log",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "_http.log",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "client.rosenpass.public",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "client.rosenpass.stderr.log",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "client.rosenpass.stdout.log",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "dns-events.jsonl",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "evidence/etc/wireguard/wg-lab.conf",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "ground-truth.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "official-release.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "server.rosenpass.public",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "server.rosenpass.stderr.log",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "server.rosenpass.stdout.log",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "tool-provenance.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "traffic.pcap",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "workload.bin",
+      "size_matches": true,
+      "sha256_matches": true
+    }
+  ],
+  "checks": {
+    "status_complete": true,
+    "all_16_files_match": true,
+    "pcap_matches_ground_truth": true,
+    "payload_matches_ground_truth": true,
+    "initial_psk_checks_true": true,
+    "gate_precedes_all_wg_handshakes": true,
+    "rotation_checks_true": true,
+    "archive_matches_github_digest": true,
+    "both_processes_report_two_exchanges_no_stale": true,
+    "independent_wg_fields_and_flows_agree": true,
+    "runtime_counters_reciprocal": true
+  },
+  "observed_rotation_seconds": 130.364682,
+  "psk_epochs": 2,
+  "notifications": {
+    "client": {
+      "exchanged": 2,
+      "stale": 0
+    },
+    "server": {
+      "exchanged": 2,
+      "stale": 0
+    }
+  },
+  "wg_counts": {
+    "initiation": 1,
+    "response": 1,
+    "keepalive": 2,
+    "transport": 13
+  },
+  "rosenpass_port_packets": 8,
+  "rosenpass_udp_payload_bytes": 4928,
+  "rosenpass_public_key_sizes": {
+    "client": 524160,
+    "server": 524160
+  },
+  "note": "PSK equality/installation come from instrumented guest checks; secret values are deliberately absent, so equality cannot be recomputed from the public export alone. UDP port classification does not authenticate Rosenpass messages."
+}

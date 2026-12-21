@@ -1,0 +1,10 @@
+{
+  "indexed_rows": 2439,
+  "formal_live_checkpoints": 45,
+  "formal_live_wg0_listed": 21,
+  "formal_live_wg0_routes": 21,
+  "redacted_config_exports": 36,
+  "rosenpass_source_files": 16,
+  "error_file_rows": 270,
+  "error_file_rows_nonempty": 45
+}

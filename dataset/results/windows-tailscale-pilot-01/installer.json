@@ -1,0 +1,22 @@
+﻿{
+    "started_utc":  "2026-11-27T10:37:38.9738375Z",
+    "checked_utc":  "2026-11-27T10:38:06.9708699Z",
+    "source":  "https://pkgs.tailscale.com/stable/tailscale-setup-1.104.7-amd64.msi",
+    "sha256":  "676B5B32FDD1AEAEE90D8E8F38E222635B216FBDFBF877BF01CB1D7CDA330EC5",
+    "publisher_checksum_verified":  true,
+    "signature_status":  "Valid",
+    "signer":  "CN=Tailscale Inc., O=Tailscale Inc., L=Toronto, S=Ontario, C=CA, SERIALNUMBER=1131559-5, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CA",
+    "installer_exit":  0,
+    "cli_path":  "C:\\Program Files\\Tailscale\\tailscale.exe",
+    "cli_sha256":  "E10279FA2F34996B93525484F14984E8A1AFA5CCF713D234F7DB9AA33873B007",
+    "cli_version":  "1.104.7",
+    "service":  {
+                    "Name":  "Tailscale",
+                    "State":  "Running",
+                    "StartMode":  "Auto",
+                    "StartName":  "LocalSystem",
+                    "PathName":  "\"C:\\Program Files\\Tailscale\\tailscaled.exe\""
+                },
+    "backend_state":  "NeedsLogin",
+    "assigned_vpn_ip_count":  0
+}

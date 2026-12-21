@@ -1,0 +1,8 @@
+﻿{
+    "action":  "Stop-Service",
+    "requested_utc":  "2026-11-23T16:42:21.2367146Z",
+    "stopped_utc":  "2026-11-23T16:42:21.7290677Z",
+    "observed_utc":  "2026-11-23T16:43:03.1720521Z",
+    "status":  "Stopped",
+    "interface_present":  false
+}

@@ -1,0 +1,123 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>WireGuard forensic case case-d40a2e03d74c4268</title><style>body{font:15px/1.5 system-ui,sans-serif;max-width:1100px;margin:auto;padding:2rem;color:#17212b}table{border-collapse:collapse;width:100%;display:block;overflow:auto}th,td{border:1px solid #cbd5df;padding:.45rem;text-align:left;vertical-align:top}th{background:#eef3f8}details{border:1px solid #cbd5df;margin:.5rem 0;padding:.6rem}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f6fa;padding:1rem}.meta{color:#52616f}h2{margin-top:2rem}</style></head><body><h1>WireGuard forensic case report</h1><p>Case <strong>case-d40a2e03d74c4268</strong> · Examiner Forensic Analyst · Created 2026-11-11T03:06:38.656349Z · OS linux</p><p>Packet observations and key matches are interpreted using the evidence rules; a matching MAC1 alone does not authenticate a peer or establish user activity.</p><h2>Evidence</h2><table><thead><tr><th>kind</th><th>path</th><th>sha256</th><th>size</th><th>note</th></tr></thead><tbody><tr><td>pcap</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap</td><td>523b5c293f78d82d2853819027acf576c711ec187b6653da6ba4986e33609338</td><td>6176650</td><td></td></tr></tbody></table><h2>Findings (5)</h2><details><summary><strong>F00001</strong> WireGuard handshake initiation observed (outer 192.168.56.10:41098 -&gt; 192.168.56.20:51820) <span class='meta'>[handshake; probable] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap packet 503</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;probable&quot;,
+  &quot;data&quot;: {
+    &quot;destination_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;destination_port&quot;: 51820,
+    &quot;packet_bytes&quot;: 148,
+    &quot;sender_index&quot;: 2706056376,
+    &quot;source_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;source_port&quot;: 41098
+  },
+  &quot;description&quot;: &quot;Packet observation; MAC1 or packet structure alone does not prove peer authentication.&quot;,
+  &quot;id&quot;: &quot;F00001&quot;,
+  &quot;level&quot;: &quot;handshake&quot;,
+  &quot;locator&quot;: &quot;packet 503&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-d40a2e03d74c4268\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;523b5c293f78d82d2853819027acf576c711ec187b6653da6ba4986e33609338&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:21.171450Z&quot;,
+  &quot;timestamp_note&quot;: &quot;capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard handshake initiation observed (outer 192.168.56.10:41098 -&gt; 192.168.56.20:51820)&quot;
+}</pre></details><details><summary><strong>F00002</strong> WireGuard handshake response observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:41098) <span class='meta'>[handshake; probable] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap packet 504</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;probable&quot;,
+  &quot;data&quot;: {
+    &quot;correlated_initiation_packet&quot;: 503,
+    &quot;destination_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;destination_port&quot;: 41098,
+    &quot;packet_bytes&quot;: 92,
+    &quot;receiver_index&quot;: 2706056376,
+    &quot;sender_index&quot;: 188601724,
+    &quot;source_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;source_port&quot;: 51820
+  },
+  &quot;description&quot;: &quot;Packet observation; MAC1 or packet structure alone does not prove peer authentication.&quot;,
+  &quot;id&quot;: &quot;F00002&quot;,
+  &quot;level&quot;: &quot;handshake&quot;,
+  &quot;locator&quot;: &quot;packet 504&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-d40a2e03d74c4268\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;523b5c293f78d82d2853819027acf576c711ec187b6653da6ba4986e33609338&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:21.172726Z&quot;,
+  &quot;timestamp_note&quot;: &quot;capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard handshake response observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:41098)&quot;
+}</pre></details><details><summary><strong>F00003</strong> WireGuard keepalive packets observed (outer 192.168.56.10:41098 -&gt; 192.168.56.20:51820) <span class='meta'>[context; probable] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap packet 505</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;probable&quot;,
+  &quot;data&quot;: {
+    &quot;count&quot;: 4,
+    &quot;destination_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;destination_port&quot;: 51820,
+    &quot;last_timestamp&quot;: &quot;1970-01-01T00:04:24.951336+00:00&quot;,
+    &quot;receiver_index&quot;: 188601724,
+    &quot;source_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;source_port&quot;: 41098,
+    &quot;udp_payload_bytes&quot;: 128
+  },
+  &quot;description&quot;: &quot;4 packet(s), 128 UDP payload bytes; encrypted contents are unknown.&quot;,
+  &quot;id&quot;: &quot;F00003&quot;,
+  &quot;level&quot;: &quot;context&quot;,
+  &quot;locator&quot;: &quot;packet 505&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-d40a2e03d74c4268\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;523b5c293f78d82d2853819027acf576c711ec187b6653da6ba4986e33609338&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:21.173802Z&quot;,
+  &quot;timestamp_note&quot;: &quot;first capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard keepalive packets observed (outer 192.168.56.10:41098 -&gt; 192.168.56.20:51820)&quot;
+}</pre></details><details><summary><strong>F00004</strong> WireGuard transport packets observed (outer 192.168.56.10:41098 -&gt; 192.168.56.20:51820) <span class='meta'>[activity; possible] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap packet 674</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;possible&quot;,
+  &quot;data&quot;: {
+    &quot;count&quot;: 8,
+    &quot;destination_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;destination_port&quot;: 51820,
+    &quot;last_timestamp&quot;: &quot;1970-01-01T00:03:24.293056+00:00&quot;,
+    &quot;receiver_index&quot;: 188601724,
+    &quot;source_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;source_port&quot;: 41098,
+    &quot;udp_payload_bytes&quot;: 848
+  },
+  &quot;description&quot;: &quot;8 packet(s), 848 UDP payload bytes; encrypted contents are unknown.&quot;,
+  &quot;id&quot;: &quot;F00004&quot;,
+  &quot;level&quot;: &quot;activity&quot;,
+  &quot;locator&quot;: &quot;packet 674&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-d40a2e03d74c4268\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;523b5c293f78d82d2853819027acf576c711ec187b6653da6ba4986e33609338&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:24.216804Z&quot;,
+  &quot;timestamp_note&quot;: &quot;first capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard transport packets observed (outer 192.168.56.10:41098 -&gt; 192.168.56.20:51820)&quot;
+}</pre></details><details><summary><strong>F00005</strong> WireGuard transport packets observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:41098) <span class='meta'>[activity; possible] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap packet 675</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;possible&quot;,
+  &quot;data&quot;: {
+    &quot;count&quot;: 6,
+    &quot;destination_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;destination_port&quot;: 41098,
+    &quot;last_timestamp&quot;: &quot;1970-01-01T00:03:24.300992+00:00&quot;,
+    &quot;receiver_index&quot;: 2706056376,
+    &quot;source_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;source_port&quot;: 51820,
+    &quot;udp_payload_bytes&quot;: 1760
+  },
+  &quot;description&quot;: &quot;6 packet(s), 1760 UDP payload bytes; encrypted contents are unknown.&quot;,
+  &quot;id&quot;: &quot;F00005&quot;,
+  &quot;level&quot;: &quot;activity&quot;,
+  &quot;locator&quot;: &quot;packet 675&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-d40a2e03d74c4268\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;523b5c293f78d82d2853819027acf576c711ec187b6653da6ba4986e33609338&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:24.218107Z&quot;,
+  &quot;timestamp_note&quot;: &quot;first capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard transport packets observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:41098)&quot;
+}</pre></details><h2>Timeline</h2><table><thead><tr><th>timestamp</th><th>event</th><th>description</th><th>source</th><th>confidence</th><th>timestamp_note</th></tr></thead><tbody><tr><td>1970-01-01T00:03:21.171450Z</td><td>wg_initiation</td><td>WireGuard handshake initiation observed (outer 192.168.56.10:41098 -&gt; 192.168.56.20:51820)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap @ packet 503</td><td>probable</td><td>capture timestamp (UTC)</td></tr><tr><td>1970-01-01T00:03:21.172726Z</td><td>wg_response</td><td>WireGuard handshake response observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:41098)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap @ packet 504</td><td>probable</td><td>capture timestamp (UTC)</td></tr><tr><td>1970-01-01T00:03:21.173802Z</td><td>wg_keepalive</td><td>WireGuard keepalive packets observed (outer 192.168.56.10:41098 -&gt; 192.168.56.20:51820)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap @ packet 505</td><td>probable</td><td>first capture timestamp (UTC)</td></tr><tr><td>1970-01-01T00:03:24.216804Z</td><td>wg_transport</td><td>WireGuard transport packets observed (outer 192.168.56.10:41098 -&gt; 192.168.56.20:51820)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap @ packet 674</td><td>possible</td><td>first capture timestamp (UTC)</td></tr><tr><td>1970-01-01T00:03:24.218107Z</td><td>wg_transport</td><td>WireGuard transport packets observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:41098)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-d40a2e03d74c4268\outer.pcap @ packet 675</td><td>possible</td><td>first capture timestamp (UTC)</td></tr></tbody></table><h2>Correlations</h2><pre>[
+  {
+    &quot;authentication_proven&quot;: false,
+    &quot;initiation_packet&quot;: 503,
+    &quot;initiator_candidate_receiver_public_key&quot;: null,
+    &quot;responder_candidate_receiver_public_key&quot;: null,
+    &quot;response_packet&quot;: 504,
+    &quot;type&quot;: &quot;initiation_response_observed&quot;
+  }
+]</pre><h2>Warnings</h2><ul></ul></body></html>

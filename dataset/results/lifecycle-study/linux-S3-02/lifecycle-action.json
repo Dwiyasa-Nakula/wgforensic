@@ -1,0 +1,41 @@
+{
+  "scenario_id": "S3",
+  "started_utc": "2026-11-10T06:49:07.325192+00:00",
+  "before": {
+    "observed_utc": "2026-11-10T06:49:07.324957+00:00",
+    "boot_id": "5a943064-dfce-40bf-88e6-36a7ee28df82",
+    "wg0_link_present": true,
+    "wireguard_package": "install ok installed\t1.0.20210914-1ubuntu4",
+    "file_presence": {
+      "/etc/wireguard/wg0.conf": true,
+      "/etc/wireguard/client.key": true,
+      "/etc/wireguard/client.pub": true
+    }
+  },
+  "actions": [
+    {
+      "argv": [
+        "wg-quick",
+        "down",
+        "wg0"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "[#] ip link delete dev wg0\n"
+    }
+  ],
+  "after": {
+    "observed_utc": "2026-11-10T06:49:07.833811+00:00",
+    "boot_id": "5a943064-dfce-40bf-88e6-36a7ee28df82",
+    "wg0_link_present": false,
+    "wireguard_package": "install ok installed\t1.0.20210914-1ubuntu4",
+    "file_presence": {
+      "/etc/wireguard/wg0.conf": true,
+      "/etc/wireguard/client.key": true,
+      "/etc/wireguard/client.pub": true
+    }
+  },
+  "success": true,
+  "note": "Lab client action record; no private key material was read or exported.",
+  "ended_utc": "2026-11-10T06:49:07.834082+00:00"
+}

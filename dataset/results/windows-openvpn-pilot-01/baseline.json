@@ -1,0 +1,14 @@
+﻿{
+    "measured_utc":  "2026-11-27T03:28:20.3523388Z",
+    "client_address":  "192.168.56.106",
+    "peer_address":  "192.168.56.105",
+    "peer_ping_passed":  true,
+    "product_services":  [
+
+                         ],
+    "windows":  "Microsoft Windows 11 Home",
+    "build":  "26300",
+    "os_version":  "10.0.26300",
+    "boot_time_utc":  "2026-11-27T03:23:32.4612520Z",
+    "timezone":  "SE Asia Standard Time"
+}

@@ -1,0 +1,5 @@
+﻿{
+    "request_utc":  "2026-11-27T03:48:10.2112933Z",
+    "command":  "shutdown.exe /s /t 0",
+    "used_current_branch":  true
+}

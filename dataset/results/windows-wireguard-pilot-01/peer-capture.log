@@ -1,0 +1,9 @@
+﻿2026-11-23T11:40:48-05:00 ubuntu2204 systemd[1]: Started wg-winpilot-pcap-01.service - /usr/bin/tcpdump -Z ubuntu -i enp0s8 -U -s 0 -w /home/ubuntu/wg-winpilot-01/outer.pcap udp port 51820 and host 192.168.56.105 and host 192.168.56.104.
+2026-11-23T11:40:49-05:00 ubuntu2204 tcpdump[5104]: tcpdump: listening on enp0s8, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+2026-11-23T11:43:59-05:00 ubuntu2204 systemd[1]: Stopping wg-winpilot-pcap-01.service - /usr/bin/tcpdump -Z ubuntu -i enp0s8 -U -s 0 -w /home/ubuntu/wg-winpilot-01/outer.pcap udp port 51820 and host 192.168.56.105 and host 192.168.56.104...
+2026-11-23T11:43:59-05:00 ubuntu2204 tcpdump[5104]: 15 packets captured
+2026-11-23T11:43:59-05:00 ubuntu2204 tcpdump[5104]: 15 packets received by filter
+2026-11-23T11:43:59-05:00 ubuntu2204 tcpdump[5104]: 0 packets dropped by kernel
+2026-11-23T11:43:59-05:00 ubuntu2204 systemd[1]: wg-winpilot-pcap-01.service: Deactivated successfully.
+2026-11-23T11:43:59-05:00 ubuntu2204 systemd[1]: Stopped wg-winpilot-pcap-01.service - /usr/bin/tcpdump -Z ubuntu -i enp0s8 -U -s 0 -w /home/ubuntu/wg-winpilot-01/outer.pcap udp port 51820 and host 192.168.56.105 and host 192.168.56.104.
+a265f5fefa806762fc97cb3788113cf9e21c815b384a9d09b2f4bd3e3f88a1ee  /home/ubuntu/wg-winpilot-01/outer.pcap

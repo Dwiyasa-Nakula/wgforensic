@@ -1,0 +1,125 @@
+{
+  "source": "vm-data/preserved/wg-live-20261030-222708",
+  "checks": [
+    {
+      "path": "acquisition-end-utc.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "acquisition-start-utc.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "clock-utc.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "interface-addresses.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "ip-address-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "ip-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "ip-route-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "journal-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "journal-wireguard.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "routes.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "ss-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "udp-sockets.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "uname.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-endpoints.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-endpoints.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-interfaces.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-interfaces.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-latest-handshakes.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-latest-handshakes.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-public-key.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-public-key.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-transfer.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wg-transfer.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "wireguard-links.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    }
+  ]
+}

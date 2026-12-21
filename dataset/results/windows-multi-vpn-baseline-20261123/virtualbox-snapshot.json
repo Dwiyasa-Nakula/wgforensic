@@ -1,0 +1,36 @@
+{
+  "observed_utc": "2026-11-23T02:51:00Z",
+  "vm_name": "Win11-VM",
+  "machine_uuid": "f406f760-12d0-4d3d-97cd-f11d9d3334d0",
+  "vm_config_path": "<VBOX_VMS>/Win11-VM\\Win11-VM.vbox",
+  "vm_config_sha256_at_observation": "dd0d23f2d67754fa54adcf1bb70cecba966fbcfc62e72a19ba18d112fa6c098a",
+  "snapshot_name": "windows11-clean-baseline-20261123",
+  "snapshot_uuid": "c9da4e02-6882-4277-b607-92ea782ab8fe",
+  "snapshot_time_utc": "2026-11-23T02:45:06Z",
+  "disk_chain_root_to_snapshot": [
+    {
+      "uuid": "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+      "path": "<VBOX_VMS>/Win11-VM\\Win11-VM.vdi",
+      "bytes_at_observation": 33334231040,
+      "role": "base VDI attached to the baseline snapshot"
+    }
+  ],
+  "working_chain_extension_at_observation": [
+    {
+      "uuid": "e49a8201-05fe-44c2-a9a0-b71a99c6c4a1",
+      "parent_uuid": "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+      "path": "<VBOX_VMS>/Win11-VM\\Snapshots\\{e49a8201-05fe-44c2-a9a0-b71a99c6c4a1}.vdi",
+      "bytes_at_observation": 1535115264,
+      "role": "active differencing VDI for writes after the baseline snapshot"
+    }
+  ],
+  "network_at_snapshot": {
+    "adapter_1": "NAT",
+    "ssh_forward": "127.0.0.1:2222 -> guest:22",
+    "host_only_adapter_present": false
+  },
+  "limitations": [
+    "Metadata was read from the VM .vbox file and directory. Disk image hashes were not computed while the VM was running.",
+    "The active VirtualBox control profile in the collection session cannot manage this VM, so snapshot creation and restore remain in the user's VirtualBox Manager."
+  ]
+}

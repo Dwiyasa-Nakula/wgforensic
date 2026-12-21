@@ -1,0 +1,90 @@
+﻿{
+    "adapters":  [
+                     {
+                         "Name":  "Tailscale",
+                         "InterfaceDescription":  "Tailscale Tunnel",
+                         "InterfaceIndex":  5,
+                         "Status":  "Up",
+                         "DriverVersion":  "0.14.0.0"
+                     }
+                 ],
+    "addresses":  [
+                      {
+                          "InterfaceIndex":  5,
+                          "IPAddress":  "fe80::1b2d:80ac:6470:cc1d%5",
+                          "PrefixLength":  64,
+                          "AddressState":  4
+                      },
+                      {
+                          "InterfaceIndex":  5,
+                          "IPAddress":  "fd7a:115c:a1e0::a101:17f1",
+                          "PrefixLength":  128,
+                          "AddressState":  4
+                      },
+                      {
+                          "InterfaceIndex":  5,
+                          "IPAddress":  "100.103.23.90",
+                          "PrefixLength":  32,
+                          "AddressState":  4
+                      }
+                  ],
+    "routes":  [
+                   {
+                       "InterfaceIndex":  5,
+                       "DestinationPrefix":  "100.103.23.90/32",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "InterfaceIndex":  5,
+                       "DestinationPrefix":  "100.100.100.100/32",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  0
+                   },
+                   {
+                       "InterfaceIndex":  5,
+                       "DestinationPrefix":  "100.69.83.46/32",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  0
+                   },
+                   {
+                       "InterfaceIndex":  5,
+                       "DestinationPrefix":  "fd7a:115c:a1e0::a101:17f1/128",
+                       "NextHop":  "::",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "InterfaceIndex":  5,
+                       "DestinationPrefix":  "fd7a:115c:a1e0::53/128",
+                       "NextHop":  "::",
+                       "RouteMetric":  0
+                   },
+                   {
+                       "InterfaceIndex":  5,
+                       "DestinationPrefix":  "fd7a:115c:a1e0::/48",
+                       "NextHop":  "fd7a:115c:a1e0::53",
+                       "RouteMetric":  0
+                   }
+               ],
+    "dns":  [
+                {
+                    "InterfaceIndex":  5,
+                    "AddressFamily":  2,
+                    "ServerAddresses":  [
+
+                                        ]
+                },
+                {
+                    "InterfaceIndex":  5,
+                    "AddressFamily":  23,
+                    "ServerAddresses":  [
+                                            "fec0:0:0:ffff::1",
+                                            "fec0:0:0:ffff::2",
+                                            "fec0:0:0:ffff::3"
+                                        ]
+                }
+            ],
+    "udp_endpoints":  [
+
+                      ]
+}

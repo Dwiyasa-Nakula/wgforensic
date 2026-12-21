@@ -1,0 +1,79 @@
+{
+  "created_utc": "2026-11-10T04:30:33.503047+00:00",
+  "source_root": "/",
+  "output": "/tmp/wg-pilot-linux-N0-02",
+  "purpose": "redacted pilot triage, not a forensic disk image",
+  "host": "ubuntu2204",
+  "files": [
+    {
+      "source": "/var/log/apt/history.log",
+      "export_path": "evidence/var/log/apt/history.log",
+      "source_size": 82158,
+      "source_sha256": "59556441e3bc38b43bc0e3f7d07f8b948765862c4eff194b44b695884c7f23c2",
+      "export_sha256": "59556441e3bc38b43bc0e3f7d07f8b948765862c4eff194b44b695884c7f23c2",
+      "transforms": []
+    },
+    {
+      "source": "/var/log/dpkg.log",
+      "export_path": "evidence/var/log/dpkg.log",
+      "source_size": 869973,
+      "source_sha256": "46ef18355ab777a215c892de03cfb089e8524af4942ae8fefc32fbbcbbe4c4f6",
+      "export_sha256": "46ef18355ab777a215c892de03cfb089e8524af4942ae8fefc32fbbcbbe4c4f6",
+      "transforms": []
+    },
+    {
+      "source": "/var/lib/dpkg/status",
+      "export_path": "evidence/var/lib/dpkg/status",
+      "source_size": 1616841,
+      "source_sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188",
+      "export_sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188",
+      "transforms": []
+    },
+    {
+      "source": "/etc/timezone",
+      "export_path": "evidence/etc/timezone",
+      "source_size": 17,
+      "source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+      "export_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+      "transforms": []
+    },
+    {
+      "source": "/usr/share/zoneinfo/America/New_York",
+      "export_path": "evidence/usr/share/zoneinfo/America/New_York",
+      "source_size": 3552,
+      "source_sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95",
+      "export_sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95",
+      "transforms": []
+    },
+    {
+      "source": "journalctl",
+      "export_path": "evidence/var/log/syslog",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transforms": [
+        "WireGuard-related records only",
+        "secret redaction"
+      ],
+      "record_count": 0,
+      "days": 7
+    }
+  ],
+  "runtime_inventory": {
+    "kernel": {
+      "exit_code": 0,
+      "stdout": "6.8.0-31-generic",
+      "stderr": ""
+    },
+    "wireguard_version": {
+      "error": "[Errno 2] No such file or directory: 'wg'"
+    },
+    "interfaces": {
+      "error": "[Errno 2] No such file or directory: 'wg'"
+    },
+    "interface_public_keys": {
+      "error": "[Errno 2] No such file or directory: 'wg'"
+    },
+    "latest_handshakes": {
+      "error": "[Errno 2] No such file or directory: 'wg'"
+    }
+  }
+}

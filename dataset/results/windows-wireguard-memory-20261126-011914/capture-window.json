@@ -1,0 +1,11 @@
+﻿{
+    "run":  "windows-wireguard-memory-20261126-011914",
+    "virtualbox_vm_uuid":  "f406f760-12d0-4d3d-97cd-f11d9d3334d0",
+    "run_started_utc":  "2026-11-26T01:19:14.4234233Z",
+    "expected_capture_end_after_utc":  "2026-11-26T01:27:14.4234233Z",
+    "host_core_directory":  "vm-data\\windows-wireguard-memory-20261126-011914",
+    "peer_unit":  "wg-winmemory-20261126-011914",
+    "peer_pcap":  "/home/ubuntu/wg-winpilot-01/wg-winmemory-20261126-011914/outer.pcap",
+    "stimulus":  "Windows ICMP echo requests to 10.239.0.2 on the controlled WireGuard tunnel",
+    "status":  "waiting for host VirtualBox core"
+}

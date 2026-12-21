@@ -1,0 +1,98 @@
+Fri Nov 27 10:32:43 2026 OpenVPN core 3.11.3 win x86_64 64-bit OVPN-DCO
+Fri Nov 27 10:32:43 2026 Frame=512/2112/512 mssfix-ctrl=1250
+Fri Nov 27 10:32:43 2026 NOTE: This configuration contains options that were not used:
+Fri Nov 27 10:32:43 2026 Unsupported option (ignored)
+Fri Nov 27 10:32:43 2026 0 [persist-key]
+Fri Nov 27 10:32:43 2026 1 [persist-tun]
+Fri Nov 27 10:32:43 2026 EVENT: RESOLVE
+Fri Nov 27 10:32:43 2026 Contacting 192.168.56.105:1194 via UDP
+Fri Nov 27 10:32:43 2026 EVENT: WAIT
+Fri Nov 27 10:32:43 2026 Adding bypass route, host=192.168.56.105 ipv6=0 vpn_adapter_index=-1
+Fri Nov 27 10:32:43 2026 ERROR: failed to add bypass route: BestGateway result has invalid adapter indexFri Nov 27 10:32:43 2026 Connecting to [192.168.56.105]:1194 (192.168.56.105) via UDP
+Fri Nov 27 10:32:43 2026 EVENT: CONNECTING
+Fri Nov 27 10:32:43 2026 Tunnel Options:V4,dev-type tun,link-mtu 1521,tun-mtu 1500,proto UDPv4,cipher AES-256-GCM,auth [null-digest],keysize 256,key-method 2,tls-client
+Fri Nov 27 10:32:43 2026 Creds: UsernameEmpty/PasswordEmpty
+Fri Nov 27 10:32:43 2026 Sending Peer Info:
+IV_VER=3.11.3
+IV_PLAT=win
+IV_NCP=2
+IV_TCPNL=1
+IV_PROTO=8094
+IV_MTU=1600
+IV_CIPHERS=AES-128-GCM:AES-192-GCM:AES-256-GCM:CHACHA20-POLY1305
+IV_AUTO_SESS=1
+IV_GUI_VER=ovpnconnect_service 1.2
+
+Fri Nov 27 10:32:43 2026 SSL Handshake: peer certificate: CN=windows-openvpn-pilot-01-server, 256 bit EC, group:prime256v1, cipher: TLS_AES_256_GCM_SHA384         TLSv1.3 Kx=any      Au=any   Enc=AESGCM(256)            Mac=AEAD
+
+Fri Nov 27 10:32:43 2026 Session is ACTIVE
+Fri Nov 27 10:32:43 2026 EVENT: GET_CONFIG
+Fri Nov 27 10:32:43 2026 Sending PUSH_REQUEST to server...
+Fri Nov 27 10:32:43 2026 OPTIONS:
+0 [route-gateway] [10.240.0.1]
+1 [topology] [subnet]
+2 [ping] [10]
+3 [ping-restart] [60]
+4 [ifconfig] [10.240.0.2] [255.255.255.0]
+5 [peer-id] [0]
+6 [cipher] [AES-256-GCM]
+7 [protocol-flags] [cc-exit] [tls-ekm] [dyn-tls-crypt]
+8 [tun-mtu] [1500]
+
+Fri Nov 27 10:32:43 2026 PROTOCOL OPTIONS:
+  key-derivation: TLS Keying Material Exporter [RFC5705]
+  control channel: tls-crypt enabled
+  data channel: cipher AES-256-GCM, peer-id 0
+
+Fri Nov 27 10:32:43 2026 EVENT: ASSIGN_IP
+Fri Nov 27 10:32:43 2026 CAPTURED OPTIONS:
+Session Name: 192.168.56.105
+Layer: OSI_LAYER_3
+MTU: 1500
+Remote Address: 192.168.56.105
+Tunnel Addresses:
+  10.240.0.2/24 -> 10.240.0.1
+Reroute Gateway: IPv4=0 IPv6=0 flags=[ IPv4 ]
+Block IPv4: no
+Block IPv6: no
+Block local DNS: no
+Add Routes:
+Exclude Routes:
+
+Fri Nov 27 10:32:43 2026 proxy_auto_config_url 
+Fri Nov 27 10:32:45 2026 TAP ADAPTERS:
+guid='{5AC5672F-2489-40B6-93BC-11488D7DDA08}' index=14 name='Local Area Connection'
+
+Open TAP device "Local Area Connection" PATH="\\.\Global\{5AC5672F-2489-40B6-93BC-11488D7DDA08}.tap" SUCCEEDED
+TAP-Windows Driver Version 9.27
+ActionDeleteAllRoutesOnInterface iface_index=14
+netsh interface ip set interface 14 metric=9000
+Ok.
+
+netsh interface ip set address 14 static 10.240.0.2 255.255.255.0 gateway=10.240.0.1 store=active
+
+NRPT::ActionCreate pid=[5912] domains=[] dns_servers=[] dnssec=[0] id=[OpenVPNDNSRouting-5912]
+DNS::ActionCreate interface name=[Local Area Connection] search domains=[]
+DNS::ActionApply: successful
+ipconfig /flushdns
+
+Windows IP Configuration
+
+Successfully flushed the DNS Resolver Cache.
+TAP: ARP flush succeeded
+Fri Nov 27 10:32:45 2026 TunPersist: saving tun context:
+Session Name: 192.168.56.105
+Layer: OSI_LAYER_3
+MTU: 1500
+Remote Address: 192.168.56.105
+Tunnel Addresses:
+  10.240.0.2/24 -> 10.240.0.1
+Reroute Gateway: IPv4=0 IPv6=0 flags=[ IPv4 ]
+Block IPv4: no
+Block IPv6: no
+Block local DNS: no
+Add Routes:
+Exclude Routes:
+
+Fri Nov 27 10:32:45 2026 Connected via TUN_WIN
+Fri Nov 27 10:32:45 2026 EVENT: CONNECTED 192.168.56.105:1194 (192.168.56.105) via /UDP on TUN_WIN/10.240.0.2/ gw=[10.240.0.1/] mtu=1500 vpn_interface_index=14

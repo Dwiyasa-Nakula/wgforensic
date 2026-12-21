@@ -1,0 +1,16 @@
+run_id,scenario,snapshot_uuid,disk_config_present,disk_package_installed,config_matches_live_export,status_matches_live_export,all_selected_file_matches
+linux-S3-01,S3,69c7da8e-b619-4f4f-a4f2-9f9646de4bf2,True,True,True,True,True
+linux-S3-02,S3,aca35cce-9a28-450d-9c82-674a7c9d0533,True,True,True,True,True
+linux-S3-03,S3,f4200993-08e6-4f76-8d21-4ddd1c845756,True,True,True,True,True
+linux-S4a-01,S4a,e745e03c-5ecf-4d34-80d5-47e9be2438a7,True,True,True,True,True
+linux-S4a-02,S4a,91c07da6-2676-4ddc-8425-986cc91401cf,True,True,True,True,True
+linux-S4a-03,S4a,d206fce7-6bc7-4e75-b73f-ff68fcfe9c4e,True,True,True,True,True
+linux-S4b-02,S4b,0e231112-abd2-491b-bafb-10abed57c824,True,True,True,True,True
+linux-S4b-03,S4b,172bd94b-c309-44a9-8588-24e9ffb4d9c6,True,True,True,True,True
+linux-S4b-04,S4b,cc1080b1-73af-4613-989b-402f4b769fed,True,True,True,True,True
+linux-S5a-01,S5a,3cf7b755-1919-45a7-8324-a0fd6922c21b,False,True,True,True,True
+linux-S5a-02,S5a,a0920e44-cf31-4f91-9f7a-843b7110b59c,False,True,True,True,True
+linux-S5a-03,S5a,ec2ee94f-ee10-4046-8d23-1deac7dbae23,False,True,True,True,True
+linux-S5b-01,S5b,026a8c6d-d0b2-4f0c-82c5-d4de49405371,True,False,True,True,True
+linux-S5b-02,S5b,fe394f8c-d95d-41f7-ae8a-4e5d0a0f12e9,True,False,True,True,True
+linux-S5b-03,S5b,a3cf33c1-e395-44af-ad75-0976e3887226,True,False,True,True,True

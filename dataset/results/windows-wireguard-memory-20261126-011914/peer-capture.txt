@@ -1,0 +1,9 @@
+﻿2026-11-25T20:19:15-05:00 ubuntu2204 systemd[1]: Started wg-winmemory-20261126-011914.service - /usr/bin/tcpdump -Z ubuntu -i enp0s8 -U -s 0 -w /home/ubuntu/wg-winpilot-01/wg-winmemory-20261126-011914/outer.pcap udp port 51820 and host 192.168.56.104 and host 192.168.56.105.
+2026-11-25T20:19:15-05:00 ubuntu2204 tcpdump[8600]: tcpdump: listening on enp0s8, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+2026-11-25T20:21:26-05:00 ubuntu2204 systemd[1]: Stopping wg-winmemory-20261126-011914.service - /usr/bin/tcpdump -Z ubuntu -i enp0s8 -U -s 0 -w /home/ubuntu/wg-winpilot-01/wg-winmemory-20261126-011914/outer.pcap udp port 51820 and host 192.168.56.104 and host 192.168.56.105...
+2026-11-25T20:21:26-05:00 ubuntu2204 tcpdump[8600]: 182 packets captured
+2026-11-25T20:21:26-05:00 ubuntu2204 tcpdump[8600]: 184 packets received by filter
+2026-11-25T20:21:26-05:00 ubuntu2204 tcpdump[8600]: 0 packets dropped by kernel
+2026-11-25T20:21:26-05:00 ubuntu2204 systemd[1]: wg-winmemory-20261126-011914.service: Deactivated successfully.
+2026-11-25T20:21:26-05:00 ubuntu2204 systemd[1]: Stopped wg-winmemory-20261126-011914.service - /usr/bin/tcpdump -Z ubuntu -i enp0s8 -U -s 0 -w /home/ubuntu/wg-winpilot-01/wg-winmemory-20261126-011914/outer.pcap udp port 51820 and host 192.168.56.104 and host 192.168.56.105.
+17c10440d899e536e603560826c97efab26f04831874fd96c14f255d97b468b5  /home/ubuntu/wg-winpilot-01/wg-winmemory-20261126-011914/outer.pcap

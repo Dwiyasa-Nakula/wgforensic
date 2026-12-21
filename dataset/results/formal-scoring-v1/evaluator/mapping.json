@@ -1,0 +1,1931 @@
+[
+  {
+    "capture": {
+      "bytes": 2998675,
+      "sha256": "213abb270fb8387fc7bf7b1cacb6364aed9731a2a26367c7c5237a891da6a378",
+      "start_utc": "2026-11-09T15:59:05.8183523Z",
+      "stop_utc": "2026-11-09T16:00:30.1695732Z"
+    },
+    "case_id": "case-8569a2b98f92fe43",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "59556441e3bc38b43bc0e3f7d07f8b948765862c4eff194b44b695884c7f23c2"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "46ef18355ab777a215c892de03cfb089e8524af4942ae8fefc32fbbcbbe4c4f6"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "source_manifest_sha256": "3bae0eb1340e373561add6c81b66560d5d9a89a81f33232cf99946c9243245d5"
+    },
+    "run_id": "linux-N0-01",
+    "scenario_id": "N0",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3005312,
+      "sha256": "de2913ac76ee8735454a86d8ee9d7141b3fa6bf27946ea71100c6f5b11cb9252",
+      "start_utc": "2026-11-10T04:29:10.5267179Z",
+      "stop_utc": "2026-11-10T04:30:36.5578676Z"
+    },
+    "case_id": "case-53637e90f362dc24",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "59556441e3bc38b43bc0e3f7d07f8b948765862c4eff194b44b695884c7f23c2"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "46ef18355ab777a215c892de03cfb089e8524af4942ae8fefc32fbbcbbe4c4f6"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "source_manifest_sha256": "96b22fd33e808e938b738c75ccf885e26df2afd8d4c9d2969ea808c0f91cd865"
+    },
+    "run_id": "linux-N0-02",
+    "scenario_id": "N0",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 2999223,
+      "sha256": "2d8bcd39ab068dff918790aab5084dbf19a752655422f6b4089ea90a86f5ed63",
+      "start_utc": "2026-11-10T04:33:53.6801101Z",
+      "stop_utc": "2026-11-10T04:35:20.1145518Z"
+    },
+    "case_id": "case-69e9966108b066ea",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "59556441e3bc38b43bc0e3f7d07f8b948765862c4eff194b44b695884c7f23c2"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "46ef18355ab777a215c892de03cfb089e8524af4942ae8fefc32fbbcbbe4c4f6"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "source_manifest_sha256": "79c9e91619e7965c18856d8d9e78fdfe6edeee077a4f1980e1c44904f344ad8f"
+    },
+    "run_id": "linux-N0-03",
+    "scenario_id": "N0",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3025936,
+      "sha256": "6380eef8969597b121359bae00234dbf089b283590bf6902238cd500778bb01f",
+      "start_utc": "2026-11-09T16:15:13.6439608Z",
+      "stop_utc": "2026-11-09T16:16:39.9578834Z"
+    },
+    "case_id": "case-11c5a0aa128688e0",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "59556441e3bc38b43bc0e3f7d07f8b948765862c4eff194b44b695884c7f23c2"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "46ef18355ab777a215c892de03cfb089e8524af4942ae8fefc32fbbcbbe4c4f6"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "source_manifest_sha256": "34826bf7fab7e20b41803dc870df6cf95a83b211c75c7b34f80ef345d799f0ef"
+    },
+    "run_id": "linux-N1-01",
+    "scenario_id": "N1",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3026799,
+      "sha256": "bf34b51cffd14a1924b3ec31b80a770b064991958487fb2ad08103138d00f1a2",
+      "start_utc": "2026-11-10T04:38:41.0342594Z",
+      "stop_utc": "2026-11-10T04:40:07.4161594Z"
+    },
+    "case_id": "case-629435e306373978",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "59556441e3bc38b43bc0e3f7d07f8b948765862c4eff194b44b695884c7f23c2"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "46ef18355ab777a215c892de03cfb089e8524af4942ae8fefc32fbbcbbe4c4f6"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "source_manifest_sha256": "dedf8bd977c59e1fa8f1548263eceef636f4a1809c5ba3a673fba76f0677dd73"
+    },
+    "run_id": "linux-N1-02",
+    "scenario_id": "N1",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3021523,
+      "sha256": "2499bead3532a86ccb6a1698c7a90433d1a7c395e2c15c63c310a750c3373626",
+      "start_utc": "2026-11-10T04:43:23.8245114Z",
+      "stop_utc": "2026-11-10T04:44:49.6340451Z"
+    },
+    "case_id": "case-cd99462cddadb985",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "59556441e3bc38b43bc0e3f7d07f8b948765862c4eff194b44b695884c7f23c2"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "46ef18355ab777a215c892de03cfb089e8524af4942ae8fefc32fbbcbbe4c4f6"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "3d729ccf73ba8c5f2690f912cfa6fcc234a0e6bac867112899d2d2fb3572a188"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "source_manifest_sha256": "88a45cb50fd1721ba10e85e7e63d42d02372daa306405cf88e273fc6d8d9aaeb"
+    },
+    "run_id": "linux-N1-03",
+    "scenario_id": "N1",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3083828,
+      "sha256": "4a34584417118ca0414975aafa469d4135a2576b675e7d0714b4fc3945d2c138",
+      "start_utc": "2026-11-09T16:27:03.9762671Z",
+      "stop_utc": "2026-11-09T16:29:05.3866137Z"
+    },
+    "case_id": "case-3625f80605cac12a",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "aba8aebd758975b188bf3b7b693c2305c310a473139e1d0b69446784ca473c5f"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "f92b0ab82a4857bc431c8ff979065aed64cc5960611a0292ee81104067625953"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "993ec9c24b6c10664dda9dea850cde36225e84cfc36969656af39f057cd62345"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "source_manifest_sha256": "654256e510febdce87f5f7704f5da6a5df2d861cb9889282ac96682b4d3e6c2d"
+    },
+    "run_id": "linux-S0-01",
+    "scenario_id": "S0",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3069445,
+      "sha256": "d3d5ded00e2f9e11999bda8d0df1d8217f30b6ace95bcbfe6c1d87b3736bef6d",
+      "start_utc": "2026-11-10T06:05:47.0834393Z",
+      "stop_utc": "2026-11-10T06:08:10.1819356Z"
+    },
+    "case_id": "case-96c073caef4eadcf",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "08b81eec4e97a00f327260907194e5a46b0ccadd17e8f607a4d389946a914006"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "b3f5f20bed86e19b115504f15681247f0b048c982d3789b3c2e74b3dac0d067b"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "b98884dedef6f7cbe61aca2def49e09cc38d8c162caf304c97d443f4b14b15b0"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "source_manifest_sha256": "719bff9b07e2905149dfe9780554c4a87dc3de3f3e0cf8b8e742d7a5352be6ad"
+    },
+    "run_id": "linux-S0-03",
+    "scenario_id": "S0",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3061575,
+      "sha256": "4453613d71cafb4e2991230e45d98805926b02419b246ea5ec5c706b209d2fff",
+      "start_utc": "2026-11-10T06:11:23.4025107Z",
+      "stop_utc": "2026-11-10T06:13:16.5427902Z"
+    },
+    "case_id": "case-1399b5ce7fc069b8",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "13e2cb88dd11cd0e555fa73909ed4d3ab472303edb77273962b5e440af9fe18e"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "ed45ed89110eefbf0d536b9c210226c8a80b87cc1af3242cc9ce425189c40c5e"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "61a5a64d208d995daaaeafc3279df7635f2995f3592fe8fccbdf8521827e9185"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "source_manifest_sha256": "ac31b073aba30ded55c498a23aefed75a80fc9786f7a18ef1e3e80fe8b288acd"
+    },
+    "run_id": "linux-S0-04",
+    "scenario_id": "S0",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3141381,
+      "sha256": "d97596a36b524f6c589ce1a608572d6c1f4ad5db28aae052f8f026d53ce8d9dd",
+      "start_utc": "2026-11-09T16:38:28.1444900Z",
+      "stop_utc": "2026-11-09T16:40:47.6772855Z"
+    },
+    "case_id": "case-c23ae8782912c1cf",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "f07bce265f054aa9ef2beb110816be84c71d0ccc2886203ad410107f987d5000"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "ef8bcb3e914e6c3344173d233fdf3fa2deeea27ff27ac830339cbc0e7b9d0dca"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "66e3d53f2ff99e6f65a5d012a1c88273f13d546e3cf9940ce49dde7845566b76"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "f726ed5f43074d6159256eb431c036570ac8feed3fad85948d445cf62932005c"
+        }
+      ],
+      "source_manifest_sha256": "d2afc82eb9f86d61879532e17eed5295edc437ed54c34e7f35a52c4ad0a9d456"
+    },
+    "run_id": "linux-S1-01",
+    "scenario_id": "S1",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3136306,
+      "sha256": "2d14bc0ae5ac0923a36815f643f02913b90018faff90207ff4ed0c3daec1f8d7",
+      "start_utc": "2026-11-10T06:16:33.5144184Z",
+      "stop_utc": "2026-11-10T06:19:28.3765815Z"
+    },
+    "case_id": "case-df3cf5af6ecdd4cc",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "ec1cca747537724200d8e1c9fbaab452f63faf2dbed63040a47395bd0dc7c7ad"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "57f31390c90ee39baf28dfec6bd1320443dc3d3dffda9161486b7df8ecbe5176"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "e8974f6b6badb1da4e9e2c3426f089b9c1717d2058703b79973023ed175c8974"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "d51f64a9d74b26ca2cdd087879b7236b1c40c08b6ca75aa0f13710908f38056e"
+        }
+      ],
+      "source_manifest_sha256": "438d29b146c4e9f4e7b25dd0960977f3e4cc38dcbff76ab6c3fd9af3b1e31b7c"
+    },
+    "run_id": "linux-S1-02",
+    "scenario_id": "S1",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3155654,
+      "sha256": "9f3da22dc38c814b0274d2ed32d7abc38039c9809fa67fdbba3c4824586480d4",
+      "start_utc": "2026-11-10T06:22:49.5950081Z",
+      "stop_utc": "2026-11-10T06:26:22.7237254Z"
+    },
+    "case_id": "case-fb688b5af8bca818",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "1eaa205eb6b0e600a5920b09f70f68a948a2750e0fcbf3f5fe6b31ed8c595ca2"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "1e43ba34cda36c92063fa646368299c10f26cfe912167b4ed9367d47722d7b0d"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "928f4672c5fc068ad07795986c974e15979bdb2880a6517d91a6b8562d366121"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "3119e0e14bab2115ba94be5b812187eeeaa1bf931e55f112ef954cac3d41b950"
+        }
+      ],
+      "source_manifest_sha256": "d442346921dd25458f5886d4ef9ab00eb4ba502ee6893b6ffb4f357fab107d14"
+    },
+    "run_id": "linux-S1-03",
+    "scenario_id": "S1",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3228032,
+      "sha256": "056f196eaf1f30dcba79e5e89fbd78a768d619952b6be0fcf7c458a9ea068bc9",
+      "start_utc": "2026-11-10T04:22:59.8814821Z",
+      "stop_utc": "2026-11-10T04:25:52.0298850Z"
+    },
+    "case_id": "case-43d89e851016afdf",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "4f8877b386cb15a4477273c1ebf54b7e3be7aa2a9702847de5604d7d876db9b8"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "f47db7f2bf0787659d6281abdb0f4306ce8862c1f42ae79d80fe8340160d504d"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "51756f734985685d2c0db603f56e18304463c1fdc24bd37c82b3bf62248f7784"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "2e0e7b540c5dfdd460848e32e343d5f92ee85c6c35495977e3c53d2e423f4016"
+        }
+      ],
+      "source_manifest_sha256": "f40d85f27e634232ba0a8d478b60409e244f178077a1a0b8b697fb2d6136a2ae"
+    },
+    "run_id": "linux-S2-03",
+    "scenario_id": "S2",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3147921,
+      "sha256": "c9aad717776acd034e996a69e8027b4fc09938b9d155500ced45c3abeb15c97e",
+      "start_utc": "2026-11-10T06:29:52.0289348Z",
+      "stop_utc": "2026-11-10T06:31:55.8184602Z"
+    },
+    "case_id": "case-3be45414bb0f6e7d",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "b0cac90b9555de5118bfef320d5d17ccef2191d45d939e0dfc80f37a9b2dfb28"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "89cc291a740346918387158b3330371a6508e6f43beb428fd02999582345e29d"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "41acbe31b4894b9fc68fc44df79dab3fea7eba4bddcb5002ead0e60d5f2dd902"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "23834f6887ca23e11505543c1ab8cfd63cb47df932aa077495a37504a2a2971c"
+        }
+      ],
+      "source_manifest_sha256": "a68ba5401fa50a10369eed41581b5e1f2da4f0afbfc696664546a8ef5d467c26"
+    },
+    "run_id": "linux-S2-04",
+    "scenario_id": "S2",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3148901,
+      "sha256": "a15efad69c669cacf554cfc5a24c585dfe5a66f67ce7247bf5fd3d6aa64fce8f",
+      "start_utc": "2026-11-10T06:35:14.4772096Z",
+      "stop_utc": "2026-11-10T06:37:12.0289212Z"
+    },
+    "case_id": "case-4d292635c5509172",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "49b8ee9cf48751b4c0ea39e18a0864dd9e5b1f16d46634e07995ef14e2a0c6b9"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "69c02edaf45cbc01a79a548d94ff9bd1203ee927fd08da922cd9d9b79b589326"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "cdac9f7990ac00267bf3908a9cf0398e4166d54d9909cb9bfa8ec0e4e604763c"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "070e4c8ee5394a206e83237dd9b95c36685938617afed9f3b6bc2201844b0195"
+        }
+      ],
+      "source_manifest_sha256": "7967eb516234f087378e72dabc8e6082f1c8294aeb9c6c7adc7b1dceaef05d6f"
+    },
+    "run_id": "linux-S2-05",
+    "scenario_id": "S2",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 6176650,
+      "sha256": "523b5c293f78d82d2853819027acf576c711ec187b6653da6ba4986e33609338",
+      "start_utc": "2026-11-10T06:40:29.4668787Z",
+      "stop_utc": "2026-11-10T06:43:45.4841161Z"
+    },
+    "case_id": "case-d40a2e03d74c4268",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "3f83af292f39bf31ce809f2e7af0577f093679669479f26ef0367a070cc282fd"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "7d7b13de2029f21479269a0dfdbc10d73d09c77b46d517b13e512e6e0a795948"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "c1453967708a7e056750d5faa470a4b862c68808da0f9e3d31b2f9bdcf165ae9"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "f908faf93cde0a9a4879fea75121b584330cf4d8e5bd52ca146f8cdb33cabb10"
+        }
+      ],
+      "source_manifest_sha256": "f6ef3fce5aa7e2b0ef3d719f98af521f65b598b8129153cbcfd737e52768e2f5"
+    },
+    "run_id": "linux-S3-01",
+    "scenario_id": "S3",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-f04670b378375436",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "3f83af292f39bf31ce809f2e7af0577f093679669479f26ef0367a070cc282fd"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "7d7b13de2029f21479269a0dfdbc10d73d09c77b46d517b13e512e6e0a795948"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "c1453967708a7e056750d5faa470a4b862c68808da0f9e3d31b2f9bdcf165ae9"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "f908faf93cde0a9a4879fea75121b584330cf4d8e5bd52ca146f8cdb33cabb10"
+        }
+      ],
+      "source_manifest_sha256": "81064b4fb3fbadd78908a2e2dcefffea08433cd40d7a83ab0d18dac4216dd8bd"
+    },
+    "run_id": "linux-S3-01",
+    "scenario_id": "S3",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6174600,
+      "sha256": "625f082d973251f235d214b3f0663cba2f2687612ec34f8d637358dc8c528ab6",
+      "start_utc": "2026-11-10T06:47:11.8865864Z",
+      "stop_utc": "2026-11-10T06:50:24.9101304Z"
+    },
+    "case_id": "case-42016a3957eee3d1",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "6e758c1083282a9e136e2019936760b309f5cfe0cd5202514351105a8dc92b89"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "03cbea99aa4d307618db5f6a3eb4fe49cb1f54915e48908ef8c545494550b3f6"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "9cc578822d9e7f64032f686d750ad3945611a32998c1bfddebdcfd5f91077735"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "620226010b70fa568b7a02be053f8d5795ada9b146360d4b56c5c709b3e126d9"
+        }
+      ],
+      "source_manifest_sha256": "187b79e874af7cc092d8eaa333b3efbd34e7d000d2863cf0898d9db92a92f5a2"
+    },
+    "run_id": "linux-S3-02",
+    "scenario_id": "S3",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-b7c44df0c6d5d063",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "6e758c1083282a9e136e2019936760b309f5cfe0cd5202514351105a8dc92b89"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "03cbea99aa4d307618db5f6a3eb4fe49cb1f54915e48908ef8c545494550b3f6"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "9cc578822d9e7f64032f686d750ad3945611a32998c1bfddebdcfd5f91077735"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "620226010b70fa568b7a02be053f8d5795ada9b146360d4b56c5c709b3e126d9"
+        }
+      ],
+      "source_manifest_sha256": "002142b8202c7cd09e6476e1aa8528662279b34bbbdc106567daf9f7240b6e4f"
+    },
+    "run_id": "linux-S3-02",
+    "scenario_id": "S3",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6174658,
+      "sha256": "1bbca538ce2ea3ae066f07487716800157fca54545e2b65a57a14345c7aa895b",
+      "start_utc": "2026-11-10T06:53:44.7136166Z",
+      "stop_utc": "2026-11-10T06:56:54.8408342Z"
+    },
+    "case_id": "case-b905fbec555f8971",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "1f2cf11db7815ba7450807e265eef956c8a69a5edde98f6eeed1b6ba77cb5c1e"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "8f2d319a74b518b73c853ed9d47349a2f24894e90e8c2cdb62d1546f66618041"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "1eb2ed3f03c97094c01f4c4c53c69fb904b95a0c521fb8745dff2d63e968af12"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "6f885fc52224fada80b62d65ef8ce209c767768275064a6cfbc25a3ea4e0009c"
+        }
+      ],
+      "source_manifest_sha256": "c5351171963f43e2fed185a56d9440e1b87c8b3375dd1315de56a4a432184bd5"
+    },
+    "run_id": "linux-S3-03",
+    "scenario_id": "S3",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-fb98f7d962904448",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "1f2cf11db7815ba7450807e265eef956c8a69a5edde98f6eeed1b6ba77cb5c1e"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "8f2d319a74b518b73c853ed9d47349a2f24894e90e8c2cdb62d1546f66618041"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "1eb2ed3f03c97094c01f4c4c53c69fb904b95a0c521fb8745dff2d63e968af12"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "6f885fc52224fada80b62d65ef8ce209c767768275064a6cfbc25a3ea4e0009c"
+        }
+      ],
+      "source_manifest_sha256": "6b3da2197142dff4d8292daba2425bc4a5101523f1cfef5f1371a32ee81ae01a"
+    },
+    "run_id": "linux-S3-03",
+    "scenario_id": "S3",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6183442,
+      "sha256": "4440d53e65e22853ce9a95eabcc84cdf93a4b4bbcf61d1a28b26d70e1fdc6875",
+      "start_utc": "2026-11-10T07:00:13.6388082Z",
+      "stop_utc": "2026-11-10T07:06:12.0225658Z"
+    },
+    "case_id": "case-1257488563ec8645",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "4b8345204a14bd6b00cd0c074a44113bce8b28b1bccff430491a2b371e0b39ee"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "9b7975f39de4805510003b4737417a0afa3678edb46b9e480f28f90218e540cb"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "630eaa2785a09079bbb5640a162e4e615f448a363d91856ae03dfe99dffc99d8"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "dc3f2c631b51448159ad7cde5a2759ee59ebaf430cc81326476ff4ea4bdbd0d5"
+        }
+      ],
+      "source_manifest_sha256": "3f4a0947a66e51245c1999005c786a9900968b151f206db18935aa2a6619f705"
+    },
+    "run_id": "linux-S4a-01",
+    "scenario_id": "S4a",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-a9720ce3f39f13e2",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "4b8345204a14bd6b00cd0c074a44113bce8b28b1bccff430491a2b371e0b39ee"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "9b7975f39de4805510003b4737417a0afa3678edb46b9e480f28f90218e540cb"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "630eaa2785a09079bbb5640a162e4e615f448a363d91856ae03dfe99dffc99d8"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "dc3f2c631b51448159ad7cde5a2759ee59ebaf430cc81326476ff4ea4bdbd0d5"
+        }
+      ],
+      "source_manifest_sha256": "df9bae419ce2e9cc90380dee2027725c1ce504ba987ec255241a371ca3fdaa73"
+    },
+    "run_id": "linux-S4a-01",
+    "scenario_id": "S4a",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6177594,
+      "sha256": "0d865ead3f4b0b4b5fac535414ccdfb564aa1adba46fa80ec34de6ee23413a74",
+      "start_utc": "2026-11-10T07:09:34.8463019Z",
+      "stop_utc": "2026-11-10T07:15:33.0081714Z"
+    },
+    "case_id": "case-52a9275e4436b375",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "11d0b7bb93afa9f05d15934b0be8476a40e3ff66840ec62195fda25b1d469dd3"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "d1ee71733383dbd1ae814acf0a9b25817c498c2b731a936818eb58af22515fc3"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "7c7e020734e8d8671f8cf82f313a0ad4c1b2c4b1d4e4e4322b48df37c1753b8d"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "182815a0f925b28169b09ed4726b5841bde0c500f38cc51f0837c8ad6fb920d5"
+        }
+      ],
+      "source_manifest_sha256": "b0e1ae35843a7892404752855510af6a21559464565436c7546bf4987cbdf096"
+    },
+    "run_id": "linux-S4a-02",
+    "scenario_id": "S4a",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-94a55fd7154e03b7",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "11d0b7bb93afa9f05d15934b0be8476a40e3ff66840ec62195fda25b1d469dd3"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "d1ee71733383dbd1ae814acf0a9b25817c498c2b731a936818eb58af22515fc3"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "7c7e020734e8d8671f8cf82f313a0ad4c1b2c4b1d4e4e4322b48df37c1753b8d"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "182815a0f925b28169b09ed4726b5841bde0c500f38cc51f0837c8ad6fb920d5"
+        }
+      ],
+      "source_manifest_sha256": "3397f604ad943102c4de2a90201aa4e2555921a38e2a8538422b6b13109c5932"
+    },
+    "run_id": "linux-S4a-02",
+    "scenario_id": "S4a",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6180458,
+      "sha256": "072158b32dd1dfe4678dc71c91379e2ec2c4c71099bf76e9253ada422dd62ef0",
+      "start_utc": "2026-11-10T07:18:46.8204964Z",
+      "stop_utc": "2026-11-10T07:24:42.1029946Z"
+    },
+    "case_id": "case-eb87b39f5c3d4028",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "dac14aa8c3d1963e9e5c908a6f65b0f8c22cb46c748c6d9d37d999e6ffa10b73"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "7984952f8d106d35e87aa48e5e97797be8da45713c97f5c059dba133802940f7"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "ec886f2ec5d7b89d5949f6a7a18f2697796e58701e4eddd0a079306658ab0a1a"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "4ac31fe9aeed113577778eb27981374f98e390df5121580aff8a71cf140cb960"
+        }
+      ],
+      "source_manifest_sha256": "98abd1c83fa42e16a7d6b5dad4ae253ee55a0dee30ad2c36e86d6089fd0f1f26"
+    },
+    "run_id": "linux-S4a-03",
+    "scenario_id": "S4a",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-faa3ce906fe753c6",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "dac14aa8c3d1963e9e5c908a6f65b0f8c22cb46c748c6d9d37d999e6ffa10b73"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "7984952f8d106d35e87aa48e5e97797be8da45713c97f5c059dba133802940f7"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "ec886f2ec5d7b89d5949f6a7a18f2697796e58701e4eddd0a079306658ab0a1a"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "4ac31fe9aeed113577778eb27981374f98e390df5121580aff8a71cf140cb960"
+        }
+      ],
+      "source_manifest_sha256": "9c127bd9e3c1b1170c6f84bdab4f1eb1cfb7a9d2914d1dddbdf0acb38bc210eb"
+    },
+    "run_id": "linux-S4a-03",
+    "scenario_id": "S4a",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 3156639,
+      "sha256": "9d51f9386023bc52a5a7fc740673fd24a7ac40252eded90aa58123b43dd1b1b7",
+      "start_utc": "2026-11-10T08:48:38.8836363Z",
+      "stop_utc": "2026-11-10T08:51:15.2647475Z"
+    },
+    "case_id": "case-226880b8963334a0",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "978f10e805aa85b829d9aee562b408426c748f1cf8a680969e8a589851847ef0"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "92c15e9a55239db89525402497e24d4e63ca784f1a94cf8805e6336bae3abb13"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "e2377d3100273f7c4cf94557109dd3e29876d671deca49d54ce2d90c4af08a90"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "f4afd1ad73cd55bc3c923fabcc53f9c51dadf4c9e39519127db31d8fdb6672d7"
+        }
+      ],
+      "source_manifest_sha256": "c7c80e45a83d17facb48558083595be7770ab9f95923019867418f9eb552afac"
+    },
+    "run_id": "linux-S4b-02",
+    "scenario_id": "S4b",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3030164,
+      "sha256": "99f30b8c6a8bd4b084befbf9d5ac0212a62fdb859604cc80591cca543e124e28",
+      "start_utc": "2026-11-10T08:51:26.4120497Z",
+      "stop_utc": "2026-11-10T08:55:25.3135958Z"
+    },
+    "case_id": "case-1263bd8b7606e96d",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "978f10e805aa85b829d9aee562b408426c748f1cf8a680969e8a589851847ef0"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "92c15e9a55239db89525402497e24d4e63ca784f1a94cf8805e6336bae3abb13"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "e2377d3100273f7c4cf94557109dd3e29876d671deca49d54ce2d90c4af08a90"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "f4afd1ad73cd55bc3c923fabcc53f9c51dadf4c9e39519127db31d8fdb6672d7"
+        }
+      ],
+      "source_manifest_sha256": "7cec4f4c8c6e706ea447d6b9124cfc93fa5652f7069908f4031d56afb6efc386"
+    },
+    "run_id": "linux-S4b-02",
+    "scenario_id": "S4b",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 3144286,
+      "sha256": "35c8e09fd683adbf0fcaea25ff5f04fc4b392d99817a9edf010415b95fe9312d",
+      "start_utc": "2026-11-10T08:58:42.8503564Z",
+      "stop_utc": "2026-11-10T09:00:46.6259772Z"
+    },
+    "case_id": "case-918774512d0d9ad0",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "632967cc102b18e00f54d1320b2b7a0f0d98eb265d2df1dd0dfc38f5c5ed539a"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "33f86b529a1a23125a66c36f77c2df3154a473736d3ea13f99e9beeb8872787f"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "6c25aecd17a057efeb33937eae2f4d164e6f22e7f12a1372b4da458905bf3a8a"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "4f0f94da00a3c8f047c9b351ff822d8e7fba914f82d5fcbe1b884d3e4b585167"
+        }
+      ],
+      "source_manifest_sha256": "73148a2be65d2421bd0093596e85f8f893e66b04e1213ca48bb975f666056523"
+    },
+    "run_id": "linux-S4b-03",
+    "scenario_id": "S4b",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3031238,
+      "sha256": "706f33098052a251462c62259bc835e8a748e8fbc98073ea30f18e29f8212ba7",
+      "start_utc": "2026-11-10T09:00:56.7075041Z",
+      "stop_utc": "2026-11-10T09:04:57.8437769Z"
+    },
+    "case_id": "case-9f4552028e37f8af",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "632967cc102b18e00f54d1320b2b7a0f0d98eb265d2df1dd0dfc38f5c5ed539a"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "33f86b529a1a23125a66c36f77c2df3154a473736d3ea13f99e9beeb8872787f"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "6c25aecd17a057efeb33937eae2f4d164e6f22e7f12a1372b4da458905bf3a8a"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "4f0f94da00a3c8f047c9b351ff822d8e7fba914f82d5fcbe1b884d3e4b585167"
+        }
+      ],
+      "source_manifest_sha256": "12c3606023b0b7e69cd74f8f0c8af8d2838d813c61deecf4a886aa6eae339ac8"
+    },
+    "run_id": "linux-S4b-03",
+    "scenario_id": "S4b",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 3177096,
+      "sha256": "91f54c789025d6b54219e10346cedcdc544c8dd4d267fb20660e0c320495a6df",
+      "start_utc": "2026-11-10T09:08:23.2659845Z",
+      "stop_utc": "2026-11-10T09:12:47.1729183Z"
+    },
+    "case_id": "case-3b7616fecacfb743",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "a23292e888ccd0f7ffdd08453e6b378989008731824593f582b16c9b1abfc7b4"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "1012db0afca08e983492f774132e1b2b94c30d6fe4dffab28771760241f70df0"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "e4477562109739c9ea2f56a64a1e99abaaaa2de96c7bf884a1854184dd64e7e8"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "7d48b900b10fdc959b8f80ac91293cd38d32b82fc40e1d8408b19a2005244255"
+        }
+      ],
+      "source_manifest_sha256": "29a5a2938c428b68aecfa0908d098b649c8548794d25ef3331123d2c088455f8"
+    },
+    "run_id": "linux-S4b-04",
+    "scenario_id": "S4b",
+    "view": "main"
+  },
+  {
+    "capture": {
+      "bytes": 3033175,
+      "sha256": "bcb688140faae692bf0b931d17c8bc892ecaaa5b870a394ec928ca1fab44b402",
+      "start_utc": "2026-11-10T09:13:06.2502046Z",
+      "stop_utc": "2026-11-10T09:17:09.5626711Z"
+    },
+    "case_id": "case-de507275ebf18bc0",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "a23292e888ccd0f7ffdd08453e6b378989008731824593f582b16c9b1abfc7b4"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "1012db0afca08e983492f774132e1b2b94c30d6fe4dffab28771760241f70df0"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "e4477562109739c9ea2f56a64a1e99abaaaa2de96c7bf884a1854184dd64e7e8"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "7d48b900b10fdc959b8f80ac91293cd38d32b82fc40e1d8408b19a2005244255"
+        }
+      ],
+      "source_manifest_sha256": "6a0ce54e71b76bfe141ef734be039eab69d598811e0b830668fec477737290fa"
+    },
+    "run_id": "linux-S4b-04",
+    "scenario_id": "S4b",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6172262,
+      "sha256": "5bfdbe39c7ef04ea02380090d96e9c5dc52a5f02191b44013addb5038aaacf9e",
+      "start_utc": "2026-11-10T09:20:25.2787352Z",
+      "stop_utc": "2026-11-10T09:23:33.4270407Z"
+    },
+    "case_id": "case-a962ba02d57c1050",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "22af5597fa7168bf76a210fe4f2a9750a23bcd32b3940b1ca6ebf4e4affa8dcc"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "0fc13f37dfde43d927482b38d18a240618d072782c573a6280d764327528e89a"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "17d143b1881427fde6f4f2222971e6a3c6d642babdd931ffca96b3077a4f8bf9"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "eeb0862aa00979d27003bd20141656a6d2ff62776419acc7c619b830b3a0fa77"
+        }
+      ],
+      "source_manifest_sha256": "c355b1664bf686816d9b601143145c456eeb1ff969fa5a1eff47304c8c04a697"
+    },
+    "run_id": "linux-S5a-01",
+    "scenario_id": "S5a",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-bf5bc4f2de0a6d75",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "22af5597fa7168bf76a210fe4f2a9750a23bcd32b3940b1ca6ebf4e4affa8dcc"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "0fc13f37dfde43d927482b38d18a240618d072782c573a6280d764327528e89a"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "eeb0862aa00979d27003bd20141656a6d2ff62776419acc7c619b830b3a0fa77"
+        }
+      ],
+      "source_manifest_sha256": "e43b8d49c101bd2ee419542c0ea9f4d55e2bb199bbb69561c4626b2ef335c9a0"
+    },
+    "run_id": "linux-S5a-01",
+    "scenario_id": "S5a",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6174063,
+      "sha256": "5aedb8f1bb0f26e290818cd2fc6326bfeb8358d4765c9e4cc9573dbcfbcd189c",
+      "start_utc": "2026-11-10T09:26:48.4753355Z",
+      "stop_utc": "2026-11-10T09:29:57.7224549Z"
+    },
+    "case_id": "case-f75bb570f4f6b70c",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "a34dacc7f60639034f816c40fae12b3e46730c5d55f64b6241f2df0167627112"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "c9168c1ea5e00a53d70eabe7fb30916599e1fac04be5cbf2181c34d5e2cc7f44"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "666a63236c6d668ec667f2637b5f97f124d7e3596cdc115febaadaf0d82d14f9"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "a04448cf44ec83033bad5242c22a9e84f4e0fa03fe42f9015b05284e8240306c"
+        }
+      ],
+      "source_manifest_sha256": "50af18e60e4bfafba175b6d693c53b7e3481ac3ca5926011b8f70bd6ecba64e4"
+    },
+    "run_id": "linux-S5a-02",
+    "scenario_id": "S5a",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-01d326fb2bbb0f32",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "a34dacc7f60639034f816c40fae12b3e46730c5d55f64b6241f2df0167627112"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "c9168c1ea5e00a53d70eabe7fb30916599e1fac04be5cbf2181c34d5e2cc7f44"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "a04448cf44ec83033bad5242c22a9e84f4e0fa03fe42f9015b05284e8240306c"
+        }
+      ],
+      "source_manifest_sha256": "f7de8b3fcc4009f5886c5d5573dcf914bfc5072e0fa74079a2098ec249c34eec"
+    },
+    "run_id": "linux-S5a-02",
+    "scenario_id": "S5a",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6175419,
+      "sha256": "92ccb61c8c5d7d3866a14621d7ec797cd18cc30ab7e8c3db92eacedf262d6db9",
+      "start_utc": "2026-11-10T09:33:13.0710196Z",
+      "stop_utc": "2026-11-10T09:36:23.4081784Z"
+    },
+    "case_id": "case-093d714f4d5802c9",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "2fa70504130697273395054d256530930bb52559c383978744cc3de80f2906ac"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "1abc8ea6e4067b9c267cecf2e706eaf3046e3f5a696a0e77435bb903aab10de9"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "519099d70588338673267cb18f04134a82e9c2a95c208411feec5594e7845236"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "bfe670ab94fdaa8555981eb1127641fb803ee1e8722f438ea788581b01cc44c5"
+        }
+      ],
+      "source_manifest_sha256": "43b680e43dae4720cf995abb5f1b31265b7e18817fe07db9507ba36adbc11718"
+    },
+    "run_id": "linux-S5a-03",
+    "scenario_id": "S5a",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-a405ec17e9392626",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "2fa70504130697273395054d256530930bb52559c383978744cc3de80f2906ac"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "1abc8ea6e4067b9c267cecf2e706eaf3046e3f5a696a0e77435bb903aab10de9"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "bfe670ab94fdaa8555981eb1127641fb803ee1e8722f438ea788581b01cc44c5"
+        }
+      ],
+      "source_manifest_sha256": "0cad5433ba7b167a823f03fb785bf1c0076edc62859795decee14969a7e851d9"
+    },
+    "run_id": "linux-S5a-03",
+    "scenario_id": "S5a",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6195698,
+      "sha256": "c48d50b7a26811a3c9a398718924f1a61e3a0058e35f9a0cfa9432fcb30ae0ca",
+      "start_utc": "2026-11-10T09:39:42.2882579Z",
+      "stop_utc": "2026-11-10T09:43:05.8468001Z"
+    },
+    "case_id": "case-c92da0141b8df5c8",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "54674b595dcd7e10882978d5f230a695df176eb626b8d4984f475517f533d961"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "56a94987c097dd18b7c92bb575e250bf19a71c004687265a8ecfe01bf5a7996f"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "cd8405cca3e46080e000882eec02278222a76706758eef710b4d8eaa0c79083e"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "9921b59533dd6e6f880a459900df172740d07ce28a885946944483074533ff89"
+        }
+      ],
+      "source_manifest_sha256": "1896dd5254572c654ed5492df48115205263a46786f6c8b9154bca7bbe6f3353"
+    },
+    "run_id": "linux-S5b-01",
+    "scenario_id": "S5b",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-f5f8c5b22c6e48b1",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "9a69f4846eea8ce9759cee0d67b2b182bbfd5117d0075fa37d152fe70684097b"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "accf5e233c22e45cf12fbd1b5baf2947f4df0656dadb790fb1a644261c617282"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "b6cc9762aaa76626442016e3e5fffcbad997c672269552a6c014263a76469adf"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "9921b59533dd6e6f880a459900df172740d07ce28a885946944483074533ff89"
+        }
+      ],
+      "source_manifest_sha256": "9970418fa66db0312d125bab5c53378482da886798d8e18eff149c0c0d558aae"
+    },
+    "run_id": "linux-S5b-01",
+    "scenario_id": "S5b",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6193763,
+      "sha256": "f0ef5c53fc6085f053218a9ad2d7f1334d26565aa9bfad82107bb07dd80a1aea",
+      "start_utc": "2026-11-10T09:46:22.7227980Z",
+      "stop_utc": "2026-11-10T09:49:52.4619787Z"
+    },
+    "case_id": "case-c21b1d992d392a66",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "7f1b62aa5851046e06bc01e0c18190af34c69ddbc495ee98a12412b3e5f21374"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "baff0425a6e71544204d4ee46c273a5fc39ef249ae43bd4fc6047309eccd87fe"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "58b2ce956c28ed369b554e4e7dd33ea1996cd7981b7fd3c27f44c24c1c4a7403"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "f912c3027620ab9277d4746fd38e07bcf85c55d527e009b6ab5382339158d901"
+        }
+      ],
+      "source_manifest_sha256": "3704acd9fba788171324889bd79fb672f3d9ff1b5b6bfe16898b6b16e8b2f4bc"
+    },
+    "run_id": "linux-S5b-02",
+    "scenario_id": "S5b",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-66b9279df881f042",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "68b9bca0426c463d558a8c9c74cbb5af9dd122c4e06de4e07d71b5c36d585bde"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "af5248e1814e128c76d90357d38729a844fdf90b80bb3193a2b316b1c62e7067"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "b6cc9762aaa76626442016e3e5fffcbad997c672269552a6c014263a76469adf"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "f912c3027620ab9277d4746fd38e07bcf85c55d527e009b6ab5382339158d901"
+        }
+      ],
+      "source_manifest_sha256": "5f120f111e88fc1562a1d6089b7cdbaf9d76fbbfa503cdc141015073165e3dc1"
+    },
+    "run_id": "linux-S5b-02",
+    "scenario_id": "S5b",
+    "view": "post"
+  },
+  {
+    "capture": {
+      "bytes": 6194588,
+      "sha256": "210e50e7d3fe2a0561eca8901e51db6f4872b61d45aae49af4d2efa9e5a81868",
+      "start_utc": "2026-11-10T09:53:07.2777865Z",
+      "stop_utc": "2026-11-10T09:56:31.4810730Z"
+    },
+    "case_id": "case-c0698d4df37d69c7",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "9c38463876632c3fbeb33cbc88596bd105301e94ac957a41d6a4e892483b5b60"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "0f9c474667cd858cf4ef6c00aab0e9425c49e505240a1ff64d0ee29d4fe76eb6"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "00fc8cd1e2f97ee8cde500b326af5e9179ab440e89d0b53d0fb3404f2ddd7f02"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "eba8baf636fe55290d63f6583c1e97c5557932067fc2e847502f718dbb337877"
+        }
+      ],
+      "source_manifest_sha256": "91f7121a8d41b09bba0361a44dacc7059da293d247a042ee8ec57aa80e75996e"
+    },
+    "run_id": "linux-S5b-03",
+    "scenario_id": "S5b",
+    "view": "main"
+  },
+  {
+    "capture": null,
+    "case_id": "case-7ceb18d8917be82e",
+    "export": {
+      "files": [
+        {
+          "path": "evidence/var/log/apt/history.log",
+          "sha256": "c27086584b31ab223d95d9607a74480413d6872bf6f76d6455f6fcd7c0e8b9df"
+        },
+        {
+          "path": "evidence/var/log/dpkg.log",
+          "sha256": "fe29fc978e747c7ed69a62231aad160f951afd76cedb62927594e830b8770407"
+        },
+        {
+          "path": "evidence/var/lib/dpkg/status",
+          "sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283"
+        },
+        {
+          "path": "evidence/etc/timezone",
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f"
+        },
+        {
+          "path": "evidence/usr/share/zoneinfo/America/New_York",
+          "sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95"
+        },
+        {
+          "path": "evidence/etc/wireguard/wg0.conf",
+          "sha256": "b6cc9762aaa76626442016e3e5fffcbad997c672269552a6c014263a76469adf"
+        },
+        {
+          "path": "evidence/var/log/syslog",
+          "sha256": "eba8baf636fe55290d63f6583c1e97c5557932067fc2e847502f718dbb337877"
+        }
+      ],
+      "source_manifest_sha256": "54e62f71b19b7d1c9aab14ff316ab0ad010a47e08cc22d88e24a82622062f43c"
+    },
+    "run_id": "linux-S5b-03",
+    "scenario_id": "S5b",
+    "view": "post"
+  }
+]

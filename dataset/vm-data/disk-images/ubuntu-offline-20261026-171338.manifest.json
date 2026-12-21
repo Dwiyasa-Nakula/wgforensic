@@ -1,0 +1,15 @@
+{
+    "acquisition_type":  "offline_byte_copy_of_dynamic_vdi",
+    "acquisition_started_utc":  "2026-10-26T17:13:38.2145087Z",
+    "acquisition_completed_utc":  "2026-10-26T17:14:56.9067500Z",
+    "source_path":  "<DOWNLOADS>/Ubuntu_24.04_VB\\Ubuntu_24.04_VB_LinuxVMImages.COM.vdi",
+    "source_length_bytes":  19552796672,
+    "source_last_write_utc":  "2026-10-26T17:11:52.7284616Z",
+    "source_creation_utc":  "2026-10-15T03:39:17.7013004Z",
+    "source_exclusive_read_lock":  true,
+    "source_sha256":  "2259ff131a4c4ed5a5d9d108c2092daf0d5bb63101ef783ca9cb49dcf864f621",
+    "destination_path":  "<WORKSPACE>/vm-data\\disk-images\\ubuntu-offline-20261026-171338.vdi",
+    "destination_length_bytes":  19552796672,
+    "destination_sha256":  "2259ff131a4c4ed5a5d9d108c2092daf0d5bb63101ef783ca9cb49dcf864f621",
+    "note":  "VDI container copy; VM shutdown should be independently documented. This is not a raw partition image."
+}

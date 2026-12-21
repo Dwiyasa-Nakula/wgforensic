@@ -1,0 +1,15 @@
+{
+  "tag": "v0.2.3",
+  "commit": "512fe426be9281366d92a910d391fe8ddd72bd10",
+  "tag_commit_verified": true,
+  "asset_name": "rosenpass-x86_64-linux-0.2.3.tar",
+  "asset_url": "https://github.com/rosenpass/rosenpass/releases/download/v0.2.3/rosenpass-x86_64-linux-0.2.3.tar",
+  "archive_sha256": "53158a8c339e3be1a9520b91c33a9e83eab05ea49af346cdb7e6eec522f2318b",
+  "archive_bytes": 4802560,
+  "github_digest": "53158a8c339e3be1a9520b91c33a9e83eab05ea49af346cdb7e6eec522f2318b",
+  "independent_expected_sha256": null,
+  "archive_expected_digest_verified": true,
+  "binary_sha256": "76eab37359084d11c4abd4f3ed9d0e1994db5b6b3bdf7b4744f082ec410a103b",
+  "version": "rosenpass 0.2.3",
+  "note": "Official HTTPS release and exact tag/commit checked. If no expected digest is available, SHA-256 is observed provenance, not independent publisher-signature verification."
+}

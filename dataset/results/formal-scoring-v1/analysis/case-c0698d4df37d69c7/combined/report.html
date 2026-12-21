@@ -1,0 +1,288 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>WireGuard forensic case case-c0698d4df37d69c7</title><style>body{font:15px/1.5 system-ui,sans-serif;max-width:1100px;margin:auto;padding:2rem;color:#17212b}table{border-collapse:collapse;width:100%;display:block;overflow:auto}th,td{border:1px solid #cbd5df;padding:.45rem;text-align:left;vertical-align:top}th{background:#eef3f8}details{border:1px solid #cbd5df;margin:.5rem 0;padding:.6rem}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f6fa;padding:1rem}.meta{color:#52616f}h2{margin-top:2rem}</style></head><body><h1>WireGuard forensic case report</h1><p>Case <strong>case-c0698d4df37d69c7</strong> · Examiner Forensic Analyst · Created 2026-11-11T03:07:11.364076Z · OS linux</p><p>Packet observations and key matches are interpreted using the evidence rules; a matching MAC1 alone does not authenticate a peer or establish user activity.</p><h2>Evidence</h2><table><thead><tr><th>kind</th><th>path</th><th>sha256</th><th>size</th><th>note</th></tr></thead><tbody><tr><td>directory</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\evidence</td><td></td><td></td><td>Sanitized selected-source export; not a disk image.</td></tr><tr><td>extracted-file</td><td>/etc/wireguard/wg0.conf</td><td>00fc8cd1e2f97ee8cde500b326af5e9179ab440e89d0b53d0fb3404f2ddd7f02</td><td>241</td><td></td></tr><tr><td>extracted-file</td><td>/var/lib/dpkg/status</td><td>ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175</td><td>1618009</td><td></td></tr><tr><td>extracted-file</td><td>/var/log/apt/history.log</td><td>9c38463876632c3fbeb33cbc88596bd105301e94ac957a41d6a4e892483b5b60</td><td>82376</td><td></td></tr><tr><td>extracted-file</td><td>/var/log/dpkg.log</td><td>0f9c474667cd858cf4ef6c00aab0e9425c49e505240a1ff64d0ee29d4fe76eb6</td><td>870910</td><td></td></tr><tr><td>extracted-file</td><td>/var/log/syslog</td><td>eba8baf636fe55290d63f6583c1e97c5557932067fc2e847502f718dbb337877</td><td>439</td><td></td></tr><tr><td>pcap</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap</td><td>210e50e7d3fe2a0561eca8901e51db6f4872b61d45aae49af4d2efa9e5a81868</td><td>6194588</td><td></td></tr></tbody></table><h2>Findings (12)</h2><details><summary><strong>F00001</strong> Evidence timezone: America/New_York <span class='meta'>[context; confirmed] /usr/share/zoneinfo/America/New_York </span></summary><pre>{
+  &quot;category&quot;: &quot;system&quot;,
+  &quot;confidence&quot;: &quot;confirmed&quot;,
+  &quot;data&quot;: {},
+  &quot;description&quot;: &quot;Used to interpret naive local timestamps (apt/dpkg logs, RFC3164 syslog).&quot;,
+  &quot;id&quot;: &quot;F00001&quot;,
+  &quot;level&quot;: &quot;context&quot;,
+  &quot;locator&quot;: null,
+  &quot;method&quot;: &quot;TZif parse&quot;,
+  &quot;source&quot;: &quot;/usr/share/zoneinfo/America/New_York&quot;,
+  &quot;source_sha256&quot;: null,
+  &quot;timestamp&quot;: null,
+  &quot;timestamp_note&quot;: null,
+  &quot;title&quot;: &quot;Evidence timezone: America/New_York&quot;
+}</pre></details><details><summary><strong>F00002</strong> apt install: wireguard-tools <span class='meta'>[presence; confirmed] /var/log/apt/history.log line 57</span></summary><pre>{
+  &quot;category&quot;: &quot;installation&quot;,
+  &quot;confidence&quot;: &quot;confirmed&quot;,
+  &quot;data&quot;: {
+    &quot;action&quot;: &quot;Install&quot;,
+    &quot;commandline&quot;: &quot;apt-get install -y wireguard-tools=1.0.20210914-1ubuntu4&quot;,
+    &quot;packages&quot;: [
+      &quot;wireguard-tools&quot;
+    ],
+    &quot;raw&quot;: &quot;wireguard-tools:amd64 (1.0.20210914-1ubuntu4)&quot;,
+    &quot;removal&quot;: false,
+    &quot;requested_by&quot;: &quot;ubuntu (1000)&quot;
+  },
+  &quot;description&quot;: &quot;Commandline: apt-get install -y wireguard-tools=1.0.20210914-1ubuntu4; Requested-By: ubuntu (1000)&quot;,
+  &quot;id&quot;: &quot;F00002&quot;,
+  &quot;level&quot;: &quot;presence&quot;,
+  &quot;locator&quot;: &quot;line 57&quot;,
+  &quot;method&quot;: &quot;apt history.log parser&quot;,
+  &quot;source&quot;: &quot;/var/log/apt/history.log&quot;,
+  &quot;source_sha256&quot;: &quot;9c38463876632c3fbeb33cbc88596bd105301e94ac957a41d6a4e892483b5b60&quot;,
+  &quot;timestamp&quot;: &quot;2026-11-10T09:53:25Z&quot;,
+  &quot;timestamp_note&quot;: &quot;apt Start-Date (local time)&quot;,
+  &quot;title&quot;: &quot;apt install: wireguard-tools&quot;
+}</pre></details><details><summary><strong>F00003</strong> dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4 <span class='meta'>[presence; confirmed] /var/log/dpkg.log line 11862</span></summary><pre>{
+  &quot;category&quot;: &quot;installation&quot;,
+  &quot;confidence&quot;: &quot;confirmed&quot;,
+  &quot;data&quot;: {
+    &quot;action&quot;: &quot;install&quot;,
+    &quot;new&quot;: &quot;1.0.20210914-1ubuntu4&quot;,
+    &quot;old&quot;: &quot;&lt;none&gt;&quot;,
+    &quot;package&quot;: &quot;wireguard-tools:amd64&quot;
+  },
+  &quot;description&quot;: &quot;2026-11-10 04:53:26 install wireguard-tools:amd64 &lt;none&gt; 1.0.20210914-1ubuntu4&quot;,
+  &quot;id&quot;: &quot;F00003&quot;,
+  &quot;level&quot;: &quot;presence&quot;,
+  &quot;locator&quot;: &quot;line 11862&quot;,
+  &quot;method&quot;: &quot;dpkg.log parser&quot;,
+  &quot;source&quot;: &quot;/var/log/dpkg.log&quot;,
+  &quot;source_sha256&quot;: &quot;0f9c474667cd858cf4ef6c00aab0e9425c49e505240a1ff64d0ee29d4fe76eb6&quot;,
+  &quot;timestamp&quot;: &quot;2026-11-10T09:53:26Z&quot;,
+  &quot;timestamp_note&quot;: &quot;dpkg.log (local time)&quot;,
+  &quot;title&quot;: &quot;dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4&quot;
+}</pre></details><details><summary><strong>F00004</strong> dpkg status: wireguard-tools 1.0.20210914-1ubuntu4 (install ok installed) <span class='meta'>[presence; confirmed] /var/lib/dpkg/status </span></summary><pre>{
+  &quot;category&quot;: &quot;installation&quot;,
+  &quot;confidence&quot;: &quot;confirmed&quot;,
+  &quot;data&quot;: {
+    &quot;package&quot;: &quot;wireguard-tools&quot;,
+    &quot;status&quot;: &quot;install ok installed&quot;,
+    &quot;version&quot;: &quot;1.0.20210914-1ubuntu4&quot;
+  },
+  &quot;description&quot;: &quot;Package state at time of acquisition.&quot;,
+  &quot;id&quot;: &quot;F00004&quot;,
+  &quot;level&quot;: &quot;presence&quot;,
+  &quot;locator&quot;: null,
+  &quot;method&quot;: &quot;dpkg status parser&quot;,
+  &quot;source&quot;: &quot;/var/lib/dpkg/status&quot;,
+  &quot;source_sha256&quot;: &quot;ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175&quot;,
+  &quot;timestamp&quot;: null,
+  &quot;timestamp_note&quot;: null,
+  &quot;title&quot;: &quot;dpkg status: wireguard-tools 1.0.20210914-1ubuntu4 (install ok installed)&quot;
+}</pre></details><details><summary><strong>F00005</strong> WireGuard wg-quick configuration &#x27;wg0&#x27; <span class='meta'>[configuration; confirmed] /etc/wireguard/wg0.conf </span></summary><pre>{
+  &quot;category&quot;: &quot;config&quot;,
+  &quot;confidence&quot;: &quot;confirmed&quot;,
+  &quot;data&quot;: {
+    &quot;addresses&quot;: [
+      &quot;10.239.0.1/32&quot;
+    ],
+    &quot;deleted&quot;: false,
+    &quot;dns&quot;: [],
+    &quot;file_times&quot;: {
+      &quot;atime&quot;: &quot;2026-11-11T03:07:10.583061Z&quot;,
+      &quot;crtime&quot;: &quot;2026-11-11T03:06:08.571747Z&quot;,
+      &quot;ctime&quot;: null,
+      &quot;mtime&quot;: &quot;2026-11-10T09:53:34Z&quot;
+    },
+    &quot;format&quot;: &quot;wg-quick&quot;,
+    &quot;full_tunnel&quot;: false,
+    &quot;fwmark&quot;: null,
+    &quot;hooks&quot;: {},
+    &quot;listen_port&quot;: null,
+    &quot;mtu&quot;: null,
+    &quot;name&quot;: &quot;wg0&quot;,
+    &quot;peers&quot;: [
+      {
+        &quot;allowed_ips&quot;: [
+          &quot;10.239.0.2/32&quot;
+        ],
+        &quot;endpoint&quot;: &quot;192.168.56.20:51820&quot;,
+        &quot;line&quot;: 5,
+        &quot;persistent_keepalive&quot;: &quot;25&quot;,
+        &quot;preshared_key&quot;: null,
+        &quot;public_key&quot;: &quot;Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=&quot;
+      }
+    ],
+    &quot;private_key&quot;: null,
+    &quot;public_key&quot;: &quot;zRYxetXb5gKX7b1lEubnjmD4Cph/bd/tcwh478TQXQY=&quot;,
+    &quot;table&quot;: null,
+    &quot;warnings&quot;: []
+  },
+  &quot;description&quot;: &quot;1 peer(s): Kh8hhUB5ID… → 192.168.56.20:51820. Addresses: 10.239.0.1/32&quot;,
+  &quot;id&quot;: &quot;F00005&quot;,
+  &quot;level&quot;: &quot;configuration&quot;,
+  &quot;locator&quot;: null,
+  &quot;method&quot;: &quot;wg-quick config parser&quot;,
+  &quot;source&quot;: &quot;/etc/wireguard/wg0.conf&quot;,
+  &quot;source_sha256&quot;: &quot;00fc8cd1e2f97ee8cde500b326af5e9179ab440e89d0b53d0fb3404f2ddd7f02&quot;,
+  &quot;timestamp&quot;: &quot;2026-11-10T09:53:34Z&quot;,
+  &quot;timestamp_note&quot;: &quot;file mtime&quot;,
+  &quot;title&quot;: &quot;WireGuard wg-quick configuration &#x27;wg0&#x27;&quot;
+}</pre></details><details><summary><strong>F00006</strong> /etc/wireguard directory exists <span class='meta'>[presence; confirmed] /etc/wireguard </span></summary><pre>{
+  &quot;category&quot;: &quot;config&quot;,
+  &quot;confidence&quot;: &quot;confirmed&quot;,
+  &quot;data&quot;: {
+    &quot;atime&quot;: &quot;2026-11-11T03:07:11.554137Z&quot;,
+    &quot;crtime&quot;: &quot;2026-11-11T03:06:08.570235Z&quot;,
+    &quot;ctime&quot;: null,
+    &quot;mtime&quot;: &quot;2026-11-11T03:06:08.571747Z&quot;
+  },
+  &quot;description&quot;: &quot;&quot;,
+  &quot;id&quot;: &quot;F00006&quot;,
+  &quot;level&quot;: &quot;presence&quot;,
+  &quot;locator&quot;: null,
+  &quot;method&quot;: &quot;file inventory&quot;,
+  &quot;source&quot;: &quot;/etc/wireguard&quot;,
+  &quot;source_sha256&quot;: null,
+  &quot;timestamp&quot;: &quot;2026-11-11T03:06:08.571747Z&quot;,
+  &quot;timestamp_note&quot;: &quot;directory mtime (last add/remove)&quot;,
+  &quot;title&quot;: &quot;/etc/wireguard directory exists&quot;
+}</pre></details><details><summary><strong>F00007</strong> WireGuard kernel module 1.0.0 loaded <span class='meta'>[presence; confirmed] /var/log/syslog line 1</span></summary><pre>{
+  &quot;category&quot;: &quot;log&quot;,
+  &quot;confidence&quot;: &quot;confirmed&quot;,
+  &quot;data&quot;: {
+    &quot;event&quot;: &quot;module_loaded&quot;,
+    &quot;identifier&quot;: &quot;kernel&quot;,
+    &quot;unit&quot;: null,
+    &quot;ver&quot;: &quot;1.0.0&quot;
+  },
+  &quot;description&quot;: &quot;wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.&quot;,
+  &quot;id&quot;: &quot;F00007&quot;,
+  &quot;level&quot;: &quot;presence&quot;,
+  &quot;locator&quot;: &quot;line 1&quot;,
+  &quot;method&quot;: &quot;log classifier (journal/syslog)&quot;,
+  &quot;source&quot;: &quot;/var/log/syslog&quot;,
+  &quot;source_sha256&quot;: &quot;eba8baf636fe55290d63f6583c1e97c5557932067fc2e847502f718dbb337877&quot;,
+  &quot;timestamp&quot;: &quot;2026-11-10T09:53:40.925631Z&quot;,
+  &quot;timestamp_note&quot;: &quot;syslog RFC3339&quot;,
+  &quot;title&quot;: &quot;WireGuard kernel module 1.0.0 loaded&quot;
+}</pre></details><details><summary><strong>F00008</strong> WireGuard handshake initiation observed (outer 192.168.56.10:45217 -&gt; 192.168.56.20:51820) <span class='meta'>[handshake; probable] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap packet 510</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;probable&quot;,
+  &quot;data&quot;: {
+    &quot;candidate_receiver_public_key&quot;: &quot;Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=&quot;,
+    &quot;destination_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;destination_port&quot;: 51820,
+    &quot;mac1_matches_candidate_key&quot;: true,
+    &quot;packet_bytes&quot;: 148,
+    &quot;sender_index&quot;: 3369304039,
+    &quot;source_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;source_port&quot;: 45217
+  },
+  &quot;description&quot;: &quot;Packet observation; MAC1 or packet structure alone does not prove peer authentication.&quot;,
+  &quot;id&quot;: &quot;F00008&quot;,
+  &quot;level&quot;: &quot;handshake&quot;,
+  &quot;locator&quot;: &quot;packet 510&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c0698d4df37d69c7\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;210e50e7d3fe2a0561eca8901e51db6f4872b61d45aae49af4d2efa9e5a81868&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:15.029543Z&quot;,
+  &quot;timestamp_note&quot;: &quot;capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard handshake initiation observed (outer 192.168.56.10:45217 -&gt; 192.168.56.20:51820)&quot;
+}</pre></details><details><summary><strong>F00009</strong> WireGuard handshake response observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:45217) <span class='meta'>[handshake; probable] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap packet 511</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;probable&quot;,
+  &quot;data&quot;: {
+    &quot;candidate_receiver_public_key&quot;: &quot;zRYxetXb5gKX7b1lEubnjmD4Cph/bd/tcwh478TQXQY=&quot;,
+    &quot;correlated_initiation_packet&quot;: 510,
+    &quot;destination_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;destination_port&quot;: 45217,
+    &quot;mac1_matches_candidate_key&quot;: true,
+    &quot;packet_bytes&quot;: 92,
+    &quot;receiver_index&quot;: 3369304039,
+    &quot;sender_index&quot;: 1469368669,
+    &quot;source_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;source_port&quot;: 51820
+  },
+  &quot;description&quot;: &quot;Packet observation; MAC1 or packet structure alone does not prove peer authentication.&quot;,
+  &quot;id&quot;: &quot;F00009&quot;,
+  &quot;level&quot;: &quot;handshake&quot;,
+  &quot;locator&quot;: &quot;packet 511&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c0698d4df37d69c7\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;210e50e7d3fe2a0561eca8901e51db6f4872b61d45aae49af4d2efa9e5a81868&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:15.031085Z&quot;,
+  &quot;timestamp_note&quot;: &quot;capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard handshake response observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:45217)&quot;
+}</pre></details><details><summary><strong>F00010</strong> WireGuard keepalive packets observed (outer 192.168.56.10:45217 -&gt; 192.168.56.20:51820) <span class='meta'>[context; probable] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap packet 512</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;probable&quot;,
+  &quot;data&quot;: {
+    &quot;count&quot;: 4,
+    &quot;destination_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;destination_port&quot;: 51820,
+    &quot;last_timestamp&quot;: &quot;1970-01-01T00:04:18.369240+00:00&quot;,
+    &quot;receiver_index&quot;: 1469368669,
+    &quot;source_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;source_port&quot;: 45217,
+    &quot;udp_payload_bytes&quot;: 128
+  },
+  &quot;description&quot;: &quot;4 packet(s), 128 UDP payload bytes; encrypted contents are unknown.&quot;,
+  &quot;id&quot;: &quot;F00010&quot;,
+  &quot;level&quot;: &quot;context&quot;,
+  &quot;locator&quot;: &quot;packet 512&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c0698d4df37d69c7\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;210e50e7d3fe2a0561eca8901e51db6f4872b61d45aae49af4d2efa9e5a81868&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:15.032222Z&quot;,
+  &quot;timestamp_note&quot;: &quot;first capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard keepalive packets observed (outer 192.168.56.10:45217 -&gt; 192.168.56.20:51820)&quot;
+}</pre></details><details><summary><strong>F00011</strong> WireGuard transport packets observed (outer 192.168.56.10:45217 -&gt; 192.168.56.20:51820) <span class='meta'>[activity; possible] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap packet 681</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;possible&quot;,
+  &quot;data&quot;: {
+    &quot;count&quot;: 8,
+    &quot;destination_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;destination_port&quot;: 51820,
+    &quot;last_timestamp&quot;: &quot;1970-01-01T00:03:17.904822+00:00&quot;,
+    &quot;receiver_index&quot;: 1469368669,
+    &quot;source_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;source_port&quot;: 45217,
+    &quot;udp_payload_bytes&quot;: 848
+  },
+  &quot;description&quot;: &quot;8 packet(s), 848 UDP payload bytes; encrypted contents are unknown.&quot;,
+  &quot;id&quot;: &quot;F00011&quot;,
+  &quot;level&quot;: &quot;activity&quot;,
+  &quot;locator&quot;: &quot;packet 681&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c0698d4df37d69c7\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;210e50e7d3fe2a0561eca8901e51db6f4872b61d45aae49af4d2efa9e5a81868&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:17.834467Z&quot;,
+  &quot;timestamp_note&quot;: &quot;first capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard transport packets observed (outer 192.168.56.10:45217 -&gt; 192.168.56.20:51820)&quot;
+}</pre></details><details><summary><strong>F00012</strong> WireGuard transport packets observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:45217) <span class='meta'>[activity; possible] <WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap packet 682</span></summary><pre>{
+  &quot;category&quot;: &quot;network&quot;,
+  &quot;confidence&quot;: &quot;possible&quot;,
+  &quot;data&quot;: {
+    &quot;count&quot;: 7,
+    &quot;destination_ip&quot;: &quot;192.168.56.10&quot;,
+    &quot;destination_port&quot;: 45217,
+    &quot;last_timestamp&quot;: &quot;1970-01-01T00:03:17.907675+00:00&quot;,
+    &quot;receiver_index&quot;: 3369304039,
+    &quot;source_ip&quot;: &quot;192.168.56.20&quot;,
+    &quot;source_port&quot;: 51820,
+    &quot;udp_payload_bytes&quot;: 1856
+  },
+  &quot;description&quot;: &quot;7 packet(s), 1856 UDP payload bytes; encrypted contents are unknown.&quot;,
+  &quot;id&quot;: &quot;F00012&quot;,
+  &quot;level&quot;: &quot;activity&quot;,
+  &quot;locator&quot;: &quot;packet 682&quot;,
+  &quot;method&quot;: &quot;PCAP protocol structure parser&quot;,
+  &quot;source&quot;: &quot;<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-c0698d4df37d69c7\\outer.pcap&quot;,
+  &quot;source_sha256&quot;: &quot;210e50e7d3fe2a0561eca8901e51db6f4872b61d45aae49af4d2efa9e5a81868&quot;,
+  &quot;timestamp&quot;: &quot;1970-01-01T00:03:17.836261Z&quot;,
+  &quot;timestamp_note&quot;: &quot;first capture timestamp (UTC)&quot;,
+  &quot;title&quot;: &quot;WireGuard transport packets observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:45217)&quot;
+}</pre></details><h2>Timeline</h2><table><thead><tr><th>timestamp</th><th>event</th><th>description</th><th>source</th><th>confidence</th><th>timestamp_note</th></tr></thead><tbody><tr><td>1970-01-01T00:03:15.029543Z</td><td>wg_initiation</td><td>WireGuard handshake initiation observed (outer 192.168.56.10:45217 -&gt; 192.168.56.20:51820)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap @ packet 510</td><td>probable</td><td>capture timestamp (UTC)</td></tr><tr><td>1970-01-01T00:03:15.031085Z</td><td>wg_response</td><td>WireGuard handshake response observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:45217)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap @ packet 511</td><td>probable</td><td>capture timestamp (UTC)</td></tr><tr><td>1970-01-01T00:03:15.032222Z</td><td>wg_keepalive</td><td>WireGuard keepalive packets observed (outer 192.168.56.10:45217 -&gt; 192.168.56.20:51820)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap @ packet 512</td><td>probable</td><td>first capture timestamp (UTC)</td></tr><tr><td>1970-01-01T00:03:17.834467Z</td><td>wg_transport</td><td>WireGuard transport packets observed (outer 192.168.56.10:45217 -&gt; 192.168.56.20:51820)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap @ packet 681</td><td>possible</td><td>first capture timestamp (UTC)</td></tr><tr><td>1970-01-01T00:03:17.836261Z</td><td>wg_transport</td><td>WireGuard transport packets observed (outer 192.168.56.20:51820 -&gt; 192.168.56.10:45217)</td><td><WORKSPACE>/results\formal-scoring-v1\blind-inputs\case-c0698d4df37d69c7\outer.pcap @ packet 682</td><td>possible</td><td>first capture timestamp (UTC)</td></tr><tr><td>2026-11-10T09:53:25Z</td><td>package_install</td><td>apt install: wireguard-tools</td><td>/var/log/apt/history.log @ line 57</td><td>confirmed</td><td>apt Start-Date (local time)</td></tr><tr><td>2026-11-10T09:53:26Z</td><td>dpkg_install</td><td>dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4</td><td>/var/log/dpkg.log @ line 11862</td><td>confirmed</td><td>dpkg.log (local time)</td></tr><tr><td>2026-11-10T09:53:34Z</td><td>config_file_modified</td><td>WireGuard wg-quick configuration &#x27;wg0&#x27;</td><td>/etc/wireguard/wg0.conf</td><td>confirmed</td><td>file mtime</td></tr><tr><td>2026-11-10T09:53:40.925631Z</td><td>module_loaded</td><td>WireGuard kernel module 1.0.0 loaded</td><td>/var/log/syslog @ line 1</td><td>confirmed</td><td>syslog RFC3339</td></tr><tr><td>2026-11-11T03:06:08.571747Z</td><td>config_file_created</td><td>Config &#x27;wg0&#x27; created</td><td>/etc/wireguard/wg0.conf</td><td>probable</td><td>file crtime</td></tr><tr><td>2026-11-11T03:06:08.571747Z</td><td>wireguard_dir_changed</td><td>/etc/wireguard directory exists</td><td>/etc/wireguard</td><td>confirmed</td><td>directory mtime (last add/remove)</td></tr></tbody></table><h2>Correlations</h2><pre>[
+  {
+    &quot;authentication_proven&quot;: false,
+    &quot;initiation_packet&quot;: 510,
+    &quot;initiator_candidate_receiver_public_key&quot;: &quot;Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=&quot;,
+    &quot;responder_candidate_receiver_public_key&quot;: &quot;zRYxetXb5gKX7b1lEubnjmD4Cph/bd/tcwh478TQXQY=&quot;,
+    &quot;response_packet&quot;: 511,
+    &quot;type&quot;: &quot;initiation_response_observed&quot;
+  }
+]</pre><h2>Warnings</h2><ul></ul></body></html>

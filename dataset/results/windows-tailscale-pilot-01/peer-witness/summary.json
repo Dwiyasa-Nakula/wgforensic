@@ -1,0 +1,14 @@
+{
+  "start_utc": "2026-11-29T16:04:25.649054+00:00",
+  "end_utc": "2026-11-29T16:07:22.196165+00:00",
+  "bind_ip": "100.69.83.46",
+  "http_port": 18080,
+  "dns_port": 15353,
+  "workload_bytes": 1024,
+  "workload_sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9",
+  "counts": {
+    "http_get": 2,
+    "dns_query": 2
+  },
+  "note": "Independent peer-side application ground truth."
+}

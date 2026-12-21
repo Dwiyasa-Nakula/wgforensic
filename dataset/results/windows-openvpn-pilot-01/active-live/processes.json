@@ -1,0 +1,20 @@
+﻿[
+    {
+        "Name":  "agent_ovpnconnect.exe",
+        "ProcessId":  6700,
+        "ParentProcessId":  912,
+        "ExecutablePath":  "C:\\Program Files\\OpenVPN Connect\\agent_ovpnconnect.exe"
+    },
+    {
+        "Name":  "ovpnhelper_service.exe",
+        "ProcessId":  6852,
+        "ParentProcessId":  912,
+        "ExecutablePath":  "C:\\Program Files\\OpenVPN Connect\\ovpnhelper_service.exe"
+    },
+    {
+        "Name":  "ovpnconnector.exe",
+        "ProcessId":  5912,
+        "ParentProcessId":  912,
+        "ExecutablePath":  "C:\\Program Files\\OpenVPN Connect\\ovpnconnector.exe"
+    }
+]

@@ -1,0 +1,48 @@
+{
+  "run_id": "linux-S3-03",
+  "scenario_id": "S3",
+  "evaluator_only": true,
+  "sources": [
+    {
+      "path": "run-notes.md",
+      "sha256": "75478c47c937b744d325715a3857ccb11bcafea614806e415c84a6e8f26b5c49",
+      "bytes": 3623
+    },
+    {
+      "path": "client-setup.json",
+      "sha256": "ee416ea7ae9d716dc34800d98d1a8730163adda696a0d9e819b161745728a6f8",
+      "bytes": 634
+    },
+    {
+      "path": "peer-activation.json",
+      "sha256": "fee7e464c9c3a2ae96450c9e4abc93522ff6772ee195873e9078595a083534a6",
+      "bytes": 606
+    },
+    {
+      "path": "peer-state.json",
+      "sha256": "7280c1f04197bcf8bcf0dbb9b3e65ae9f8fd936a29002ff44f072c74b1e8c4e4",
+      "bytes": 511
+    },
+    {
+      "path": "wg-peer-linux-S3-03/events.jsonl",
+      "sha256": "f9ed16740b2f0ae4305e94ae7c200469094d318109a203fd3a6d930108475cc4",
+      "bytes": 467
+    },
+    {
+      "path": "wg-peer-linux-S3-03/summary.json",
+      "sha256": "12cb0d9b81e81bafef2b7c95c4a9eb8bae9258acb3be3dba80e5d9a54252dd4e",
+      "bytes": 406
+    },
+    {
+      "path": "wg-peer-linux-S3-03/manifest.sha256",
+      "sha256": "1c107065a172a96f525c3c591cafc7f099b76da46962208de80dea9c896bd997",
+      "bytes": 539
+    },
+    {
+      "path": "lifecycle-action.json",
+      "sha256": "cccc56a32c58eb6104be0a3d4be6040af049f31541d5bc45c5a0de7948926a39",
+      "bytes": 1192
+    }
+  ],
+  "note": "Keep stimulus and peer witness records out of wgforensic inputs during blind analysis. Client setup records document actions but are not an independent packet witness."
+}

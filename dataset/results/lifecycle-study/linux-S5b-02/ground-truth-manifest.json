@@ -1,0 +1,53 @@
+{
+  "run_id": "linux-S5b-02",
+  "scenario_id": "S5b",
+  "evaluator_only": true,
+  "sources": [
+    {
+      "path": "run-notes.md",
+      "sha256": "24317e47bf69c88ac2a1191330e27059774492162d674b4a7b928ff677cc4fdf",
+      "bytes": 3641
+    },
+    {
+      "path": "client-setup.json",
+      "sha256": "636539ce3a520032ef2d0bb35d1649597f2c568715b8e921e3f784859817b78e",
+      "bytes": 634
+    },
+    {
+      "path": "peer-activation.json",
+      "sha256": "674143e2b19539685871a20966ef12ae67f40c128c59e3ebe60c3270a33345f4",
+      "bytes": 606
+    },
+    {
+      "path": "peer-state.json",
+      "sha256": "6c3d2227270f9bacd059ac832db900da54364a4ab23636bdcd3cec15d3778228",
+      "bytes": 511
+    },
+    {
+      "path": "wg-peer-linux-S5b-02/events.jsonl",
+      "sha256": "b3f8f677633363b3e59763096977ec56988cdb3018cc59cbaad122c4e3de3106",
+      "bytes": 467
+    },
+    {
+      "path": "wg-peer-linux-S5b-02/summary.json",
+      "sha256": "ce57294bcedc87bf02fcab5198c5cb1a832e4a23a901f87e17f1123c35e1ab3a",
+      "bytes": 406
+    },
+    {
+      "path": "wg-peer-linux-S5b-02/manifest.sha256",
+      "sha256": "1fd26f3e3194763b08882c3c50bf8050376daf37a4995b40af9f9e66f8c40f99",
+      "bytes": 539
+    },
+    {
+      "path": "lifecycle-action.json",
+      "sha256": "359526719648d16efe16cc1821263c38c06f484a112a5c0bfe532ed9feedee52",
+      "bytes": 1467
+    },
+    {
+      "path": "apt-purge.log",
+      "sha256": "6e4f1ba9e8997332aa7346bcc7814460842a2f46d2628bb79ffe5da42fcf37dc",
+      "bytes": 1773
+    }
+  ],
+  "note": "Keep stimulus and peer witness records out of wgforensic inputs during blind analysis. Client setup records document actions but are not an independent packet witness."
+}

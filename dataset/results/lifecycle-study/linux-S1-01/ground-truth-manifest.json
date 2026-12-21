@@ -1,0 +1,28 @@
+{
+  "run_id": "linux-S1-01",
+  "scenario_id": "S1",
+  "evaluator_only": true,
+  "sources": [
+    {
+      "path": "run-notes.md",
+      "sha256": "9b967d47b7f1d4814ea7ad2236ae6561beec4959f11b615996bd2a4cf5724e6f",
+      "bytes": 2408
+    },
+    {
+      "path": "client-setup.json",
+      "sha256": "d755dbc23ff62d52b3f9038167518463d2e52ca0b32600484f0a943aa68e141e",
+      "bytes": 570
+    },
+    {
+      "path": "peer-activation.json",
+      "sha256": "3a57192038c3e190e6d6b2cb3a8bad3d31f35c47dffc0b5a1a1a506820206c16",
+      "bytes": 606
+    },
+    {
+      "path": "peer-state.json",
+      "sha256": "a533bb2ad5a3729c0c8d252a32dcaa63a05eebc075349da8ffb7c02f43f32d48",
+      "bytes": 508
+    }
+  ],
+  "note": "Keep stimulus and peer witness records out of wgforensic inputs during blind analysis. Client setup records document actions but are not an independent packet witness."
+}

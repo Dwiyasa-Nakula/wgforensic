@@ -1,0 +1,14 @@
+{
+  "time_utc": "2026-11-23T16:40:29.892975+00:00",
+  "hostname": "ubuntu2204",
+  "os_release": "Ubuntu 24.04 LTS",
+  "kernel": "6.8.0-31-generic",
+  "wireguard_tools": "wireguard-tools v1.0.20210914 - https://git.zx2c4.com/wireguard-tools/",
+  "interface": "wgwinpilot",
+  "underlay_interface": "enp0s8",
+  "underlay_address": "192.168.56.105",
+  "listen_port": 51820,
+  "tunnel_address": "10.239.0.2",
+  "peer_public_key": "+jiYNb36uAsNvixPggzUm6gKYRUmn6mLDNrkjxyB924=",
+  "client_public_key": "C8mC6HrRE4K2d8yVUwHEKA1Se1XuW/16nIyTn4LyMEc="
+}

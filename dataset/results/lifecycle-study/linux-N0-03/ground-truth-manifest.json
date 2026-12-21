@@ -1,0 +1,13 @@
+{
+  "run_id": "linux-N0-03",
+  "scenario_id": "N0",
+  "evaluator_only": true,
+  "sources": [
+    {
+      "path": "run-notes.md",
+      "sha256": "4819fe621e7c939e572e4393a51387ce958f4ba49292f2f1776a9120a4545c2b",
+      "bytes": 1042
+    }
+  ],
+  "note": "Keep stimulus and peer witness records out of wgforensic inputs during blind analysis. Client setup records document actions but are not an independent packet witness."
+}

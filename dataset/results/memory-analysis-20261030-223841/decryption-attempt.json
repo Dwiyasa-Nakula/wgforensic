@@ -1,0 +1,130 @@
+{
+  "analysis_type": "wireguard_transport_aead_test_from_vm_core",
+  "created_utc": "2026-11-12T04:06:11.848818+00:00",
+  "core_path": "<WORKSPACE>/vm-data\\vmcore-20261030-223841\\ubuntu-vmcore.elf",
+  "core_sha256_verified": true,
+  "pcap_path": "<WORKSPACE>/vm-data\\wg-netlab-20261030-223825\\traffic.pcap",
+  "pcap_sha256": "0669763afa6cce06a5cf86bdab0dadd2a4b1100a31f35aef3f89ccc92e537329",
+  "target": "first-handshake transport packets captured before the second handshake",
+  "index_hits": {
+    "initiator": 25,
+    "responder": 27
+  },
+  "candidate_keys_tested": 20767,
+  "validated_key_locations": [
+    {
+      "receiver_role": "initiator",
+      "index_hex": "538ad27b",
+      "index_file_offset": 839973448,
+      "key_file_offset": 839973508,
+      "authenticated_packets": [
+        {
+          "packet": 8,
+          "plaintext_bytes": 64,
+          "plaintext_sha256": "422e1215ca8030bd4560fdebc0bc62deaf3c2e652e9011ef22e7cb4a5b9a87d9",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 11,
+          "plaintext_bytes": 64,
+          "plaintext_sha256": "cebefa0f4fc9bd72ad3d116c01ef55702004e3ead57b9300dc36a24c66dabec9",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 12,
+          "plaintext_bytes": 256,
+          "plaintext_sha256": "a2ad8e39c3c5524870cbb05d0b0f20f28c6884d8bbc9890beeabf62f2bf84621",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 13,
+          "plaintext_bytes": 1088,
+          "plaintext_sha256": "bb45c103c8ccc9686606fc8a9d55c0f014428e452fa433f8ae50dce5b6276119",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 17,
+          "plaintext_bytes": 64,
+          "plaintext_sha256": "1bfa4de76d840c72a973e73bfa564242e55a22996b0e7a435ab030f68cddc06d",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 19,
+          "plaintext_bytes": 80,
+          "plaintext_sha256": "99db2b30de6badfed3dcff0a86e38cfc0a51eb854ca7a17ef078a46f73c1fbc3",
+          "inner_ip_version": 4
+        }
+      ]
+    },
+    {
+      "receiver_role": "responder",
+      "index_hex": "ac59861d",
+      "index_file_offset": 3884788296,
+      "key_file_offset": 3884788356,
+      "authenticated_packets": [
+        {
+          "packet": 6,
+          "plaintext_bytes": 0,
+          "plaintext_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "inner_ip_version": null
+        },
+        {
+          "packet": 7,
+          "plaintext_bytes": 64,
+          "plaintext_sha256": "e26d9327657896860cbc47fb458c3c1dce1edbfabf90deed59b371368c28365b",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 9,
+          "plaintext_bytes": 64,
+          "plaintext_sha256": "b582919ce166aca1f73ccd3bad5c01acd1ff8ac58cdf7e1282aadf0acd76c2fc",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 10,
+          "plaintext_bytes": 192,
+          "plaintext_sha256": "96a5c9064e22f52c1076b666d492af480ae65f730161a1fb9cda81d85a3f8890",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 14,
+          "plaintext_bytes": 64,
+          "plaintext_sha256": "d215d0894f88ade3e750644f9b284eed4db74a73b88d0befa93b8e8bc81136fa",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 15,
+          "plaintext_bytes": 64,
+          "plaintext_sha256": "d0d939f481a56846195bfc9577483428049de4fb8feaafe958810b7835bfdf1b",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 16,
+          "plaintext_bytes": 64,
+          "plaintext_sha256": "1b0513e8d07956ed2e7111ac1959773b29bd0ba2f30fc0588f44d2c45aa2628b",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 18,
+          "plaintext_bytes": 64,
+          "plaintext_sha256": "6bb63f37ab3aafb18047e18ae099c1b116efd5085d517ed05c8babdd317887a5",
+          "inner_ip_version": 4
+        },
+        {
+          "packet": 35,
+          "plaintext_bytes": 0,
+          "plaintext_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "inner_ip_version": null
+        }
+      ]
+    }
+  ],
+  "authenticated_packet_count": 15,
+  "secret_bytes_exported": false,
+  "plaintext_exported": false,
+  "limits": [
+    "No Rosenpass RAM exists in this source core.",
+    "Only the first WireGuard session overlaps the VM core.",
+    "A negative result with this bounded index-nearby scan does not prove session keys absent."
+  ]
+}

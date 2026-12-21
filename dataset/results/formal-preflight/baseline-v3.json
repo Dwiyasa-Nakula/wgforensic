@@ -1,0 +1,20 @@
+{
+    "created_utc":  "2026-11-09T12:02:26.9545847Z",
+    "parent_baseline_name":  "baseline-pre-wireguard-v2",
+    "parent_baseline_uuid":  "23e94275-bdfb-444d-9df1-4dfe07e955db",
+    "new_baseline_name":  "baseline-pre-wireguard-v3-frozen-apt",
+    "new_baseline_uuid":  "d136ee20-41b8-4c48-98f7-f6700fb2500a",
+    "client_vm":  "WGCleanENV",
+    "client_host":  "192.168.56.10",
+    "client_wireguard_absent":  true,
+    "client_shut_down_normally":  true,
+    "automatic_apt_actions_disabled":  true,
+    "freeze_script_sha256":  "e6810d566ea57bfa41565a63c92bcf42937dea92d429762b16269f0cb7558baa",
+    "host_preflight_record":  "<WORKSPACE>/results\\formal-preflight\\preflight-20261109-114954.json",
+    "host_preflight_sha256":  "053ec5e218ee44439478cac16a1408c335633788e408a518c5242ecf16866e5f",
+    "free_gib_before":  53.88,
+    "prepare_record":  "<WORKSPACE>/results\\formal-preflight\\baseline-v3-20261109-115954\\prepare.json",
+    "verify_record":  "<WORKSPACE>/results\\formal-preflight\\baseline-v3-20261109-115954\\verify.json",
+    "snapshot_log":  "<WORKSPACE>/results\\formal-preflight\\baseline-v3-20261109-115954\\snapshot.txt",
+    "note":  "v2 remains preserved. v3 disables automatic APT actions only on the disposable client; deliberate S0 wireguard-tools installation remains part of each positive run."
+}

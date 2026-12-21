@@ -1,0 +1,495 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 9106 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 19.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 762.00 Tm (WireGuard forensic case) Tj ET
+BT /F1 9.00 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 742.00 Tm (case-fb688b5af8bca818 | linux | Examiner: Forensic Analyst | Case created: 2026-11-11T03:06:32.596596Z) Tj ET
+0.920 0.960 0.970 rg 44.00 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 53.00 701.60 Tm (10) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 53.00 685.30 Tm (FINDINGS) Tj ET
+0.920 0.960 0.970 rg 172.25 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 181.25 701.60 Tm (7) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 181.25 685.30 Tm (EVIDENCE ITEMS) Tj ET
+0.920 0.960 0.970 rg 300.50 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 309.50 701.60 Tm (9) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 309.50 685.30 Tm (TIMELINE EVENTS) Tj ET
+0.920 0.960 0.970 rg 428.75 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 437.75 701.60 Tm (0) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 437.75 685.30 Tm (WARNINGS) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 650.60 Tm (This PDF explains the role of each evidence source and presents the observations in a readable order. Counts) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 638.20 Tm (describe records, not independent connections or a measured accuracy rate.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 602.40 Tm (1  What the evidence files mean) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 591.80 m 551.00 591.80 l S
+0.090 0.160 0.240 rg 44.00 556.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 567.80 Tm (FILE TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 567.80 Tm (WHY AN INVESTIGATOR USES IT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 377.00 567.80 Tm (INTERPRETATION LIMIT) Tj ET
+0.970 0.980 0.990 rg 44.00 510.20 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 543.00 Tm (Acquisition directory \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 543.00 Tm (Root folder for extracted or collected files.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 531.80 Tm (Establishes which copied files were available to the) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 520.60 Tm (parser.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 543.00 Tm (The folder itself has no SHA-256; inspect) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 531.80 Tm (file hashes and acquisition manifest.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 510.20 m 551.00 510.20 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 496.40 Tm (APT history \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 496.40 Tm (Package-manager transaction history. Dates a) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 485.20 Tm (request to install or remove WireGuard tools.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 496.40 Tm (A command record alone does not prove a) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 485.20 Tm (tunnel was used.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 474.80 m 551.00 474.80 l S
+0.970 0.980 0.990 rg 44.00 439.40 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 461.00 Tm (dpkg log \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 461.00 Tm (Package state-change log. Corroborates installation) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 449.80 Tm (transitions and their times.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 461.00 Tm (Installed software is not evidence of a) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 449.80 Tm (handshake.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 439.40 m 551.00 439.40 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 425.60 Tm (Package status \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 425.60 Tm (Package database at acquisition. Shows whether) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 414.40 Tm (WireGuard tools were registered as installed.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 425.60 Tm (A current status does not reconstruct all) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 414.40 Tm (prior activity.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 404.00 m 551.00 404.00 l S
+0.970 0.980 0.990 rg 44.00 357.40 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 390.20 Tm (WireGuard configuration) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 379.00 Tm (\(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 390.20 Tm (Interface and peer settings, including public keys and) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 379.00 Tm (endpoints. Connects candidate peer identities to) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 367.80 Tm (addresses and captures.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 390.20 Tm (A saved configuration does not establish) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 379.00 Tm (activation or contact.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 357.40 m 551.00 357.40 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 343.60 Tm (Text system log \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 343.60 Tm (Plain-text system event records. May corroborate) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 332.40 Tm (service or interface activity.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 343.60 Tm (Log retention and parsing coverage limit) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 332.40 Tm (absence claims.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 322.00 m 551.00 322.00 l S
+0.970 0.980 0.990 rg 44.00 264.20 507.00 57.80 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 308.20 Tm (Packet capture \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 308.20 Tm (Outer UDP packets with timestamps,) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 297.00 Tm (source/destination IPs, and ports. Shows) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 285.80 Tm (handshake-shaped packets and encrypted traffic) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 274.60 Tm (direction.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 308.20 Tm (Encrypted payload and user activity are not) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 297.00 Tm (visible from outer PCAP alone.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 264.20 m 551.00 264.20 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 247.70 Tm (The evidence register at the end lists every file and SHA-256 that the analyzer recorded. For complete structured fields,) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 235.30 Tm (use case.json.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 199.00 Tm (2  What the findings support) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 188.40 m 551.00 188.40 l S
+0.090 0.160 0.240 rg 44.00 153.40 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 164.40 Tm (CLAIM LEVEL) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 154.00 164.40 Tm (COUNT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 204.00 164.40 Tm (MEANING) Tj ET
+0.970 0.980 0.990 rg 44.00 129.20 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 139.20 Tm (Presence) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 139.20 Tm (5) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 139.20 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 129.20 m 551.00 129.20 l S
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 115.00 Tm (Configuration) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 115.00 Tm (1) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 115.00 Tm (Peer or interface settings; does not establish contact.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 105.00 m 551.00 105.00 l S
+0.970 0.980 0.990 rg 44.00 80.80 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 90.80 Tm (Handshake) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 90.80 Tm (2) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 90.80 Tm (Packet or log observation; endpoint corroboration is needed for completion.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 80.80 m 551.00 80.80 l S
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 66.60 Tm (Context) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 66.60 Tm (2) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 66.60 Tm (Supporting inventory or timing; not a connection count.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 56.60 m 551.00 56.60 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE case-fb688b5af8bca818  |  PAGE 1 OF 5) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 8909 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 779.50 Tm (A candidate MAC1 match links packet bytes to a possible receiver public key. It does not authenticate the sender. A packet) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 767.10 Tm (source IP is an outer-network address; a WireGuard tunnel IP is a separate address.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 730.80 Tm (3  Packet-observed source and destination IPs) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 720.20 m 551.00 720.20 l S
+0.090 0.160 0.240 rg 44.00 685.20 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 696.20 Tm (OUTER SOURCE IP:PORT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 253.00 696.20 Tm (OUTER DESTINATION IP:PORT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 481.00 696.20 Tm (FINDINGS) Tj ET
+0.970 0.980 0.990 rg 44.00 661.00 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 671.00 Tm (192.168.56.10:51888) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 671.00 Tm (192.168.56.20:51820) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 481.00 671.00 Tm (2) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 661.00 m 551.00 661.00 l S
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 646.80 Tm (192.168.56.20:51820) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 646.80 Tm (192.168.56.10:51888) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 481.00 646.80 Tm (1) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 636.80 m 551.00 636.80 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 620.30 Tm (Rows summarize network findings, not raw packet counts. Private lab addresses do not establish a public Internet IP.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 584.00 Tm (4  Investigative highlights) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 573.40 m 551.00 573.40 l S
+0.090 0.160 0.240 rg 44.00 538.40 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 549.40 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 549.40 Tm (OBSERVATION) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 318.00 549.40 Tm (WHY IT MATTERS / SOURCE) Tj ET
+0.970 0.980 0.990 rg 44.00 469.40 507.00 69.00 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 524.70 Tm (F00008) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 524.70 Tm (WireGuard handshake initiation observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 513.50 Tm (192.168.56.10:51888 -> 192.168.56.20:51820\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 524.70 Tm (Packet or log observation; endpoint corroboration is needed) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 513.50 Tm (for completion. Source: ...NMENT/SMT 1/Topik dalam) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 502.30 Tm (Forensik) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 491.10 Tm (Digital/results/formal-scoring-v1/blind-inputs/case-fb688) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 479.90 Tm (b5af8bca818/outer.pcap @ packet 897) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 469.40 m 551.00 469.40 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 455.70 Tm (F00009) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 455.70 Tm (WireGuard handshake response observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 444.50 Tm (192.168.56.20:51820 -> 192.168.56.10:51888\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 455.70 Tm (Packet or log observation; endpoint corroboration is needed) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 444.50 Tm (for completion. Source: ...NMENT/SMT 1/Topik dalam) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 433.30 Tm (Forensik) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 422.10 Tm (Digital/results/formal-scoring-v1/blind-inputs/case-fb688) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 410.90 Tm (b5af8bca818/outer.pcap @ packet 898) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 400.40 m 551.00 400.40 l S
+0.970 0.980 0.990 rg 44.00 365.00 507.00 35.40 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 386.70 Tm (F00005) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 386.70 Tm (WireGuard wg-quick configuration 'wg0') Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 386.70 Tm (Peer or interface settings; does not establish contact.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 375.50 Tm (Source: /etc/wireguard/wg0.conf) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 365.00 m 551.00 365.00 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 351.30 Tm (F00002) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 351.30 Tm (apt install: wireguard-tools) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 351.30 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 340.10 Tm (Source: /var/log/apt/history.log @ line 57) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 329.60 m 551.00 329.60 l S
+0.970 0.980 0.990 rg 44.00 294.20 507.00 35.40 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 315.90 Tm (F00003) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 315.90 Tm (dpkg install wireguard-tools:amd64) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 304.70 Tm (1.0.20210914-1ubuntu4) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 315.90 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 304.70 Tm (Source: /var/log/dpkg.log @ line 11862) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 294.20 m 551.00 294.20 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 280.50 Tm (F00004) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 280.50 Tm (dpkg status: wireguard-tools 1.0.20210914-1ubuntu4) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 269.30 Tm (\(install ok installed\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 280.50 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 269.30 Tm (Source: /var/lib/dpkg/status) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 258.80 m 551.00 258.80 l S
+0.970 0.980 0.990 rg 44.00 223.40 507.00 35.40 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 245.10 Tm (F00006) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 245.10 Tm (/etc/wireguard directory exists) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 245.10 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 233.90 Tm (Source: /etc/wireguard) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 223.40 m 551.00 223.40 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 209.70 Tm (F00007) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 209.70 Tm (WireGuard kernel module 1.0.0 loaded) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 209.70 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 198.50 Tm (Source: /var/log/syslog @ line 1) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 188.00 m 551.00 188.00 l S
+0.970 0.980 0.990 rg 44.00 152.60 507.00 35.40 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 174.30 Tm (F00001) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 174.30 Tm (Evidence timezone: America/New_York) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 174.30 Tm (Supporting inventory or timing; not a connection count.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 163.10 Tm (Source: /usr/share/zoneinfo/America/New_York) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 152.60 m 551.00 152.60 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 138.90 Tm (F00010) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 138.90 Tm (WireGuard keepalive packets observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 127.70 Tm (192.168.56.10:51888 -> 192.168.56.20:51820\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 138.90 Tm (Supporting inventory or timing; not a connection count.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 127.70 Tm (Source: ...NMENT/SMT 1/Topik dalam Forensik) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 116.50 Tm (Digital/results/formal-scoring-v1/blind-inputs/case-fb688) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 105.30 Tm (b5af8bca818/outer.pcap @ packet 899) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 94.80 m 551.00 94.80 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE case-fb688b5af8bca818  |  PAGE 2 OF 5) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 7485 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 764.60 Tm (6  Timeline) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 754.00 m 551.00 754.00 l S
+0.090 0.160 0.240 rg 44.00 719.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 730.00 Tm (TIME) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 183.00 730.00 Tm (EVENT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 298.00 730.00 Tm (OBSERVATION / SOURCE) Tj ET
+0.970 0.980 0.990 rg 44.00 661.20 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 705.40 Tm (1970-01-01T00:04:58.264438Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 705.40 Tm (wg_initiation) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 705.40 Tm (WireGuard handshake initiation observed \(outer) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 694.20 Tm (192.168.56.10:51888 -> 192.168.56.20:51820\) | ...opik dalam Forensik) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 683.00 Tm (Digital/results/formal-scoring-v1/blind-inputs/case-fb688b5af8b) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 671.80 Tm (ca818/outer.pcap @ packet 897 | capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 661.20 m 551.00 661.20 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 647.60 Tm (1970-01-01T00:04:58.266522Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 647.60 Tm (wg_response) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 647.60 Tm (WireGuard handshake response observed \(outer) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 636.40 Tm (192.168.56.20:51820 -> 192.168.56.10:51888\) | ...opik dalam Forensik) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 625.20 Tm (Digital/results/formal-scoring-v1/blind-inputs/case-fb688b5af8b) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 614.00 Tm (ca818/outer.pcap @ packet 898 | capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 603.40 m 551.00 603.40 l S
+0.970 0.980 0.990 rg 44.00 545.60 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 589.80 Tm (1970-01-01T00:04:58.267784Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 589.80 Tm (wg_keepalive) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 589.80 Tm (WireGuard keepalive packets observed \(outer 192.168.56.10:51888) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 578.60 Tm (-> 192.168.56.20:51820\) | ...opik dalam Forensik) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 567.40 Tm (Digital/results/formal-scoring-v1/blind-inputs/case-fb688b5af8b) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 556.20 Tm (ca818/outer.pcap @ packet 899 | first capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 545.60 m 551.00 545.60 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 532.00 Tm (2026-11-10T06:24:43Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 532.00 Tm (package_install) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 532.00 Tm (apt install: wireguard-tools | /var/log/apt/history.log @ line 57 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 520.80 Tm (apt Start-Date \(local time\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 510.20 m 551.00 510.20 l S
+0.970 0.980 0.990 rg 44.00 474.80 507.00 35.40 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 496.60 Tm (2026-11-10T06:24:45Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 496.60 Tm (dpkg_install) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 496.60 Tm (dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 485.40 Tm (/var/log/dpkg.log @ line 11862 | dpkg.log \(local time\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 474.80 m 551.00 474.80 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 461.20 Tm (2026-11-10T06:24:54Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 461.20 Tm (config_file_modified) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 461.20 Tm (WireGuard wg-quick configuration 'wg0' |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 450.00 Tm (/etc/wireguard/wg0.conf | file mtime) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 439.40 m 551.00 439.40 l S
+0.970 0.980 0.990 rg 44.00 404.00 507.00 35.40 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 425.80 Tm (2026-11-10T06:25:00.553329Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 425.80 Tm (module_loaded) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 425.80 Tm (WireGuard kernel module 1.0.0 loaded | /var/log/syslog @ line 1 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 414.60 Tm (syslog RFC3339) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 404.00 m 551.00 404.00 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 390.40 Tm (2026-11-11T03:06:06.057538Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 390.40 Tm (config_file_created) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 390.40 Tm (Config 'wg0' created | /etc/wireguard/wg0.conf | file crtime) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 379.80 m 551.00 379.80 l S
+0.970 0.980 0.990 rg 44.00 344.40 507.00 35.40 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 366.20 Tm (2026-11-11T03:06:06.057538Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 366.20 Tm (wireguard_dir_changed) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 366.20 Tm (/etc/wireguard directory exists | /etc/wireguard | directory) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 355.00 Tm (mtime \(last add/remove\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 344.40 m 551.00 344.40 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 313.00 Tm (7  Packet correlations) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 302.40 m 551.00 302.40 l S
+0.090 0.160 0.240 rg 44.00 267.40 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 278.40 Tm (PACKETS) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 127.00 278.40 Tm (OBSERVED LINK) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 264.00 278.40 Tm (LIMIT) Tj ET
+0.970 0.980 0.990 rg 44.00 232.00 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 253.60 Tm (897 -> 898) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 127.00 253.60 Tm (initiation_response_observed) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 264.00 253.60 Tm (Candidate key: Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 264.00 242.40 Tm (Authentication proven: False.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 232.00 m 551.00 232.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 200.60 Tm (8  Warnings and interpretation) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 190.00 m 551.00 190.00 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 171.30 Tm (No analyzer warning was recorded. This is not a filesystem integrity or acquisition-completeness certificate.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 135.20 Tm (Appendix A  Evidence register) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 124.60 m 551.00 124.60 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE case-fb688b5af8bca818  |  PAGE 3 OF 5) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 9451 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (REF / TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 774.00 Tm (FILE OR DIRECTORY) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 362.00 774.00 Tm (INTEGRITY / SIZE) Tj ET
+0.970 0.980 0.990 rg 44.00 716.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.70 Tm (E001 Acquisition directory) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 749.70 Tm (...IGNMENT/SMT 1/Topik dalam Forensik) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 738.50 Tm (Digital/results/formal-scoring-v1/blind-inputs/cas) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 727.30 Tm (e-fb688b5af8bca818/evidence) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 749.70 Tm (SHA-256: not recorded) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.10 Tm (E002 WireGuard) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 691.90 Tm (configuration) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 703.10 Tm (/etc/wireguard/wg0.conf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 703.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 691.90 Tm (928f4672c5fc068ad07795986c974e15979bdb2880a651) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 680.70 Tm (7d91a6b8562d366121 | 241 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+0.970 0.980 0.990 rg 44.00 623.20 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.50 Tm (E003 Package status) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 656.50 Tm (/var/lib/dpkg/status) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 656.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 645.30 Tm (ae0982e4ff05a50f99df9554d252c25919392bfba78ac3) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 634.10 Tm (385c3f0688a9b14175 | 1618009 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 623.20 m 551.00 623.20 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 609.90 Tm (E004 APT history) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 609.90 Tm (/var/log/apt/history.log) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 609.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 598.70 Tm (1eaa205eb6b0e600a5920b09f70f68a948a2750e0fcbf3) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 587.50 Tm (f5fe6b31ed8c595ca2 | 82376 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 576.60 m 551.00 576.60 l S
+0.970 0.980 0.990 rg 44.00 530.00 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 563.30 Tm (E005 dpkg log) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 563.30 Tm (/var/log/dpkg.log) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 563.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 552.10 Tm (1e43ba34cda36c92063fa646368299c10f26cfe912167b) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 540.90 Tm (4ed9367d47722d7b0d | 870910 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 530.00 m 551.00 530.00 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 516.70 Tm (E006 Text system log) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 516.70 Tm (/var/log/syslog) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 516.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 505.50 Tm (3119e0e14bab2115ba94be5b812187eeeaa1bf931e55f1) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 494.30 Tm (12ef954cac3d41b950 | 439 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 483.40 m 551.00 483.40 l S
+0.970 0.980 0.990 rg 44.00 436.80 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 470.10 Tm (E007 Packet capture) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 470.10 Tm (...NMENT/SMT 1/Topik dalam Forensik) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 458.90 Tm (Digital/results/formal-scoring-v1/blind-inputs/cas) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 447.70 Tm (e-fb688b5af8bca818/outer.pcap) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 470.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 458.90 Tm (9f3da22dc38c814b0274d2ed32d7abc38039c9809fa67f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 447.70 Tm (dbba3c4824586480d4 | 3155654 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 436.80 m 551.00 436.80 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 405.40 Tm (Appendix B  Finding index) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 394.80 m 551.00 394.80 l S
+0.090 0.160 0.240 rg 44.00 359.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 370.80 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 370.80 Tm (FINDING) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 316.00 370.80 Tm (LEVEL / SOURCE / TIME) Tj ET
+0.970 0.980 0.990 rg 44.00 335.60 507.00 24.20 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 346.60 Tm (F00001) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 346.60 Tm (Evidence timezone: America/New_York) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 346.60 Tm (context / confirmed. /usr/share/zoneinfo/America/New_York) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 335.60 m 551.00 335.60 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 322.40 Tm (F00002) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 322.40 Tm (apt install: wireguard-tools) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 322.40 Tm (presence / confirmed. /var/log/apt/history.log @ line 57 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 311.20 Tm (2026-11-10T06:24:43Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 300.20 m 551.00 300.20 l S
+0.970 0.980 0.990 rg 44.00 264.80 507.00 35.40 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 287.00 Tm (F00003) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 287.00 Tm (dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 287.00 Tm (presence / confirmed. /var/log/dpkg.log @ line 11862 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 275.80 Tm (2026-11-10T06:24:45Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 264.80 m 551.00 264.80 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 251.60 Tm (F00004) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 251.60 Tm (dpkg status: wireguard-tools 1.0.20210914-1ubuntu4) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 240.40 Tm (\(install ok installed\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 251.60 Tm (presence / confirmed. /var/lib/dpkg/status) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 229.40 m 551.00 229.40 l S
+0.970 0.980 0.990 rg 44.00 194.00 507.00 35.40 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 216.20 Tm (F00005) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 216.20 Tm (WireGuard wg-quick configuration 'wg0') Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 216.20 Tm (configuration / confirmed. /etc/wireguard/wg0.conf |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 205.00 Tm (2026-11-10T06:24:54Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 194.00 m 551.00 194.00 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 180.80 Tm (F00006) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 180.80 Tm (/etc/wireguard directory exists) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 180.80 Tm (presence / confirmed. /etc/wireguard |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 169.60 Tm (2026-11-11T03:06:06.057538Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 158.60 m 551.00 158.60 l S
+0.970 0.980 0.990 rg 44.00 123.20 507.00 35.40 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 145.40 Tm (F00007) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 145.40 Tm (WireGuard kernel module 1.0.0 loaded) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 145.40 Tm (presence / confirmed. /var/log/syslog @ line 1 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 134.20 Tm (2026-11-10T06:25:00.553329Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 123.20 m 551.00 123.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 110.00 Tm (F00008) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 110.00 Tm (WireGuard handshake initiation observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 98.80 Tm (192.168.56.10:51888 -> 192.168.56.20:51820\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 110.00 Tm (handshake / probable. ...NMENT/SMT 1/Topik dalam Forensik) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 98.80 Tm (Digital/results/formal-scoring-v1/blind-inputs/case-fb688b5af8) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 87.60 Tm (bca818/outer.pcap @ packet 897 | 1970-01-01T00:04:58.264438Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 76.60 m 551.00 76.60 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE case-fb688b5af8bca818  |  PAGE 4 OF 5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2528 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 774.00 Tm (FINDING) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 316.00 774.00 Tm (LEVEL / SOURCE / TIME) Tj ET
+0.970 0.980 0.990 rg 44.00 716.40 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.80 Tm (F00009) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 749.80 Tm (WireGuard handshake response observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 738.60 Tm (192.168.56.20:51820 -> 192.168.56.10:51888\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 749.80 Tm (handshake / probable. ...NMENT/SMT 1/Topik dalam Forensik) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 738.60 Tm (Digital/results/formal-scoring-v1/blind-inputs/case-fb688b5af8) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 727.40 Tm (bca818/outer.pcap @ packet 898 | 1970-01-01T00:04:58.266522Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.20 Tm (F00010) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 703.20 Tm (WireGuard keepalive packets observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 692.00 Tm (192.168.56.10:51888 -> 192.168.56.20:51820\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 703.20 Tm (context / probable. ...NMENT/SMT 1/Topik dalam Forensik) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 692.00 Tm (Digital/results/formal-scoring-v1/blind-inputs/case-fb688b5af8) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 680.80 Tm (bca818/outer.pcap @ packet 899 | 1970-01-01T00:04:58.267784Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+BT /F1 8.20 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 653.60 Tm (Source locators, methods, hashes, raw structured fields, and all warnings remain available in case.json and) Tj ET
+BT /F1 8.20 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 641.20 Tm (evidence-manifest.json. This PDF is an explanatory view of those saved records.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE case-fb688b5af8bca818  |  PAGE 5 OF 5) Tj ET
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000244 00000 n 
+0000000346 00000 n 
+0000000482 00000 n 
+0000009639 00000 n 
+0000009775 00000 n 
+0000018735 00000 n 
+0000018872 00000 n 
+0000026409 00000 n 
+0000026547 00000 n 
+0000036050 00000 n 
+0000036188 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+38768
+%%EOF

@@ -1,0 +1,9 @@
+[
+  {
+    "kind": "pcap",
+    "note": "",
+    "path": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-69e9966108b066ea\\outer.pcap",
+    "sha256": "2d8bcd39ab068dff918790aab5084dbf19a752655422f6b4089ea90a86f5ed63",
+    "size": 2999223
+  }
+]

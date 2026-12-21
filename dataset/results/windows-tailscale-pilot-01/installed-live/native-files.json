@@ -1,0 +1,60 @@
+﻿[
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\audit-log.json",
+        "bytes":  2,
+        "last_write_utc":  "2026-11-27T10:37:57.3508099Z",
+        "sha256":  "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\server-state.conf",
+        "bytes":  2,
+        "last_write_utc":  "2026-11-27T10:37:57.0938932Z",
+        "sha256":  "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\tailscaled.log.conf",
+        "bytes":  209,
+        "last_write_utc":  "2026-11-27T10:37:50.7181206Z",
+        "sha256":  "f92e15bc441683022775a7923ae5a55545c232b51bf5aa2090298fe53cec4c89",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\tailscaled.log1.txt",
+        "bytes":  0,
+        "last_write_utc":  "2026-11-27T10:38:11.5212261Z",
+        "status":  "hash_unavailable"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\tailscaled.log2.txt",
+        "bytes":  0,
+        "last_write_utc":  "2026-11-27T10:40:05.8939583Z",
+        "status":  "hash_unavailable"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261127T173750-1795775870.txt",
+        "bytes":  6245,
+        "last_write_utc":  "2026-11-27T10:37:57.3327257Z",
+        "status":  "hash_unavailable"
+    },
+    {
+        "path":  "C:\\Users\\vboxuser\\AppData\\Local\\Tailscale\\tailscale-ipn.log.conf",
+        "bytes":  209,
+        "last_write_utc":  "2026-11-27T10:37:54.9950667Z",
+        "sha256":  "d278066c08a20fbebc33bd1fadc533c14dee2af3790377fabac6094fc77a1885",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\Users\\vboxuser\\AppData\\Local\\Tailscale\\tailscale-ipn.log1.txt",
+        "bytes":  0,
+        "last_write_utc":  "2026-11-27T10:37:55.0461854Z",
+        "status":  "hash_unavailable"
+    },
+    {
+        "path":  "C:\\Users\\vboxuser\\AppData\\Local\\Tailscale\\tailscale-ipn.log2.txt",
+        "bytes":  0,
+        "last_write_utc":  "2026-11-27T10:38:00.5869452Z",
+        "status":  "hash_unavailable"
+    }
+]

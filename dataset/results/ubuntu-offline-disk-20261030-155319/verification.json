@@ -1,0 +1,333 @@
+{
+  "vdi_sha256_independently_checked": "d74fa2ed892b8cc60dc2acdb5ef3b09bf12044a181358fd8aa57db02716ee220",
+  "manifest_source_destination_equal": true,
+  "extracted_files": 132,
+  "bundle_file_checks": [
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-netlab-20261030-223825/_capture.log",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-netlab-20261030-223825/_dns.log",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-netlab-20261030-223825/_http.log",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-netlab-20261030-223825/dns-events.jsonl",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-netlab-20261030-223825/evidence/etc/wireguard/wg-lab.conf",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-netlab-20261030-223825/ground-truth.json",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-netlab-20261030-223825/traffic.pcap",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-netlab-20261030-223825/workload.bin",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/acquisition-end-utc.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/acquisition-start-utc.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/clock-utc.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/interface-addresses.json",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/ip-address-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/ip-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/ip-route-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/journal-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/journal-wireguard.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/manifest.json",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/interface-addresses.json",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/ip-address-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/ip-route-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/routes.json",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/ss-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/udp-sockets.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/wg-endpoints.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/wg-endpoints.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/wg-interfaces.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/wg-latest-handshakes.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/wg-latest-handshakes.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/wg-public-key.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/wg-public-key.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/wg-transfer.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-c-cb2ac5d7/wg-transfer.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/interface-addresses.json",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/ip-address-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/ip-route-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/routes.json",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/ss-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/udp-sockets.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/wg-endpoints.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/wg-endpoints.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/wg-interfaces.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/wg-latest-handshakes.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/wg-latest-handshakes.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/wg-public-key.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/wg-public-key.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/wg-transfer.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/netns-wf-s-cb2ac5d7/wg-transfer.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/network-namespaces.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/network-namespaces.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/routes.json",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/ss-error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/udp-sockets.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/uname.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-endpoints.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-endpoints.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-interfaces.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-interfaces.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-latest-handshakes.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-latest-handshakes.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-public-key.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-public-key.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-transfer.error.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wg-transfer.txt",
+      "present": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data/disk-extract/ubuntu-offline-20261030-155319/tmp/wg-live-20261030-223905/wireguard-links.txt",
+      "present": true,
+      "sha256_matches": true
+    }
+  ],
+  "note": "transfer.json was created locally after copying, and is intentionally excluded from disk comparison."
+}

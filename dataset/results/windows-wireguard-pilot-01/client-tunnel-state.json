@@ -1,0 +1,8 @@
+﻿{
+    "recorded_utc":  "2026-11-23T16:41:43.5258502Z",
+    "service_status":  "Running",
+    "latest_handshakes":  "+jiYNb36uAsNvixPggzUm6gKYRUmn6mLDNrkjxyB924=\t1795452102",
+    "transfer":  "+jiYNb36uAsNvixPggzUm6gKYRUmn6mLDNrkjxyB924=\t1804\t756",
+    "endpoints":  "+jiYNb36uAsNvixPggzUm6gKYRUmn6mLDNrkjxyB924=\t192.168.56.105:51820",
+    "configuration_type":  "ACL-restricted .conf with /installtunnelservice"
+}

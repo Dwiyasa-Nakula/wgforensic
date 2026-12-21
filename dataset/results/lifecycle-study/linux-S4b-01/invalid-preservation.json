@@ -1,0 +1,99 @@
+{
+  "run_id": "linux-S4b-01",
+  "status": "invalid",
+  "reason": "VirtualBox reopened and truncated the main NIC trace on restart before the second trace path was assigned.",
+  "preserved_utc": "2026-11-10T08:29:59.454005+00:00",
+  "post_snapshot_name": "linux-S4b-01-post",
+  "post_snapshot_uuid": "18f57614-8159-4508-90d5-a7f133ae3b6a",
+  "main_capture_recorded_sha256": "8a279dd24e0b71bbfa5ee327dc0857814d5c2089605d18fa849b3d726513a0d1",
+  "main_capture_recorded_bytes": 3144159,
+  "main_capture_observed_sha256": "7665b81f01c342f26cd16348a94fcf3b934c7ac8c7ffdee185cc8a5599502a04",
+  "main_capture_observed_bytes": 44,
+  "after_restart_capture_valid": true,
+  "verification_checks_passed": 19,
+  "verification_checks_total": 21,
+  "snapshot_vdi_count": 4,
+  "evidence": [
+    {
+      "path": "verification.json",
+      "bytes": 4231,
+      "sha256": "20b7f32a8bff8038a42a8e7bf23c2cf67abf88abf4c8bd538bc794ed7abfe1d6"
+    },
+    {
+      "path": "capture.json",
+      "bytes": 594,
+      "sha256": "0f592a6df6e2768b8695a8963b4467760e77c115e2d9ecd56023a8169834117f"
+    },
+    {
+      "path": "capture-after-restart.json",
+      "bytes": 616,
+      "sha256": "7dcea590ead6be04422340ac452ce7082673c7c02641a94227ffbebc2c290637"
+    },
+    {
+      "path": "outer.pcap",
+      "bytes": 44,
+      "sha256": "7665b81f01c342f26cd16348a94fcf3b934c7ac8c7ffdee185cc8a5599502a04"
+    },
+    {
+      "path": "outer-after-restart.pcap",
+      "bytes": 3030768,
+      "sha256": "6c9a684c274332138f608c853c274b01bc97425649596adb33bfdb2ffcb7794a"
+    },
+    {
+      "path": "lifecycle-action.json",
+      "bytes": 513,
+      "sha256": "3413139f8d980f5ce1406fdfc1344028d3f50c50c6407a7a41df5cf9c844f4de"
+    },
+    {
+      "path": "clock-before.json",
+      "bytes": 4136,
+      "sha256": "7a1f05f193b6b34bbfabf52203a57a6fc98df64b0bc9a4255203b81f0792ae71"
+    },
+    {
+      "path": "clock-after.json",
+      "bytes": 4126,
+      "sha256": "746ad04089b99196ba32859632bdd4b54b81bdf975c772357366964c3f9ba19d"
+    },
+    {
+      "path": "peer-clock-before.json",
+      "bytes": 4128,
+      "sha256": "8352c06c26d17eb50cc7964ea2683d4e85579a77d497875f94f65c6b8db6b0b5"
+    },
+    {
+      "path": "peer-clock-after.json",
+      "bytes": 4128,
+      "sha256": "bdc91da8c544ed4090eb99391fb98f55efa05874985d72115c2e078f2be22a40"
+    },
+    {
+      "path": "post-snapshot.txt",
+      "bytes": 128,
+      "sha256": "0c355f02ffcf501a3000bb1a5da54ddf8e0b9b7872ddfd0e8f2eef4b64996236"
+    },
+    {
+      "path": "invalid-disk-chain.json",
+      "bytes": 2218,
+      "sha256": "1a6084157284f04b49b15bd1ad0db02be52e900a20fe1f7f09b337ea25592efb"
+    },
+    {
+      "path": "vm-data/wg-live-linux-S4b-01-pre/manifest.json",
+      "bytes": 4162,
+      "sha256": "7fae336627554451bfdc0d3d4fcbf7778907fe73c67000def9b4aed97e0457ea"
+    },
+    {
+      "path": "vm-data/wg-pilot-linux-S4b-01-pre/export-manifest.json",
+      "bytes": 3371,
+      "sha256": "6a76cc3a23038e84c36a6e3181c577775be4491e18ca488b001d4cc41d0eaa9e"
+    },
+    {
+      "path": "vm-data/wg-live-linux-S4b-01-post/manifest.json",
+      "bytes": 4154,
+      "sha256": "362d4e98857b0dfd4bc8ebee6661d54ecf3fc806f0600c17ef2544b0afedef25"
+    },
+    {
+      "path": "vm-data/wg-pilot-linux-S4b-01-post/export-manifest.json",
+      "bytes": 3259,
+      "sha256": "62bd67ed5753c5131e28cddb356ff65d2f01435c752c40066de87cac876d45a4"
+    }
+  ],
+  "note": "S4b-01 is excluded from scoring. The missing main PCAP cannot be reconstructed from the surviving trace header."
+}

@@ -1,0 +1,24 @@
+{
+  "valid_formal_runs": 30,
+  "invalid_runs_excluded": 4,
+  "indexed_artifact_rows": 2439,
+  "views": {
+    "capture-stub": 3,
+    "clock": 60,
+    "evaluator-only": 30,
+    "lifecycle-action": 18,
+    "live": 1170,
+    "live-export": 306,
+    "manifest": 92,
+    "memory": 1,
+    "network": 33,
+    "october-live": 56,
+    "october-network": 1,
+    "october-post": 1,
+    "peer-witness": 228,
+    "post-snapshot-file": 75,
+    "post-snapshot-layer": 60,
+    "provenance": 289,
+    "rosenpass-pilot": 16
+  }
+}

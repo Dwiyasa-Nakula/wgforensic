@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "directory",
+    "note": "Individual files read by parsers are hashed below.",
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-20261026-234448\\evidence",
+    "sha256": null,
+    "size": null
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/lib/dpkg/status",
+    "sha256": "acfc0335b6abf445246a58809bef8be1518660adadd763090e24529eb19a6ffb",
+    "size": 1661526
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/apt/history.log",
+    "sha256": "23e3eb0ee04a65ec99c37682ddd8b77f835d6d27c78b3109b475708901f77378",
+    "size": 133618
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/dpkg.log",
+    "sha256": "0e64fab82d920f9c0a7e696ee672d3279f7279fe87a4cfd5a76bd506a8d2a1d1",
+    "size": 1332266
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/syslog",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  }
+]

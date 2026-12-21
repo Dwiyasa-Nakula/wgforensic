@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-11-10T06:24:54.438776+00:00",
+  "scenario_id": "S0",
+  "client_public_key": "3VcUDOhkFhfizZwhIc5RL+xKn+EvYeF87UA99QAVLVw=",
+  "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+  "wireguard_package": "1.0.20210914-1ubuntu4",
+  "package_index_mode": "frozen_v3_baseline_indices_no_update",
+  "wireguard_version": "wireguard-tools v1.0.20210914 - https://git.zx2c4.com/wireguard-tools/",
+  "client_wg_interface_present": false,
+  "config_path": "/etc/wireguard/wg0.conf",
+  "config_mode": "0o600",
+  "note": "Client private key and configuration are not exported in this ground-truth record."
+}

@@ -1,0 +1,58 @@
+dumpe2fs 1.47.0 (5-Feb-2023)
+Filesystem volume name:   <none>
+Last mounted on:          /
+Filesystem UUID:          83da8a40-4b40-47ba-a284-068b32b91bac
+Filesystem magic number:  0xEF53
+Filesystem revision #:    1 (dynamic)
+Filesystem features:      has_journal ext_attr resize_inode dir_index filetype extent 64bit flex_bg sparse_super large_file huge_file dir_nlink extra_isize metadata_csum
+Filesystem flags:         signed_directory_hash 
+Default mount options:    user_xattr acl
+Filesystem state:         clean
+Errors behavior:          Continue
+Filesystem OS type:       Linux
+Inode count:              7995392
+Block count:              31980544
+Reserved block count:     1599027
+Overhead clusters:        648351
+Free blocks:              28910832
+Free inodes:              7822774
+First block:              0
+Block size:               4096
+Fragment size:            4096
+Group descriptor size:    64
+Reserved GDT blocks:      1024
+Blocks per group:         32768
+Fragments per group:      32768
+Inodes per group:         8192
+Inode blocks per group:   512
+Flex block group size:    16
+Filesystem created:       Tue Apr 30 02:39:26 2024
+Last mount time:          Mon Nov  9 10:51:30 2026
+Last write time:          Mon Nov  9 10:51:28 2026
+Mount count:              13
+Maximum mount count:      -1
+Last checked:             Tue Apr 30 02:39:26 2024
+Check interval:           0 (<none>)
+Lifetime writes:          9 GB
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
+First inode:              11
+Inode size:	          256
+Required extra isize:     32
+Desired extra isize:      32
+Journal inode:            8
+Default directory hash:   half_md4
+Directory Hash Seed:      ea22090d-78d4-443b-ae6c-5d37404b29ca
+Journal backup:           inode blocks
+Checksum type:            crc32c
+Checksum:                 0xcf0b1073
+Journal features:         journal_incompat_revoke journal_64bit journal_checksum_v3
+Total journal size:       512M
+Total journal blocks:     131072
+Max transaction length:   131072
+Fast commit length:       0
+Journal sequence:         0x000015ad
+Journal start:            0
+Journal checksum type:    crc32c
+Journal checksum:         0xd970552d
+

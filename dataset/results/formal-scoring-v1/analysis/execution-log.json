@@ -1,0 +1,866 @@
+[
+  {
+    "case_id": "case-8569a2b98f92fe43",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-8569a2b98f92fe43: 1 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.672
+  },
+  {
+    "case_id": "case-8569a2b98f92fe43",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-8569a2b98f92fe43: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\pcap\\report.pdf\n",
+    "wall_seconds": 0.375
+  },
+  {
+    "case_id": "case-8569a2b98f92fe43",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-8569a2b98f92fe43: 1 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-8569a2b98f92fe43\\combined\\report.pdf\n",
+    "wall_seconds": 0.61
+  },
+  {
+    "case_id": "case-53637e90f362dc24",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-53637e90f362dc24: 1 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.563
+  },
+  {
+    "case_id": "case-53637e90f362dc24",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-53637e90f362dc24: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\pcap\\report.pdf\n",
+    "wall_seconds": 0.312
+  },
+  {
+    "case_id": "case-53637e90f362dc24",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-53637e90f362dc24: 1 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-53637e90f362dc24\\combined\\report.pdf\n",
+    "wall_seconds": 0.563
+  },
+  {
+    "case_id": "case-69e9966108b066ea",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-69e9966108b066ea: 1 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.547
+  },
+  {
+    "case_id": "case-69e9966108b066ea",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-69e9966108b066ea: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\pcap\\report.pdf\n",
+    "wall_seconds": 0.328
+  },
+  {
+    "case_id": "case-69e9966108b066ea",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-69e9966108b066ea: 1 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-69e9966108b066ea\\combined\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-11c5a0aa128688e0",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-11c5a0aa128688e0: 1 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.563
+  },
+  {
+    "case_id": "case-11c5a0aa128688e0",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-11c5a0aa128688e0: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\pcap\\report.pdf\n",
+    "wall_seconds": 0.312
+  },
+  {
+    "case_id": "case-11c5a0aa128688e0",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-11c5a0aa128688e0: 1 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-11c5a0aa128688e0\\combined\\report.pdf\n",
+    "wall_seconds": 0.563
+  },
+  {
+    "case_id": "case-629435e306373978",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-629435e306373978: 1 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.563
+  },
+  {
+    "case_id": "case-629435e306373978",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-629435e306373978: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\pcap\\report.pdf\n",
+    "wall_seconds": 0.296
+  },
+  {
+    "case_id": "case-629435e306373978",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-629435e306373978: 1 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-629435e306373978\\combined\\report.pdf\n",
+    "wall_seconds": 0.563
+  },
+  {
+    "case_id": "case-cd99462cddadb985",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-cd99462cddadb985: 1 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.562
+  },
+  {
+    "case_id": "case-cd99462cddadb985",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-cd99462cddadb985: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\pcap\\report.pdf\n",
+    "wall_seconds": 0.313
+  },
+  {
+    "case_id": "case-cd99462cddadb985",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-cd99462cddadb985: 1 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-cd99462cddadb985\\combined\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-3625f80605cac12a",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-3625f80605cac12a: 6 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-3625f80605cac12a",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-3625f80605cac12a: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\pcap\\report.pdf\n",
+    "wall_seconds": 0.329
+  },
+  {
+    "case_id": "case-3625f80605cac12a",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-3625f80605cac12a: 6 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3625f80605cac12a\\combined\\report.pdf\n",
+    "wall_seconds": 0.625
+  },
+  {
+    "case_id": "case-96c073caef4eadcf",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-96c073caef4eadcf: 6 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-96c073caef4eadcf",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-96c073caef4eadcf: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\pcap\\report.pdf\n",
+    "wall_seconds": 0.312
+  },
+  {
+    "case_id": "case-96c073caef4eadcf",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-96c073caef4eadcf: 6 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-96c073caef4eadcf\\combined\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-1399b5ce7fc069b8",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-1399b5ce7fc069b8: 6 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.579
+  },
+  {
+    "case_id": "case-1399b5ce7fc069b8",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-1399b5ce7fc069b8: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\pcap\\report.pdf\n",
+    "wall_seconds": 0.328
+  },
+  {
+    "case_id": "case-1399b5ce7fc069b8",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-1399b5ce7fc069b8: 6 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1399b5ce7fc069b8\\combined\\report.pdf\n",
+    "wall_seconds": 0.625
+  },
+  {
+    "case_id": "case-c23ae8782912c1cf",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-c23ae8782912c1cf: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-c23ae8782912c1cf",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-c23ae8782912c1cf: 3 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\pcap\\report.pdf\n",
+    "wall_seconds": 0.343
+  },
+  {
+    "case_id": "case-c23ae8782912c1cf",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-c23ae8782912c1cf: 10 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c23ae8782912c1cf\\combined\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-df3cf5af6ecdd4cc",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-df3cf5af6ecdd4cc: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.61
+  },
+  {
+    "case_id": "case-df3cf5af6ecdd4cc",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-df3cf5af6ecdd4cc: 3 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\pcap\\report.pdf\n",
+    "wall_seconds": 0.328
+  },
+  {
+    "case_id": "case-df3cf5af6ecdd4cc",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-df3cf5af6ecdd4cc: 10 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-df3cf5af6ecdd4cc\\combined\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-fb688b5af8bca818",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-fb688b5af8bca818: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-fb688b5af8bca818",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-fb688b5af8bca818: 3 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\pcap\\report.pdf\n",
+    "wall_seconds": 0.328
+  },
+  {
+    "case_id": "case-fb688b5af8bca818",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-fb688b5af8bca818: 10 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb688b5af8bca818\\combined\\report.pdf\n",
+    "wall_seconds": 0.61
+  },
+  {
+    "case_id": "case-43d89e851016afdf",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-43d89e851016afdf: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.609
+  },
+  {
+    "case_id": "case-43d89e851016afdf",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-43d89e851016afdf: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\pcap\\report.pdf\n",
+    "wall_seconds": 0.313
+  },
+  {
+    "case_id": "case-43d89e851016afdf",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-43d89e851016afdf: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-43d89e851016afdf\\combined\\report.pdf\n",
+    "wall_seconds": 0.64
+  },
+  {
+    "case_id": "case-3be45414bb0f6e7d",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-3be45414bb0f6e7d: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.625
+  },
+  {
+    "case_id": "case-3be45414bb0f6e7d",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-3be45414bb0f6e7d: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\pcap\\report.pdf\n",
+    "wall_seconds": 0.343
+  },
+  {
+    "case_id": "case-3be45414bb0f6e7d",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-3be45414bb0f6e7d: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3be45414bb0f6e7d\\combined\\report.pdf\n",
+    "wall_seconds": 0.641
+  },
+  {
+    "case_id": "case-4d292635c5509172",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-4d292635c5509172: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-4d292635c5509172",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-4d292635c5509172: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\pcap\\report.pdf\n",
+    "wall_seconds": 0.312
+  },
+  {
+    "case_id": "case-4d292635c5509172",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-4d292635c5509172: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-4d292635c5509172\\combined\\report.pdf\n",
+    "wall_seconds": 0.641
+  },
+  {
+    "case_id": "case-d40a2e03d74c4268",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-d40a2e03d74c4268: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-d40a2e03d74c4268",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-d40a2e03d74c4268: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\pcap\\report.pdf\n",
+    "wall_seconds": 0.391
+  },
+  {
+    "case_id": "case-d40a2e03d74c4268",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-d40a2e03d74c4268: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-d40a2e03d74c4268\\combined\\report.pdf\n",
+    "wall_seconds": 0.687
+  },
+  {
+    "case_id": "case-f04670b378375436",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-f04670b378375436: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f04670b378375436\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f04670b378375436\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f04670b378375436\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f04670b378375436\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f04670b378375436\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.625
+  },
+  {
+    "case_id": "case-42016a3957eee3d1",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-42016a3957eee3d1: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.547
+  },
+  {
+    "case_id": "case-42016a3957eee3d1",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-42016a3957eee3d1: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\pcap\\report.pdf\n",
+    "wall_seconds": 0.375
+  },
+  {
+    "case_id": "case-42016a3957eee3d1",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-42016a3957eee3d1: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-42016a3957eee3d1\\combined\\report.pdf\n",
+    "wall_seconds": 0.641
+  },
+  {
+    "case_id": "case-b7c44df0c6d5d063",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-b7c44df0c6d5d063: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b7c44df0c6d5d063\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b7c44df0c6d5d063\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b7c44df0c6d5d063\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b7c44df0c6d5d063\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b7c44df0c6d5d063\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.609
+  },
+  {
+    "case_id": "case-b905fbec555f8971",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-b905fbec555f8971: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.61
+  },
+  {
+    "case_id": "case-b905fbec555f8971",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-b905fbec555f8971: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\pcap\\report.pdf\n",
+    "wall_seconds": 0.359
+  },
+  {
+    "case_id": "case-b905fbec555f8971",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-b905fbec555f8971: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-b905fbec555f8971\\combined\\report.pdf\n",
+    "wall_seconds": 0.641
+  },
+  {
+    "case_id": "case-fb98f7d962904448",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-fb98f7d962904448: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb98f7d962904448\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb98f7d962904448\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb98f7d962904448\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb98f7d962904448\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-fb98f7d962904448\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.625
+  },
+  {
+    "case_id": "case-1257488563ec8645",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-1257488563ec8645: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-1257488563ec8645",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-1257488563ec8645: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\pcap\\report.pdf\n",
+    "wall_seconds": 0.359
+  },
+  {
+    "case_id": "case-1257488563ec8645",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-1257488563ec8645: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1257488563ec8645\\combined\\report.pdf\n",
+    "wall_seconds": 0.625
+  },
+  {
+    "case_id": "case-a9720ce3f39f13e2",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-a9720ce3f39f13e2: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a9720ce3f39f13e2\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a9720ce3f39f13e2\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a9720ce3f39f13e2\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a9720ce3f39f13e2\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a9720ce3f39f13e2\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-52a9275e4436b375",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-52a9275e4436b375: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-52a9275e4436b375",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-52a9275e4436b375: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\pcap\\report.pdf\n",
+    "wall_seconds": 0.344
+  },
+  {
+    "case_id": "case-52a9275e4436b375",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-52a9275e4436b375: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-52a9275e4436b375\\combined\\report.pdf\n",
+    "wall_seconds": 0.641
+  },
+  {
+    "case_id": "case-94a55fd7154e03b7",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-94a55fd7154e03b7: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-94a55fd7154e03b7\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-94a55fd7154e03b7\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-94a55fd7154e03b7\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-94a55fd7154e03b7\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-94a55fd7154e03b7\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-eb87b39f5c3d4028",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-eb87b39f5c3d4028: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-eb87b39f5c3d4028",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-eb87b39f5c3d4028: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\pcap\\report.pdf\n",
+    "wall_seconds": 0.359
+  },
+  {
+    "case_id": "case-eb87b39f5c3d4028",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-eb87b39f5c3d4028: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-eb87b39f5c3d4028\\combined\\report.pdf\n",
+    "wall_seconds": 0.61
+  },
+  {
+    "case_id": "case-faa3ce906fe753c6",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-faa3ce906fe753c6: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-faa3ce906fe753c6\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-faa3ce906fe753c6\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-faa3ce906fe753c6\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-faa3ce906fe753c6\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-faa3ce906fe753c6\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.563
+  },
+  {
+    "case_id": "case-226880b8963334a0",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-226880b8963334a0: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-226880b8963334a0",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-226880b8963334a0: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\pcap\\report.pdf\n",
+    "wall_seconds": 0.328
+  },
+  {
+    "case_id": "case-226880b8963334a0",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-226880b8963334a0: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-226880b8963334a0\\combined\\report.pdf\n",
+    "wall_seconds": 0.625
+  },
+  {
+    "case_id": "case-1263bd8b7606e96d",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-1263bd8b7606e96d: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-1263bd8b7606e96d",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-1263bd8b7606e96d: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-1263bd8b7606e96d\\pcap\\report.pdf\n",
+    "wall_seconds": 0.328
+  },
+  {
+    "case_id": "case-918774512d0d9ad0",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-918774512d0d9ad0: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.579
+  },
+  {
+    "case_id": "case-918774512d0d9ad0",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-918774512d0d9ad0: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\pcap\\report.pdf\n",
+    "wall_seconds": 0.313
+  },
+  {
+    "case_id": "case-918774512d0d9ad0",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-918774512d0d9ad0: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-918774512d0d9ad0\\combined\\report.pdf\n",
+    "wall_seconds": 0.625
+  },
+  {
+    "case_id": "case-9f4552028e37f8af",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-9f4552028e37f8af: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.609
+  },
+  {
+    "case_id": "case-9f4552028e37f8af",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-9f4552028e37f8af: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-9f4552028e37f8af\\pcap\\report.pdf\n",
+    "wall_seconds": 0.328
+  },
+  {
+    "case_id": "case-3b7616fecacfb743",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-3b7616fecacfb743: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.547
+  },
+  {
+    "case_id": "case-3b7616fecacfb743",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-3b7616fecacfb743: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\pcap\\report.pdf\n",
+    "wall_seconds": 0.36
+  },
+  {
+    "case_id": "case-3b7616fecacfb743",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-3b7616fecacfb743: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-3b7616fecacfb743\\combined\\report.pdf\n",
+    "wall_seconds": 0.64
+  },
+  {
+    "case_id": "case-de507275ebf18bc0",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-de507275ebf18bc0: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.579
+  },
+  {
+    "case_id": "case-de507275ebf18bc0",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-de507275ebf18bc0: 0 finding(s), 1 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-de507275ebf18bc0\\pcap\\report.pdf\n",
+    "wall_seconds": 0.328
+  },
+  {
+    "case_id": "case-a962ba02d57c1050",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-a962ba02d57c1050: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-a962ba02d57c1050",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-a962ba02d57c1050: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\pcap\\report.pdf\n",
+    "wall_seconds": 0.344
+  },
+  {
+    "case_id": "case-a962ba02d57c1050",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-a962ba02d57c1050: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a962ba02d57c1050\\combined\\report.pdf\n",
+    "wall_seconds": 0.672
+  },
+  {
+    "case_id": "case-bf5bc4f2de0a6d75",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-bf5bc4f2de0a6d75: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-bf5bc4f2de0a6d75\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-bf5bc4f2de0a6d75\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-bf5bc4f2de0a6d75\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-bf5bc4f2de0a6d75\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-bf5bc4f2de0a6d75\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.562
+  },
+  {
+    "case_id": "case-f75bb570f4f6b70c",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-f75bb570f4f6b70c: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-f75bb570f4f6b70c",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-f75bb570f4f6b70c: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\pcap\\report.pdf\n",
+    "wall_seconds": 0.359
+  },
+  {
+    "case_id": "case-f75bb570f4f6b70c",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-f75bb570f4f6b70c: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f75bb570f4f6b70c\\combined\\report.pdf\n",
+    "wall_seconds": 0.61
+  },
+  {
+    "case_id": "case-01d326fb2bbb0f32",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-01d326fb2bbb0f32: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-01d326fb2bbb0f32\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-01d326fb2bbb0f32\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-01d326fb2bbb0f32\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-01d326fb2bbb0f32\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-01d326fb2bbb0f32\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.579
+  },
+  {
+    "case_id": "case-093d714f4d5802c9",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-093d714f4d5802c9: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-093d714f4d5802c9",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-093d714f4d5802c9: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\pcap\\report.pdf\n",
+    "wall_seconds": 0.344
+  },
+  {
+    "case_id": "case-093d714f4d5802c9",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-093d714f4d5802c9: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-093d714f4d5802c9\\combined\\report.pdf\n",
+    "wall_seconds": 0.641
+  },
+  {
+    "case_id": "case-a405ec17e9392626",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-a405ec17e9392626: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a405ec17e9392626\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a405ec17e9392626\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a405ec17e9392626\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a405ec17e9392626\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-a405ec17e9392626\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.593
+  },
+  {
+    "case_id": "case-c92da0141b8df5c8",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-c92da0141b8df5c8: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.593
+  },
+  {
+    "case_id": "case-c92da0141b8df5c8",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-c92da0141b8df5c8: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\pcap\\report.pdf\n",
+    "wall_seconds": 0.344
+  },
+  {
+    "case_id": "case-c92da0141b8df5c8",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-c92da0141b8df5c8: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c92da0141b8df5c8\\combined\\report.pdf\n",
+    "wall_seconds": 0.672
+  },
+  {
+    "case_id": "case-f5f8c5b22c6e48b1",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-f5f8c5b22c6e48b1: 9 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f5f8c5b22c6e48b1\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f5f8c5b22c6e48b1\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f5f8c5b22c6e48b1\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f5f8c5b22c6e48b1\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-f5f8c5b22c6e48b1\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.578
+  },
+  {
+    "case_id": "case-c21b1d992d392a66",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-c21b1d992d392a66: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-c21b1d992d392a66",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-c21b1d992d392a66: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\pcap\\report.pdf\n",
+    "wall_seconds": 0.375
+  },
+  {
+    "case_id": "case-c21b1d992d392a66",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-c21b1d992d392a66: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c21b1d992d392a66\\combined\\report.pdf\n",
+    "wall_seconds": 0.656
+  },
+  {
+    "case_id": "case-66b9279df881f042",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-66b9279df881f042: 9 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-66b9279df881f042\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-66b9279df881f042\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-66b9279df881f042\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-66b9279df881f042\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-66b9279df881f042\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.594
+  },
+  {
+    "case_id": "case-c0698d4df37d69c7",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-c0698d4df37d69c7: 7 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.609
+  },
+  {
+    "case_id": "case-c0698d4df37d69c7",
+    "exit_code": 0,
+    "mode": "pcap",
+    "stderr": "",
+    "stdout": "Case case-c0698d4df37d69c7: 5 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\pcap\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\pcap\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\pcap\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\pcap\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\pcap\\report.pdf\n",
+    "wall_seconds": 0.344
+  },
+  {
+    "case_id": "case-c0698d4df37d69c7",
+    "exit_code": 0,
+    "mode": "combined",
+    "stderr": "",
+    "stdout": "Case case-c0698d4df37d69c7: 12 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\combined\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\combined\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\combined\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\combined\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-c0698d4df37d69c7\\combined\\report.pdf\n",
+    "wall_seconds": 0.641
+  },
+  {
+    "case_id": "case-7ceb18d8917be82e",
+    "exit_code": 0,
+    "mode": "filesystem",
+    "stderr": "",
+    "stdout": "Case case-7ceb18d8917be82e: 9 finding(s), 0 warning(s)\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-7ceb18d8917be82e\\filesystem\\case.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-7ceb18d8917be82e\\filesystem\\timeline.csv\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-7ceb18d8917be82e\\filesystem\\evidence-manifest.json\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-7ceb18d8917be82e\\filesystem\\report.html\n<WORKSPACE>/results\\formal-scoring-v1\\analysis\\case-7ceb18d8917be82e\\filesystem\\report.pdf\n",
+    "wall_seconds": 0.563
+  }
+]

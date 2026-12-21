@@ -1,0 +1,306 @@
+{
+  "checks": [
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\acquisition-end-utc.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\acquisition-start-utc.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\clock-utc.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\interface-addresses.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\ip-address-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\ip-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\ip-route-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\journal-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\journal-wireguard.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\interface-addresses.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\ip-address-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\ip-route-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\routes.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\ss-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\udp-sockets.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\wg-endpoints.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\wg-endpoints.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\wg-interfaces.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\wg-latest-handshakes.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\wg-latest-handshakes.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\wg-public-key.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\wg-public-key.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\wg-transfer.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-c-cb2ac5d7\\wg-transfer.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\interface-addresses.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\ip-address-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\ip-route-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\routes.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\ss-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\udp-sockets.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\wg-endpoints.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\wg-endpoints.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\wg-interfaces.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\wg-latest-handshakes.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\wg-latest-handshakes.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\wg-public-key.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\wg-public-key.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\wg-transfer.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\netns-wf-s-cb2ac5d7\\wg-transfer.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\network-namespaces.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\network-namespaces.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\routes.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\ss-error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\udp-sockets.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\uname.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-endpoints.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-endpoints.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-interfaces.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-interfaces.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-latest-handshakes.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-latest-handshakes.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-public-key.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-public-key.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-transfer.error.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wg-transfer.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-live-20261030-223905\\wireguard-links.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-netlab-20261030-223825\\traffic.pcap",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\wg-netlab-20261030-223825\\workload.bin",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "vm-data\\vmcore-20261030-223841\\ubuntu-vmcore.elf",
+      "size_matches": true,
+      "sha256_matches": true
+    }
+  ],
+  "elf_magic": "7f454c46",
+  "timing": {
+    "window_open_utc": "2026-10-30T15:38:34.714395+00:00",
+    "window_closed_utc": "2026-10-30T15:43:34.715150+00:00",
+    "core_within_window": true,
+    "live_within_window": true
+  }
+}

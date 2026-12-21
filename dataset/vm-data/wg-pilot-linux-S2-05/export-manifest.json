@@ -1,0 +1,97 @@
+{
+  "created_utc": "2026-11-10T06:37:06.418340+00:00",
+  "source_root": "/",
+  "output": "/tmp/wg-pilot-linux-S2-05",
+  "purpose": "redacted pilot triage, not a forensic disk image",
+  "host": "ubuntu2204",
+  "files": [
+    {
+      "source": "/var/log/apt/history.log",
+      "export_path": "evidence/var/log/apt/history.log",
+      "source_size": 82376,
+      "source_sha256": "49b8ee9cf48751b4c0ea39e18a0864dd9e5b1f16d46634e07995ef14e2a0c6b9",
+      "export_sha256": "49b8ee9cf48751b4c0ea39e18a0864dd9e5b1f16d46634e07995ef14e2a0c6b9",
+      "transforms": []
+    },
+    {
+      "source": "/var/log/dpkg.log",
+      "export_path": "evidence/var/log/dpkg.log",
+      "source_size": 870910,
+      "source_sha256": "69c02edaf45cbc01a79a548d94ff9bd1203ee927fd08da922cd9d9b79b589326",
+      "export_sha256": "69c02edaf45cbc01a79a548d94ff9bd1203ee927fd08da922cd9d9b79b589326",
+      "transforms": []
+    },
+    {
+      "source": "/var/lib/dpkg/status",
+      "export_path": "evidence/var/lib/dpkg/status",
+      "source_size": 1618009,
+      "source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+      "export_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+      "transforms": []
+    },
+    {
+      "source": "/etc/timezone",
+      "export_path": "evidence/etc/timezone",
+      "source_size": 17,
+      "source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+      "export_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+      "transforms": []
+    },
+    {
+      "source": "/usr/share/zoneinfo/America/New_York",
+      "export_path": "evidence/usr/share/zoneinfo/America/New_York",
+      "source_size": 3552,
+      "source_sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95",
+      "export_sha256": "e9ed07d7bee0c76a9d442d091ef1f01668fee7c4f26014c0a868b19fe6c18a95",
+      "transforms": []
+    },
+    {
+      "source": "/etc/wireguard/wg0.conf",
+      "export_path": "evidence/etc/wireguard/wg0.conf",
+      "source_size": 242,
+      "source_sha256": "c2a51eccc5082a2d52798de446456e93665674b9f2e3e59535745e777b538939",
+      "export_sha256": "cdac9f7990ac00267bf3908a9cf0398e4166d54d9909cb9bfa8ec0e4e604763c",
+      "transforms": [
+        "replaced interface private key with derived public key"
+      ]
+    },
+    {
+      "source": "journalctl",
+      "export_path": "evidence/var/log/syslog",
+      "export_sha256": "070e4c8ee5394a206e83237dd9b95c36685938617afed9f3b6bc2201844b0195",
+      "transforms": [
+        "WireGuard-related records only",
+        "secret redaction"
+      ],
+      "record_count": 3,
+      "days": 7
+    }
+  ],
+  "runtime_inventory": {
+    "kernel": {
+      "exit_code": 0,
+      "stdout": "6.8.0-31-generic",
+      "stderr": ""
+    },
+    "wireguard_version": {
+      "exit_code": 0,
+      "stdout": "wireguard-tools v1.0.20210914 - https://git.zx2c4.com/wireguard-tools/",
+      "stderr": ""
+    },
+    "interfaces": {
+      "exit_code": 0,
+      "stdout": "wg0",
+      "stderr": ""
+    },
+    "interface_public_keys": {
+      "exit_code": 0,
+      "stdout": "wg0\tBxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=",
+      "stderr": ""
+    },
+    "latest_handshakes": {
+      "exit_code": 0,
+      "stdout": "wg0\tKh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t1794292550",
+      "stderr": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+﻿{
+    "recorded_utc":  "2026-11-23T17:13:39.9324054Z",
+    "previous_boot_unix_ms":  1795397930536,
+    "new_boot_unix_ms":  1795453554500,
+    "boot_utc":  "2026-11-23T17:05:54.5000000Z",
+    "service_state":  "Running",
+    "service_start_mode":  "Auto",
+    "interface_present":  true,
+    "interface_status":  "Up",
+    "latest_handshakes":  "+jiYNb36uAsNvixPggzUm6gKYRUmn6mLDNrkjxyB924=\t0"
+}

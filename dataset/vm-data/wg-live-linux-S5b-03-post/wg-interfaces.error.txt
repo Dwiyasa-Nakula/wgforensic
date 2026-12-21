@@ -1,0 +1,1 @@
+/tmp/wg-live-linux-S5b-03-post.sh: line 42: wg: command not found

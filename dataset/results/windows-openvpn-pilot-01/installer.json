@@ -1,0 +1,13 @@
+﻿{
+    "start_utc":  "2026-11-27T03:30:20.0984924Z",
+    "end_utc":  "2026-11-27T03:30:49.6433433Z",
+    "exit_code":  0,
+    "installer_url":  "https://packages.openvpn.net/connect/v3/openvpn-connect-3.9.0.5008_signed.msi",
+    "installer_sha256":  "31347812DD37DBBB69BC47DE842EB179827266E9DFB45E7F6CE10C5D71A5BAD6",
+    "signer":  "CN=OpenVPN Inc., O=OpenVPN Inc., L=Pleasanton, S=California, C=US, SERIALNUMBER=3761256, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+    "signature_status":  "Valid",
+    "connector_path":  "C:\\Program Files\\OpenVPN Connect\\ovpnconnector.exe",
+    "connector_version":  null,
+    "connector_sha256":  "615119B012CD0F8F242E87DC9E35B66D307B0F5E0064C9F1AFBAEAD509AA52EF",
+    "desktop_gui_present":  true
+}

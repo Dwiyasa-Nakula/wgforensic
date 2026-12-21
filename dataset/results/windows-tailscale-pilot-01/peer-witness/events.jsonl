@@ -1,0 +1,4 @@
+{"time_utc": "2026-11-29T16:05:00.051677+00:00", "event": "http_get", "source_ip": "100.103.23.90", "source_port": 50401, "path": "/workload.bin", "response_status": 200, "response_bytes": 1024, "payload_sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"}
+{"time_utc": "2026-11-29T16:05:00.235681+00:00", "event": "dns_query", "source_ip": "100.103.23.90", "source_port": 49944, "query": "pilot.test", "answer": "100.69.83.46", "response_bytes": 44}
+{"time_utc": "2026-11-29T16:05:58.551147+00:00", "event": "http_get", "source_ip": "100.103.23.90", "source_port": 50402, "path": "/workload.bin", "response_status": 200, "response_bytes": 1024, "payload_sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"}
+{"time_utc": "2026-11-29T16:05:58.747752+00:00", "event": "dns_query", "source_ip": "100.103.23.90", "source_port": 49954, "query": "pilot.test", "answer": "100.69.83.46", "response_bytes": 44}

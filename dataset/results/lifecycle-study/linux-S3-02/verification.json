@@ -1,0 +1,124 @@
+{
+  "run_id": "linux-S3-02",
+  "scenario_id": "S3",
+  "rehearsal_only": false,
+  "checks": {
+    "main_capture_hash_and_size": true,
+    "main_capture_identity": true,
+    "main_capture_handshake_and_transport": true,
+    "restart_capture_if_required": true,
+    "restart_capture_identity": true,
+    "pre_live_hashes": true,
+    "post_live_hashes": true,
+    "pre_export_hashes": true,
+    "post_export_hashes": true,
+    "paired_bundle_identity": true,
+    "pre_active_post_inactive": true,
+    "pre_package_pinned": true,
+    "post_package_expected": true,
+    "pre_config_redacted": true,
+    "post_config_expected": true,
+    "client_peer_identity": true,
+    "peer_ground_truth_hashes": true,
+    "http_dns_workload_matches_peer": true,
+    "declared_action_and_boot": true,
+    "post_snapshot_present": true,
+    "client_peer_clock_records": true
+  },
+  "all_checks_passed": true,
+  "post_snapshot_uuid": "aca35cce-9a28-450d-9c82-674a7c9d0533",
+  "main_capture": {
+    "record": {
+      "run_id": "linux-S3-02",
+      "scenario_id": "S3",
+      "status": "trace_collected",
+      "vm_name": "WGCleanENV",
+      "nic_number": 2,
+      "trace_start_utc": "2026-11-10T06:47:11.8865864Z",
+      "trace_stop_utc": "2026-11-10T06:50:24.9101304Z",
+      "segment": "Main",
+      "pcap_path": "outer.pcap",
+      "pcap_bytes": 6174600,
+      "pcap_sha256": "625f082d973251f235d214b3f0663cba2f2687612ec34f8d637358dc8c528ab6",
+      "note": "lifecycle-study collector record; scenario actions and peer ground truth are separate.",
+      "stop_method": "controlvm trace off"
+    },
+    "valid": true,
+    "wireguard_types": {
+      "initiation": 1,
+      "response": 1,
+      "keepalive": 4,
+      "transport": 14
+    },
+    "udp_51820_packets": 20
+  },
+  "after_restart_capture": null,
+  "pre_live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S3-02-pre",
+    "verified_file_hashes": 26,
+    "wg0": true
+  },
+  "post_live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S3-02-post",
+    "verified_file_hashes": 26,
+    "wg0": false
+  },
+  "pre_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S3-02-pre",
+    "verified_file_hashes": 7,
+    "package_version": "1.0.20210914-1ubuntu4",
+    "config_present": true
+  },
+  "post_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S3-02-post",
+    "verified_file_hashes": 7,
+    "package_version": "1.0.20210914-1ubuntu4",
+    "config_present": true
+  },
+  "peer_ground_truth_hash_failures": [],
+  "action": {
+    "scenario_id": "S3",
+    "started_utc": "2026-11-10T06:49:07.325192+00:00",
+    "before": {
+      "observed_utc": "2026-11-10T06:49:07.324957+00:00",
+      "boot_id": "5a943064-dfce-40bf-88e6-36a7ee28df82",
+      "wg0_link_present": true,
+      "wireguard_package": "install ok installed\t1.0.20210914-1ubuntu4",
+      "file_presence": {
+        "/etc/wireguard/wg0.conf": true,
+        "/etc/wireguard/client.key": true,
+        "/etc/wireguard/client.pub": true
+      }
+    },
+    "actions": [
+      {
+        "argv": [
+          "wg-quick",
+          "down",
+          "wg0"
+        ],
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "[#] ip link delete dev wg0\n"
+      }
+    ],
+    "after": {
+      "observed_utc": "2026-11-10T06:49:07.833811+00:00",
+      "boot_id": "5a943064-dfce-40bf-88e6-36a7ee28df82",
+      "wg0_link_present": false,
+      "wireguard_package": "install ok installed\t1.0.20210914-1ubuntu4",
+      "file_presence": {
+        "/etc/wireguard/wg0.conf": true,
+        "/etc/wireguard/client.key": true,
+        "/etc/wireguard/client.pub": true
+      }
+    },
+    "success": true,
+    "note": "Lab client action record; no private key material was read or exported.",
+    "ended_utc": "2026-11-10T06:49:07.834082+00:00"
+  },
+  "limitations": [
+    "Paired live and sanitized exports do not imply matched pre/post disk images.",
+    "No persistence or accuracy rate is calculated by this integrity verifier."
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+    "utc":  "2026-11-27T10:37:21.2114742Z",
+    "caption":  "Microsoft Windows 11 Home",
+    "build":  "26300",
+    "boot_utc":  "2026-11-27T10:31:35.5000000Z",
+    "product_services_present":  false,
+    "active_adapters":  [
+                            {
+                                "Name":  "Ethernet",
+                                "InterfaceDescription":  "Intel(R) PRO/1000 MT Desktop Adapter"
+                            }
+                        ]
+}

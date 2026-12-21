@@ -1,0 +1,53 @@
+{
+  "scenario_id": "S5b",
+  "started_utc": "2026-11-10T09:48:26.165775+00:00",
+  "before": {
+    "observed_utc": "2026-11-10T09:48:26.165505+00:00",
+    "boot_id": "badab169-49a5-4491-9e5e-52e3da27365a",
+    "wg0_link_present": true,
+    "wireguard_package": "install ok installed\t1.0.20210914-1ubuntu4",
+    "file_presence": {
+      "/etc/wireguard/wg0.conf": true,
+      "/etc/wireguard/client.key": true,
+      "/etc/wireguard/client.pub": true
+    }
+  },
+  "actions": [
+    {
+      "argv": [
+        "wg-quick",
+        "down",
+        "wg0"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "[#] ip link delete dev wg0\n"
+    },
+    {
+      "argv": [
+        "apt-get",
+        "purge",
+        "-y",
+        "wireguard-tools"
+      ],
+      "exit_code": 0,
+      "log_path": "/tmp/wg-lifecycle-action-linux-S5b-02.apt.log",
+      "log_sha256": "6e4f1ba9e8997332aa7346bcc7814460842a2f46d2628bb79ffe5da42fcf37dc",
+      "log_bytes": 1773
+    }
+  ],
+  "after": {
+    "observed_utc": "2026-11-10T09:48:35.918071+00:00",
+    "boot_id": "badab169-49a5-4491-9e5e-52e3da27365a",
+    "wg0_link_present": false,
+    "wireguard_package": null,
+    "file_presence": {
+      "/etc/wireguard/wg0.conf": true,
+      "/etc/wireguard/client.key": true,
+      "/etc/wireguard/client.pub": true
+    }
+  },
+  "success": true,
+  "note": "Lab client action record; no private key material was read or exported.",
+  "ended_utc": "2026-11-10T09:48:35.918277+00:00"
+}

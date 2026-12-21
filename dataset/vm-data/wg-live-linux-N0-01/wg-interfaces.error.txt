@@ -1,0 +1,1 @@
+/tmp/wg-live-linux-N0-01.sh: line 42: wg: command not found

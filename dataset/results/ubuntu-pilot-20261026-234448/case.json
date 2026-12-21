@@ -1,0 +1,136 @@
+{
+  "case_id": "ubuntu-pilot-20261026-234448",
+  "correlations": [],
+  "created": "2026-10-26T16:46:56.220954Z",
+  "evidence": [
+    {
+      "kind": "directory",
+      "note": "Individual files read by parsers are hashed below.",
+      "path": "<WORKSPACE>/vm-data\\wg-pilot-20261026-234448\\evidence",
+      "sha256": null,
+      "size": null
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/lib/dpkg/status",
+      "sha256": "acfc0335b6abf445246a58809bef8be1518660adadd763090e24529eb19a6ffb",
+      "size": 1661526
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/log/apt/history.log",
+      "sha256": "23e3eb0ee04a65ec99c37682ddd8b77f835d6d27c78b3109b475708901f77378",
+      "size": 133618
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/log/dpkg.log",
+      "sha256": "0e64fab82d920f9c0a7e696ee672d3279f7279fe87a4cfd5a76bd506a8d2a1d1",
+      "size": 1332266
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/log/syslog",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    }
+  ],
+  "examiner": "Forensic Analyst",
+  "findings": [
+    {
+      "category": "installation",
+      "confidence": "confirmed",
+      "data": {
+        "action": "Install",
+        "commandline": "apt install wireguard-tools iproute2 iputils-ping tcpdump python3 curl ca-certificates",
+        "packages": [
+          "wireguard-tools"
+        ],
+        "raw": "wireguard-tools:amd64 (1.0.20210914-1ubuntu4)",
+        "removal": false,
+        "requested_by": "ubuntu (1000)"
+      },
+      "description": "Commandline: apt install wireguard-tools iproute2 iputils-ping tcpdump python3 curl ca-certificates; Requested-By: ubuntu (1000)",
+      "id": "F00001",
+      "level": "presence",
+      "locator": "line 57",
+      "method": "apt history.log parser",
+      "source": "/var/log/apt/history.log",
+      "source_sha256": "23e3eb0ee04a65ec99c37682ddd8b77f835d6d27c78b3109b475708901f77378",
+      "timestamp": "2026-10-15T00:56:29 (local, tz unknown)",
+      "timestamp_note": "apt Start-Date (local time)",
+      "title": "apt install: wireguard-tools"
+    },
+    {
+      "category": "installation",
+      "confidence": "confirmed",
+      "data": {
+        "action": "install",
+        "new": "1.0.20210914-1ubuntu4",
+        "old": "<none>",
+        "package": "wireguard-tools:amd64"
+      },
+      "description": "2026-10-15 00:56:34 install wireguard-tools:amd64 <none> 1.0.20210914-1ubuntu4",
+      "id": "F00002",
+      "level": "presence",
+      "locator": "line 11844",
+      "method": "dpkg.log parser",
+      "source": "/var/log/dpkg.log",
+      "source_sha256": "0e64fab82d920f9c0a7e696ee672d3279f7279fe87a4cfd5a76bd506a8d2a1d1",
+      "timestamp": "2026-10-15T00:56:34 (local, tz unknown)",
+      "timestamp_note": "dpkg.log (local time)",
+      "title": "dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4"
+    },
+    {
+      "category": "installation",
+      "confidence": "confirmed",
+      "data": {
+        "package": "wireguard-tools",
+        "status": "install ok installed",
+        "version": "1.0.20210914-1ubuntu4"
+      },
+      "description": "Package state at time of acquisition.",
+      "id": "F00003",
+      "level": "presence",
+      "locator": null,
+      "method": "dpkg status parser",
+      "source": "/var/lib/dpkg/status",
+      "source_sha256": "acfc0335b6abf445246a58809bef8be1518660adadd763090e24529eb19a6ffb",
+      "timestamp": null,
+      "timestamp_note": null,
+      "title": "dpkg status: wireguard-tools 1.0.20210914-1ubuntu4 (install ok installed)"
+    }
+  ],
+  "os_profile": "linux",
+  "peers": [],
+  "redacted": true,
+  "sessions": [],
+  "timeline": [
+    {
+      "confidence": "confirmed",
+      "description": "apt install: wireguard-tools",
+      "event": "package_install",
+      "finding_id": "F00001",
+      "source": "/var/log/apt/history.log @ line 57",
+      "timestamp": "2026-10-15T00:56:29 (local, tz unknown)",
+      "timestamp_note": "apt Start-Date (local time)"
+    },
+    {
+      "confidence": "confirmed",
+      "description": "dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4",
+      "event": "dpkg_install",
+      "finding_id": "F00002",
+      "source": "/var/log/dpkg.log @ line 11844",
+      "timestamp": "2026-10-15T00:56:34 (local, tz unknown)",
+      "timestamp_note": "dpkg.log (local time)"
+    }
+  ],
+  "tool_version": "0.1.0",
+  "warnings": [
+    "Evidence timezone could not be determined; naive local timestamps are reported as-is. Use --tz to override."
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "run_id": "linux-S4b-04",
+  "scenario_id": "S4b",
+  "rehearsal_only": false,
+  "checks": {
+    "main_capture_hash_and_size": true,
+    "main_capture_identity": true,
+    "main_capture_handshake_and_transport": true,
+    "restart_capture_if_required": true,
+    "restart_capture_identity": true,
+    "pre_live_hashes": true,
+    "post_live_hashes": true,
+    "pre_export_hashes": true,
+    "post_export_hashes": true,
+    "paired_bundle_identity": true,
+    "pre_active_post_inactive": true,
+    "pre_package_pinned": true,
+    "post_package_expected": true,
+    "pre_config_redacted": true,
+    "post_config_expected": true,
+    "client_peer_identity": true,
+    "peer_ground_truth_hashes": true,
+    "http_dns_workload_matches_peer": true,
+    "declared_action_and_boot": true,
+    "post_snapshot_present": true,
+    "client_peer_clock_records": true
+  },
+  "all_checks_passed": true,
+  "post_snapshot_uuid": "cc1080b1-73af-4613-989b-402f4b769fed",
+  "main_capture": {
+    "record": {
+      "run_id": "linux-S4b-04",
+      "scenario_id": "S4b",
+      "status": "trace_collected",
+      "vm_name": "WGCleanENV",
+      "nic_number": 2,
+      "trace_start_utc": "2026-11-10T09:08:23.2659845Z",
+      "trace_stop_utc": "2026-11-10T09:12:47.1729183Z",
+      "segment": "Main",
+      "pcap_path": "outer-before-restart.pcap",
+      "pcap_bytes": 3177096,
+      "pcap_sha256": "91f54c789025d6b54219e10346cedcdc544c8dd4d267fb20660e0c320495a6df",
+      "note": "lifecycle-study collector record; scenario actions and peer ground truth are separate.",
+      "stop_method": "VirtualBox poweroff"
+    },
+    "valid": true,
+    "wireguard_types": {
+      "initiation": 1,
+      "response": 1,
+      "keepalive": 5,
+      "transport": 14
+    },
+    "udp_51820_packets": 21
+  },
+  "after_restart_capture": {
+    "record": {
+      "run_id": "linux-S4b-04",
+      "scenario_id": "S4b",
+      "status": "trace_collected",
+      "vm_name": "WGCleanENV",
+      "nic_number": 2,
+      "trace_start_utc": "2026-11-10T09:13:06.2502046Z",
+      "trace_stop_utc": "2026-11-10T09:17:09.5626711Z",
+      "segment": "AfterRestart",
+      "pcap_path": "outer-after-restart.pcap",
+      "pcap_bytes": 3033175,
+      "pcap_sha256": "bcb688140faae692bf0b931d17c8bc892ecaaa5b870a394ec928ca1fab44b402",
+      "note": "lifecycle-study collector record; scenario actions and peer ground truth are separate.",
+      "stop_method": "controlvm trace off"
+    },
+    "valid": true,
+    "wireguard_types": {},
+    "udp_51820_packets": 0
+  },
+  "pre_live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S4b-04-pre",
+    "verified_file_hashes": 26,
+    "wg0": true
+  },
+  "post_live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S4b-04-post",
+    "verified_file_hashes": 26,
+    "wg0": false
+  },
+  "pre_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S4b-04-pre",
+    "verified_file_hashes": 7,
+    "package_version": "1.0.20210914-1ubuntu4",
+    "config_present": true
+  },
+  "post_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S4b-04-post",
+    "verified_file_hashes": 7,
+    "package_version": "1.0.20210914-1ubuntu4",
+    "config_present": true
+  },
+  "peer_ground_truth_hash_failures": [],
+  "action": {
+    "scenario_id": "S4b",
+    "success": true,
+    "started_utc": "2026-11-10T09:12:36.1440724Z",
+    "ssh_returned_utc": "2026-11-10T09:13:53.3991446Z",
+    "ended_utc": "2026-11-10T09:16:53.4030002Z",
+    "method": "VBoxManage controlvm poweroff; startvm",
+    "before_boot_id": "7bb3cbe5-bb42-4954-9859-d3a40b271be9",
+    "after_boot_id": "20cf628c-9079-4630-a835-e7c0835ad261",
+    "note": "The S4b pre-restart PCAP was finalized after poweroff; its post-restart PCAP is separate."
+  },
+  "limitations": [
+    "Paired live and sanitized exports do not imply matched pre/post disk images.",
+    "No persistence or accuracy rate is calculated by this integrity verifier."
+  ]
+}

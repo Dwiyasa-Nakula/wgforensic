@@ -1,0 +1,1934 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R] /Count 16 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 8048 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 19.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 762.00 Tm (WireGuard forensic case) Tj ET
+BT /F1 9.00 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 742.00 Tm (ubuntu-offline-disk-20261030-155319 | linux | Examiner: Forensic Analyst | Case created:) Tj ET
+BT /F1 9.00 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 729.60 Tm (2026-10-30T16:01:53.028651Z) Tj ET
+0.920 0.960 0.970 rg 44.00 662.20 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 53.00 689.20 Tm (77) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 53.00 672.90 Tm (FINDINGS) Tj ET
+0.920 0.960 0.970 rg 172.25 662.20 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 181.25 689.20 Tm (60) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 181.25 672.90 Tm (EVIDENCE ITEMS) Tj ET
+0.920 0.960 0.970 rg 300.50 662.20 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 309.50 689.20 Tm (21) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 309.50 672.90 Tm (TIMELINE EVENTS) Tj ET
+0.920 0.960 0.970 rg 428.75 662.20 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 437.75 689.20 Tm (32) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 437.75 672.90 Tm (WARNINGS) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 638.20 Tm (This PDF explains the role of each evidence source and presents the observations in a readable order. Counts) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 625.80 Tm (describe records, not independent connections or a measured accuracy rate.) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 604.40 Tm (This automated case reads selected files extracted from the 30 October Ubuntu VDI and its saved WireGuard PCAP.) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 592.00 Tm (The VDI acquisition and later native integrity checks are documented separately in this case's pilot-findings.md and) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 579.60 Tm (results/independent-validation-20261103/findings.md. The 77 findings include inventory and coverage records; they) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 567.20 Tm (are not 77 connections.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 531.40 Tm (1  What the evidence files mean) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 520.80 m 551.00 520.80 l S
+0.090 0.160 0.240 rg 44.00 485.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 496.80 Tm (FILE TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 496.80 Tm (WHY AN INVESTIGATOR USES IT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 377.00 496.80 Tm (INTERPRETATION LIMIT) Tj ET
+0.970 0.980 0.990 rg 44.00 439.20 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 472.00 Tm (Acquisition directory \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 472.00 Tm (Root folder for extracted or collected files.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 460.80 Tm (Establishes which copied files were available to the) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 449.60 Tm (parser.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 472.00 Tm (The folder itself has no SHA-256; inspect) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 460.80 Tm (file hashes and acquisition manifest.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 439.20 m 551.00 439.20 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 425.40 Tm (APT history \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 425.40 Tm (Package-manager transaction history. Dates a) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 414.20 Tm (request to install or remove WireGuard tools.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 425.40 Tm (A command record alone does not prove a) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 414.20 Tm (tunnel was used.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 403.80 m 551.00 403.80 l S
+0.970 0.980 0.990 rg 44.00 368.40 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 390.00 Tm (dpkg log \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 390.00 Tm (Package state-change log. Corroborates installation) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 378.80 Tm (transitions and their times.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 390.00 Tm (Installed software is not evidence of a) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 378.80 Tm (handshake.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 368.40 m 551.00 368.40 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 354.60 Tm (Package status \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 354.60 Tm (Package database at acquisition. Shows whether) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 343.40 Tm (WireGuard tools were registered as installed.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 354.60 Tm (A current status does not reconstruct all) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 343.40 Tm (prior activity.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 333.00 m 551.00 333.00 l S
+0.970 0.980 0.990 rg 44.00 286.40 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 319.20 Tm (WireGuard configuration) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 308.00 Tm (\(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 319.20 Tm (Interface and peer settings, including public keys and) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 308.00 Tm (endpoints. Connects candidate peer identities to) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 296.80 Tm (addresses and captures.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 319.20 Tm (A saved configuration does not establish) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 308.00 Tm (activation or contact.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 286.40 m 551.00 286.40 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 272.60 Tm (System journal \(54\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 272.60 Tm (System and service event records. Provides timed) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 261.40 Tm (context for module, service, and shutdown) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 250.20 Tm (observations.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 272.60 Tm (Coverage and structural integrity must be) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 261.40 Tm (checked per file.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 239.80 m 551.00 239.80 l S
+0.970 0.980 0.990 rg 44.00 182.00 507.00 57.80 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 226.00 Tm (Packet capture \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 226.00 Tm (Outer UDP packets with timestamps,) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 214.80 Tm (source/destination IPs, and ports. Shows) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 203.60 Tm (handshake-shaped packets and encrypted traffic) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 192.40 Tm (direction.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 226.00 Tm (Encrypted payload and user activity are not) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 214.80 Tm (visible from outer PCAP alone.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 182.00 m 551.00 182.00 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 165.50 Tm (The evidence register at the end lists every file and SHA-256 that the analyzer recorded. For complete structured fields,) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 153.10 Tm (use case.json.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 1 OF 16) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 8670 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 764.60 Tm (Linked case files beyond parser inputs) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 754.00 m 551.00 754.00 l S
+0.090 0.160 0.240 rg 44.00 719.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 730.00 Tm (FILE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 201.00 730.00 Tm (WHAT IT RECORDS / WHY IT MATTERS) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 399.00 730.00 Tm (LIMIT) Tj ET
+0.970 0.980 0.990 rg 44.00 661.20 507.00 57.80 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 705.20 Tm (ubuntu-offline-20261030-155319.vdi) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 694.00 Tm (+ acquisition manifest) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 705.20 Tm (Preserved post-mortem disk copy. The manifest) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 694.00 Tm (records source/copy SHA-256 and acquisition) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 682.80 Tm (time, anchoring later file extraction to a) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 671.60 Tm (specific disk state.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 705.20 Tm (Matching hashes do not certify) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 694.00 Tm (filesystem consistency or complete) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 682.80 Tm (extraction.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 661.20 m 551.00 661.20 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 647.40 Tm (root-lv.img derivation manifest) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 647.40 Tm (Derived root ext4 working view of the VDI. It) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 636.20 Tm (allows native filesystem inspection without) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 625.00 Tm (writing to the preserved VDI.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 647.40 Tm (132 sampled mappings matched. The) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 636.20 Tm (derived image can be deleted and) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 625.00 Tm (rebuilt from the retained VDI; 7-Zip) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 613.80 Tm (and read-only fsck still reported) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 602.60 Tm (issues.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 592.20 m 551.00 592.20 l S
+0.970 0.980 0.990 rg 44.00 534.40 507.00 57.80 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 578.40 Tm (/etc/wireguard/ and) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 567.20 Tm (/tmp/wg-netlab-20261030-223825/) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 578.40 Tm (The system configuration directory was empty) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 567.20 Tm (in the selected extraction; the public) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 556.00 Tm (wg-lab.conf and test records were deliberately) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 544.80 Tm (saved under the pilot directory.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 578.40 Tm (The saved synthetic config is not) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 567.20 Tm (proof of a persistent system tunnel) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 556.00 Tm (configuration.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 534.40 m 551.00 534.40 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 520.60 Tm (/var/log/syslog \(inode 657894\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 520.60 Tm (Native debugfs resolved the pathname of the) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 509.40 Tm (inode with an extent error, directing any future) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 498.20 Tm (review to a specific system log.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 520.60 Tm (Its content was not selected for this) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 509.40 Tm (automated case; path resolution does) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 498.20 Tm (not repair the filesystem.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 487.80 m 551.00 487.80 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 456.40 Tm (2  What the findings support) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 445.80 m 551.00 445.80 l S
+0.090 0.160 0.240 rg 44.00 410.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 421.80 Tm (CLAIM LEVEL) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 154.00 421.80 Tm (COUNT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 204.00 421.80 Tm (MEANING) Tj ET
+0.970 0.980 0.990 rg 44.00 386.60 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 396.60 Tm (Presence) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 396.60 Tm (12) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 396.60 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 386.60 m 551.00 386.60 l S
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 372.40 Tm (Configuration) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 372.40 Tm (1) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 372.40 Tm (Peer or interface settings; does not establish contact.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 362.40 m 551.00 362.40 l S
+0.970 0.980 0.990 rg 44.00 338.20 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 348.20 Tm (Handshake) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 348.20 Tm (4) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 348.20 Tm (Packet or log observation; endpoint corroboration is needed for completion.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 338.20 m 551.00 338.20 l S
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 324.00 Tm (Activity) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 324.00 Tm (2) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 324.00 Tm (Encrypted transport or related activity; payload type remains unknown.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 314.00 m 551.00 314.00 l S
+0.970 0.980 0.990 rg 44.00 289.80 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 299.80 Tm (Context) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 299.80 Tm (58) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 299.80 Tm (Supporting inventory or timing; not a connection count.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 289.80 m 551.00 289.80 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 273.30 Tm (A candidate MAC1 match links packet bytes to a possible receiver public key. It does not authenticate the sender. A packet) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 260.90 Tm (source IP is an outer-network address; a WireGuard tunnel IP is a separate address.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 224.60 Tm (3  Packet-observed source and destination IPs) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 214.00 m 551.00 214.00 l S
+0.090 0.160 0.240 rg 44.00 179.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 190.00 Tm (OUTER SOURCE IP:PORT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 253.00 190.00 Tm (OUTER DESTINATION IP:PORT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 481.00 190.00 Tm (FINDINGS) Tj ET
+0.970 0.980 0.990 rg 44.00 154.80 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 164.80 Tm (172.31.254.1:51821) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 164.80 Tm (172.31.254.2:51820) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 481.00 164.80 Tm (4) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 154.80 m 551.00 154.80 l S
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 140.60 Tm (172.31.254.2:51820) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 140.60 Tm (172.31.254.1:51821) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 481.00 140.60 Tm (4) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 130.60 m 551.00 130.60 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 114.10 Tm (Rows summarize network findings, not raw packet counts. Private lab addresses do not establish a public Internet IP.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 2 OF 16) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 9855 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 764.60 Tm (Address roles in this lab) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 754.00 m 551.00 754.00 l S
+0.090 0.160 0.240 rg 44.00 719.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 730.00 Tm (ADDRESS ROLE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 167.00 730.00 Tm (VALUE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 322.00 730.00 Tm (HOW TO READ IT) Tj ET
+0.970 0.980 0.990 rg 44.00 683.60 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 705.20 Tm (VM LAN / SSH) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 705.20 Tm (192.168.1.34) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 705.20 Tm (Guest adapter address in the October live collection; not) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 694.00 Tm (the packet source inside the isolated namespace capture.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 683.60 m 551.00 683.60 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 669.80 Tm (Outer packet source) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 669.80 Tm (172.31.254.1:51821 \(client\),) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 658.60 Tm (172.31.254.2:51820 \(server\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 669.80 Tm (Underlay addresses and ports visible in the WireGuard) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 658.60 Tm (PCAP, depending on direction.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 648.20 m 551.00 648.20 l S
+0.970 0.980 0.990 rg 44.00 612.80 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 634.40 Tm (WireGuard tunnel IP) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 634.40 Tm (10.239.0.1 \(client\), 10.239.0.2) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 623.20 Tm (\(server\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 634.40 Tm (Addresses assigned inside wg0; not public Internet) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 623.20 Tm (addresses.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 612.80 m 551.00 612.80 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 581.40 Tm (4  Investigative highlights) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 570.80 m 551.00 570.80 l S
+0.090 0.160 0.240 rg 44.00 535.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 546.80 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 546.80 Tm (OBSERVATION) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 318.00 546.80 Tm (WHY IT MATTERS / SOURCE) Tj ET
+0.970 0.980 0.990 rg 44.00 489.20 507.00 46.60 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 522.10 Tm (F00070) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 522.10 Tm (WireGuard handshake initiation observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 510.90 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 522.10 Tm (Packet or log observation; endpoint corroboration is needed) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 510.90 Tm (for completion. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 499.70 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 4) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 489.20 m 551.00 489.20 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 475.50 Tm (F00071) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 475.50 Tm (WireGuard handshake response observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 464.30 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 475.50 Tm (Packet or log observation; endpoint corroboration is needed) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 464.30 Tm (for completion. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 453.10 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 5) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 442.60 m 551.00 442.60 l S
+0.970 0.980 0.990 rg 44.00 384.80 507.00 57.80 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 428.90 Tm (F00072) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 428.90 Tm (WireGuard handshake initiation observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 417.70 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 428.90 Tm (Packet or log observation; endpoint corroboration is needed) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 417.70 Tm (for completion. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 406.50 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 395.30 Tm (36) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 384.80 m 551.00 384.80 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 371.10 Tm (F00073) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 371.10 Tm (WireGuard handshake response observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 359.90 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 371.10 Tm (Packet or log observation; endpoint corroboration is needed) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 359.90 Tm (for completion. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 348.70 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 337.50 Tm (37) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 327.00 m 551.00 327.00 l S
+0.970 0.980 0.990 rg 44.00 280.40 507.00 46.60 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 313.30 Tm (F00075) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 313.30 Tm (WireGuard transport packets observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 302.10 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 313.30 Tm (Encrypted transport or related activity; payload type) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 302.10 Tm (remains unknown. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 290.90 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 7) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 280.40 m 551.00 280.40 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 266.70 Tm (F00076) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 266.70 Tm (WireGuard transport packets observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 255.50 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 266.70 Tm (Encrypted transport or related activity; payload type) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 255.50 Tm (remains unknown. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 244.30 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 8) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 233.80 m 551.00 233.80 l S
+0.970 0.980 0.990 rg 44.00 176.00 507.00 57.80 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 220.10 Tm (F00007) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 220.10 Tm (WireGuard wg-quick configuration 'wg-lab') Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 220.10 Tm (Peer or interface settings; does not establish contact.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 208.90 Tm (Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 197.70 Tm (/tmp/wg-netlab-20261030-223825/evidence/etc/wireguard/) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 186.50 Tm (wg-lab.conf) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 176.00 m 551.00 176.00 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 162.30 Tm (F00002) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 162.30 Tm (apt install: wireguard-tools) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 162.30 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 151.10 Tm (Source: /var/log/apt/history.log @ line 57) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 140.60 m 551.00 140.60 l S
+0.970 0.980 0.990 rg 44.00 105.20 507.00 35.40 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 126.90 Tm (F00003) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 126.90 Tm (dpkg install wireguard-tools:amd64) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 115.70 Tm (1.0.20210914-1ubuntu4) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 126.90 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 115.70 Tm (Source: /var/log/dpkg.log @ line 11844) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 105.20 m 551.00 105.20 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 91.50 Tm (F00004) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 91.50 Tm (dpkg status: wireguard-tools 1.0.20210914-1ubuntu4) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 80.30 Tm (\(install ok installed\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 91.50 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 80.30 Tm (Source: /var/lib/dpkg/status) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 69.80 m 551.00 69.80 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 3 OF 16) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 8906 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 774.00 Tm (OBSERVATION) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 318.00 774.00 Tm (WHY IT MATTERS / SOURCE) Tj ET
+0.970 0.980 0.990 rg 44.00 727.60 507.00 35.40 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.30 Tm (F00005) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 749.30 Tm (dpkg file list for wireguard-tools \(mtime ~) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 738.10 Tm (install/upgrade time\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 749.30 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 738.10 Tm (Source: /var/lib/dpkg/info/wireguard-tools.list) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 727.60 m 551.00 727.60 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 713.90 Tm (F00008) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 713.90 Tm (Binary present: /usr/bin/wg) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 713.90 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 702.70 Tm (Source: /usr/bin/wg) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 692.20 m 551.00 692.20 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 675.70 Tm (Showing 12 highlights of 77 findings. The complete indexed list appears later in this PDF.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 639.40 Tm (5  Independent checks and case limits) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 628.80 m 551.00 628.80 l S
+0.090 0.160 0.240 rg 44.00 593.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 604.80 Tm (CHECK) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 167.00 604.80 Tm (RESULT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 359.00 604.80 Tm (WHY IT MATTERS) Tj ET
+0.970 0.980 0.990 rg 44.00 547.20 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 580.00 Tm (Preserved VDI) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 580.00 Tm (Source and copied VDI SHA-256 matched; 65) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 568.80 Tm (comparable saved pilot files on disk matched) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 557.60 Tm (workstation copies.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 580.00 Tm (Supports provenance for the copied image and) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 568.80 Tm (those selected files, subject to extraction) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 557.60 Tm (limits.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 547.20 m 551.00 547.20 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 533.40 Tm (TShark) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 533.40 Tm (Agreed on 2 initiations, 2 responses, 3) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 522.20 Tm (keepalives, 13 other encrypted transport) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 511.00 Tm (packets and compared handshake fields.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 533.40 Tm (Supports packet classification. MAC1 candidate) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 522.20 Tm (matches do not authenticate a sender.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 500.60 m 551.00 500.60 l S
+0.970 0.980 0.990 rg 44.00 454.00 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 486.80 Tm (Native journalctl) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 486.80 Tm (54 files readable; 65,659 entries and 5) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 475.60 Tm (module-load timestamps agree. One historical) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 464.40 Tm (journal failed internal hash verification.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 486.80 Tm (Entry-count agreement does not establish) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 475.60 Tm (complete journal integrity.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 454.00 m 551.00 454.00 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 440.20 Tm (Native filesystem) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 440.20 Tm (Read-only e2fsck returned 4. Native debugfs) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 429.00 Tm (mapped affected inode 657894 to) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 417.80 Tm (/var/log/syslog.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 440.20 Tm (Filesystem inconsistency and the 7-Zip Headers) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 429.00 Tm (Error remain unresolved; no repair was) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 417.80 Tm (performed.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 407.40 m 551.00 407.40 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 390.90 Tm (Limit: The selected extraction omitted /var/log/syslog. The custom journal parser recorded 32 warnings covering 61) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 378.50 Tm (compressed DATA objects it did not decode.) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 361.10 Tm (Limit: The public wg-lab.conf under /tmp is a deliberately saved experiment file; /etc/wireguard was empty in this) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 348.70 Tm (extraction.) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 331.30 Tm (Limit: This development case does not measure artifact persistence, recovery rate, precision, recall or memory-key) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 318.90 Tm (recovery.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 286.60 Tm (6  Timeline) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 276.00 m 551.00 276.00 l S
+0.090 0.160 0.240 rg 44.00 241.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 252.00 Tm (TIME) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 183.00 252.00 Tm (EVENT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 298.00 252.00 Tm (OBSERVATION / SOURCE) Tj ET
+0.970 0.980 0.990 rg 44.00 205.60 507.00 35.40 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 227.40 Tm (2024-04-08T16:22:11Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 227.40 Tm (wireguard_dir_changed) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 227.40 Tm (/etc/wireguard directory exists | /etc/wireguard | directory) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 216.20 Tm (mtime \(last add/remove\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 205.60 m 551.00 205.60 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 192.00 Tm (2024-04-08T16:22:11Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 192.00 Tm (binary_installed) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 192.00 Tm (Binary present: /usr/bin/wg | /usr/bin/wg | file mtime) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 181.40 m 551.00 181.40 l S
+0.970 0.980 0.990 rg 44.00 157.20 507.00 24.20 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 167.80 Tm (2024-04-08T16:22:11Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 167.80 Tm (binary_installed) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 167.80 Tm (Binary present: /usr/bin/wg-quick | /usr/bin/wg-quick | file mtime) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 157.20 m 551.00 157.20 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 143.60 Tm (2026-10-15T04:56:29Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 143.60 Tm (package_install) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 143.60 Tm (apt install: wireguard-tools | /var/log/apt/history.log @ line 57 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 132.40 Tm (apt Start-Date \(local time\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 121.80 m 551.00 121.80 l S
+0.970 0.980 0.990 rg 44.00 86.40 507.00 35.40 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 108.20 Tm (2026-10-15T04:56:34Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 108.20 Tm (dpkg_install) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 108.20 Tm (dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 97.00 Tm (/var/log/dpkg.log @ line 11844 | dpkg.log \(local time\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 86.40 m 551.00 86.40 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 4 OF 16) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 9618 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (TIME) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 183.00 774.00 Tm (EVENT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 298.00 774.00 Tm (OBSERVATION / SOURCE) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.40 Tm (2026-10-15T04:56:34.702175Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 749.40 Tm (package_files_written) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 749.40 Tm (dpkg file list for wireguard-tools \(mtime ~ install/upgrade time\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 738.20 Tm (/var/lib/dpkg/info/wireguard-tools.list | file mtime) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 727.60 m 551.00 727.60 l S
+0.970 0.980 0.990 rg 44.00 669.80 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 714.00 Tm (2026-10-15T07:18:50.145456Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 714.00 Tm (module_loaded) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 714.00 Tm (WireGuard kernel module 1.0.0 loaded |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 702.80 Tm (...6d/system@60c43f77d51b42a98c36588f520349a9-0000000000004d) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 691.60 Tm (9a-00065dda204b81ac.journal @ offset 0x4b77b0 seq 22162 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 680.40 Tm (journal __REALTIME_TIMESTAMP \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.20 Tm (2026-10-16T16:03:55.056584Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 656.20 Tm (module_loaded) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 656.20 Tm (WireGuard kernel module 1.0.0 loaded |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 645.00 Tm (...l/825a90c416e44700920474daac55bf6d/system@00065e2a77ef741) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 633.80 Tm (c-707138a3278b9fa2.journal~ @ offset 0x3c4460 seq 26284 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 622.60 Tm (journal __REALTIME_TIMESTAMP \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 612.00 m 551.00 612.00 l S
+0.970 0.980 0.990 rg 44.00 554.20 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 598.40 Tm (2026-10-26T16:58:08.951302Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 598.40 Tm (module_loaded) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 598.40 Tm (WireGuard kernel module 1.0.0 loaded |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 587.20 Tm (...l/825a90c416e44700920474daac55bf6d/system@00065edd81b1f18) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 576.00 Tm (f-95d29e41ce1360b9.journal~ @ offset 0x3e57c8 seq 41580 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 564.80 Tm (journal __REALTIME_TIMESTAMP \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 554.20 m 551.00 554.20 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 540.60 Tm (2026-10-29T12:00:26.454390Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 540.60 Tm (module_loaded) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 540.60 Tm (WireGuard kernel module 1.0.0 loaded |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 529.40 Tm (...l/825a90c416e44700920474daac55bf6d/system@00065f104ca5eeb) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 518.20 Tm (3-7c664629d1f5ab7f.journal~ @ offset 0x3e7710 seq 63306 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 507.00 Tm (journal __REALTIME_TIMESTAMP \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 496.40 m 551.00 496.40 l S
+0.970 0.980 0.990 rg 44.00 438.60 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 482.80 Tm (2026-10-30T15:25:59.243120Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 482.80 Tm (module_loaded) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 482.80 Tm (WireGuard kernel module 1.0.0 loaded |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 471.60 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system.jou) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 460.40 Tm (rnal @ offset 0x4b2f08 seq 65653 | journal) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 449.20 Tm (__REALTIME_TIMESTAMP \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 438.60 m 551.00 438.60 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 425.00 Tm (2026-10-30T15:38:33.538699Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 425.00 Tm (config_file_created) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 425.00 Tm (Config 'wg-lab' created |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 413.80 Tm (/tmp/wg-netlab-20261030-223825/evidence/etc/wireguard/wg-la) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 402.60 Tm (b.conf | file crtime) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 392.00 m 551.00 392.00 l S
+0.970 0.980 0.990 rg 44.00 345.40 507.00 46.60 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 378.40 Tm (2026-10-30T15:38:33.539272Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 378.40 Tm (config_file_modified) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 378.40 Tm (WireGuard wg-quick configuration 'wg-lab' |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 367.20 Tm (/tmp/wg-netlab-20261030-223825/evidence/etc/wireguard/wg-la) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 356.00 Tm (b.conf | file mtime) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 345.40 m 551.00 345.40 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 331.80 Tm (2026-10-30T15:38:33.941881Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 331.80 Tm (wg_initiation) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 331.80 Tm (WireGuard handshake initiation observed \(outer 172.31.254.1:51821) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 320.60 Tm (-> 172.31.254.2:51820\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 309.40 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 4 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 298.20 Tm (capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 287.60 m 551.00 287.60 l S
+0.970 0.980 0.990 rg 44.00 229.80 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 274.00 Tm (2026-10-30T15:38:33.942759Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 274.00 Tm (wg_response) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 274.00 Tm (WireGuard handshake response observed \(outer 172.31.254.2:51820) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 262.80 Tm (-> 172.31.254.1:51821\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 251.60 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 5 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 240.40 Tm (capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 229.80 m 551.00 229.80 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 216.20 Tm (2026-10-30T15:38:33.942805Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 216.20 Tm (wg_keepalive) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 216.20 Tm (WireGuard keepalive packets observed \(outer 172.31.254.1:51821 ->) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 205.00 Tm (172.31.254.2:51820\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 193.80 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 6 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 182.60 Tm (first capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 172.00 m 551.00 172.00 l S
+0.970 0.980 0.990 rg 44.00 114.20 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 158.40 Tm (2026-10-30T15:38:34.314842Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 158.40 Tm (wg_transport) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 158.40 Tm (WireGuard transport packets observed \(outer 172.31.254.1:51821) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 147.20 Tm (-> 172.31.254.2:51820\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 136.00 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 7 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 124.80 Tm (first capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 114.20 m 551.00 114.20 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 100.60 Tm (2026-10-30T15:38:34.315436Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 100.60 Tm (wg_transport) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 100.60 Tm (WireGuard transport packets observed \(outer 172.31.254.2:51820) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 89.40 Tm (-> 172.31.254.1:51821\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 78.20 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 8 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 67.00 Tm (first capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 56.40 m 551.00 56.40 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 5 OF 16) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 8092 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (TIME) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 183.00 774.00 Tm (EVENT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 298.00 774.00 Tm (OBSERVATION / SOURCE) Tj ET
+0.970 0.980 0.990 rg 44.00 705.20 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.40 Tm (2026-10-30T15:38:58.661843Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 749.40 Tm (wg_initiation) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 749.40 Tm (WireGuard handshake initiation observed \(outer 172.31.254.2:51820) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 738.20 Tm (-> 172.31.254.1:51821\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 727.00 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 36 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 715.80 Tm (capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 705.20 m 551.00 705.20 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 691.60 Tm (2026-10-30T15:38:58.667517Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 691.60 Tm (wg_response) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 691.60 Tm (WireGuard handshake response observed \(outer 172.31.254.1:51821) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 680.40 Tm (-> 172.31.254.2:51820\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 669.20 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 37 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 658.00 Tm (capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 647.40 m 551.00 647.40 l S
+0.970 0.980 0.990 rg 44.00 589.60 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 633.80 Tm (2026-10-30T15:38:58.673194Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 633.80 Tm (wg_keepalive) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 633.80 Tm (WireGuard keepalive packets observed \(outer 172.31.254.2:51820 ->) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 622.60 Tm (172.31.254.1:51821\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 611.40 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 38 |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 600.20 Tm (first capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 589.60 m 551.00 589.60 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 558.20 Tm (7  Packet correlations) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 547.60 m 551.00 547.60 l S
+0.090 0.160 0.240 rg 44.00 512.60 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 523.60 Tm (PACKETS) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 127.00 523.60 Tm (OBSERVED LINK) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 264.00 523.60 Tm (LIMIT) Tj ET
+0.970 0.980 0.990 rg 44.00 477.20 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 498.80 Tm (4 -> 5) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 127.00 498.80 Tm (initiation_response_observed) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 264.00 498.80 Tm (Candidate key: YE7xHykZWrEuPyiMUfgFnjoA7jJqX4KgFjQZG2rw+l0=.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 264.00 487.60 Tm (Authentication proven: False.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 477.20 m 551.00 477.20 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 463.40 Tm (36 -> 37) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 127.00 463.40 Tm (initiation_response_observed) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 264.00 463.40 Tm (Candidate key: iMeMrJK7nS7cWbo+mjri9qAekkVjqYnJqTKd64CGqVE=.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 264.00 452.20 Tm (Authentication proven: False.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 441.80 m 551.00 441.80 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 410.40 Tm (8  Warnings and interpretation) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 399.80 m 551.00 399.80 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 381.10 Tm (32 analyzer warning\(s\) are retained. They may limit coverage or confidence; the first entries are below.) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 360.40 Tm (- /var/log/journal/825a90c416e44700920474daac55bf6d/system.journal: 2 compressed journal objects could not be decoded) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 349.40 Tm (\(install 'zstandard' / 'lz4' Python packages\).) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 335.40 Tm (-) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 324.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0668a2bd1235483b95449346c8673c2b-000000000000c86c-00065ede43) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 313.40 Tm (29a52d.journal: 4 compressed journal objects could not be decoded \(install 'zstandard' / 'lz4' Python packages\).) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 299.40 Tm (-) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 288.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0b729d280cba4a89805c8cddcd1cd610-0000000000007e53-00065e2a77) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 277.40 Tm (e6d4bc.journal: 2 compressed journal objects could not be decoded \(install 'zstandard' / 'lz4' Python packages\).) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 263.40 Tm (-) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 252.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@1d7f0fa547204d62bc998a11f990341f-00000000000028f0-0006174220) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 241.40 Tm (93e9a2.journal: 2 compressed journal objects could not be decoded \(install 'zstandard' / 'lz4' Python packages\).) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 227.40 Tm (-) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 216.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@38ed121971a3412395710ad5306834e0-000000000000172e-0006174207) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 205.40 Tm (4c08de.journal: 2 compressed journal objects could not be decoded \(install 'zstandard' / 'lz4' Python packages\).) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 191.40 Tm (-) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 180.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@4a7a5f028f394b6fb8a7be536da996f1-0000000000000d72-00061741f8) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 169.40 Tm (3bbbc1.journal: 2 compressed journal objects could not be decoded \(install 'zstandard' / 'lz4' Python packages\).) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 155.40 Tm (-) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 144.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@54be784c9e4a4f8ead15ccc59f0a0b97-0000000000001eaa-000617420b) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 133.40 Tm (3c8642.journal: 2 compressed journal objects could not be decoded \(install 'zstandard' / 'lz4' Python packages\).) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 119.40 Tm (-) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 108.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@60c43f77d51b42a98c36588f520349a9-0000000000004d9a-00065dda20) Tj ET
+BT /F1 8.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 97.40 Tm (4b81ac.journal: 2 compressed journal objects could not be decoded \(install 'zstandard' / 'lz4' Python packages\).) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 82.90 Tm (All 32 warnings are preserved in case.json.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 6 OF 16) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 10653 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 764.60 Tm (Appendix A  Evidence register) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 754.00 m 551.00 754.00 l S
+0.090 0.160 0.240 rg 44.00 719.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 730.00 Tm (REF / TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 730.00 Tm (FILE OR DIRECTORY) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 362.00 730.00 Tm (INTEGRITY / SIZE) Tj ET
+0.970 0.980 0.990 rg 44.00 683.60 507.00 35.40 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 705.70 Tm (E001 Acquisition directory) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 705.70 Tm (.../vm-data/disk-extract/ubuntu-offline-20261030-) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 694.50 Tm (155319) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 705.70 Tm (SHA-256: not recorded) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 683.60 m 551.00 683.60 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 670.30 Tm (E002 WireGuard) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 659.10 Tm (configuration) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 670.30 Tm (/tmp/wg-netlab-20261030-223825/evidence/etc/wi) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 659.10 Tm (reguard/wg-lab.conf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 670.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 659.10 Tm (ecae6dec3f897e9fc945434a96447277d6fb25b69b35ab) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 647.90 Tm (06e070586641a5d01c | 214 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 637.00 m 551.00 637.00 l S
+0.970 0.980 0.990 rg 44.00 590.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 623.70 Tm (E003 Package status) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 623.70 Tm (/var/lib/dpkg/status) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 623.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 612.50 Tm (ca6b306be731e63a13c85cc520bca95cf8abdf3a894707) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 601.30 Tm (cde7b9f1699d1638b3 | 1661563 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 590.40 m 551.00 590.40 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 577.10 Tm (E004 APT history) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 577.10 Tm (/var/log/apt/history.log) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 577.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 565.90 Tm (6a5f433f335f37565a948bc0043e082a8e6e363731d6e4) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 554.70 Tm (ee208446371ea8a203 | 136612 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 543.80 m 551.00 543.80 l S
+0.970 0.980 0.990 rg 44.00 497.20 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 530.50 Tm (E005 dpkg log) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 530.50 Tm (/var/log/dpkg.log) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 530.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 519.30 Tm (258dde75dd1d4985283e3a17705afce8c9ce77ac867e9b) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 508.10 Tm (c290b03cf7db7547c4 | 1353039 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 497.20 m 551.00 497.20 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 483.90 Tm (E006 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 483.90 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 472.70 Tm (6d/system.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 483.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 472.70 Tm (439a438a8263ddc385af1931aac8655df833a283b219d8) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 461.50 Tm (1e2a65a2d1e6fd744a | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 450.60 m 551.00 450.60 l S
+0.970 0.980 0.990 rg 44.00 404.00 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 437.30 Tm (E007 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 437.30 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 426.10 Tm (6d/system@00065dd999c56488-06bad5d0508fe677.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 414.90 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 437.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 426.10 Tm (f3a6eda963218b61a5b21b70f3972648aee56098d1eaee) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 414.90 Tm (0891e967cfdbb0ceaf | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 404.00 m 551.00 404.00 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 390.70 Tm (E008 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 390.70 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 379.50 Tm (6d/system@00065dd9bba7ceea-4ed5c9e7523e2d20.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 368.30 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 390.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 379.50 Tm (62104fd31925183f2d9d06c760c946d66b28f6325be9d9) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 368.30 Tm (b9236c9bc4a9686691 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 357.40 m 551.00 357.40 l S
+0.970 0.980 0.990 rg 44.00 310.80 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 344.10 Tm (E009 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 344.10 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 332.90 Tm (6d/system@00065dda204eb686-334e7939e772abd1.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 321.70 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 344.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 332.90 Tm (33a4d9985a9454eda1b415d721148b3529a0a264270cff) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 321.70 Tm (27241af2150908c72b | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 310.80 m 551.00 310.80 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 297.50 Tm (E010 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 297.50 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 286.30 Tm (6d/system@00065df71ccc8505-f6d40eadd1cc71a3.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 275.10 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 297.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 286.30 Tm (8c1c69b456af42057d4427ca50a5220c15af6d14ae15c8) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 275.10 Tm (c7577f682aa9bd96d8 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 264.20 m 551.00 264.20 l S
+0.970 0.980 0.990 rg 44.00 217.60 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 250.90 Tm (E011 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 250.90 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 239.70 Tm (6d/system@00065e2a77ef741c-707138a3278b9fa2.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 228.50 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 250.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 239.70 Tm (ea0d47e502c4dfdc8e17b30cc45ee21df5ca6dfd1862da) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 228.50 Tm (2843af7c907dc4a0b4 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 217.60 m 551.00 217.60 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 204.30 Tm (E012 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 204.30 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 193.10 Tm (6d/system@00065ec0ed92666d-e97d58f62ea67a7a.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 181.90 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 204.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 193.10 Tm (7f7a02a9d0e4a0b5007d9a93dba13f71116f0164856b4c) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 181.90 Tm (0a60e8b4479c2ceee9 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 171.00 m 551.00 171.00 l S
+0.970 0.980 0.990 rg 44.00 124.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 157.70 Tm (E013 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 157.70 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 146.50 Tm (6d/system@00065edd81b1f18f-95d29e41ce1360b9.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 135.30 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 157.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 146.50 Tm (8ca982bc345e4e417b083261209ab0628cc2526a070174) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 135.30 Tm (88a90e03d8191cc7c1 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 124.40 m 551.00 124.40 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 111.10 Tm (E014 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 111.10 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 99.90 Tm (6d/system@00065edda44da33e-4c187de2f683bef6.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 88.70 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 111.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 99.90 Tm (11418efafa8b441f056b16ccbf4fb3c229bcbe36d80c64) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 88.70 Tm (289cf0ac73fc6a6c85 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 77.80 m 551.00 77.80 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 7 OF 16) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 12541 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (REF / TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 774.00 Tm (FILE OR DIRECTORY) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 362.00 774.00 Tm (INTEGRITY / SIZE) Tj ET
+0.970 0.980 0.990 rg 44.00 716.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.70 Tm (E015 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 749.70 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 738.50 Tm (6d/system@00065eddb25f34f1-9917a7fb31d7697e.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 727.30 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 749.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 738.50 Tm (9bf6324a968949bae1a65978a39eb472d22dee8fce8fbc) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 727.30 Tm (510dd0ec8859733f31 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.10 Tm (E016 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 703.10 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 691.90 Tm (6d/system@00065ede432f1e50-0ad6e4e191c11f3c.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 680.70 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 703.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 691.90 Tm (371c0953a58761bbd402d1312c3ae31149d528fc027c7a) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 680.70 Tm (a01a1fbb0efe342503 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+0.970 0.980 0.990 rg 44.00 623.20 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.50 Tm (E017 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 656.50 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 645.30 Tm (6d/system@00065ede8c34a621-041ac2fbdeb09d0b.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 634.10 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 656.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 645.30 Tm (2c105aaba6362279d89e9d8b67dc127b88f71ad60f2449) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 634.10 Tm (30589a55ff70e5541b | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 623.20 m 551.00 623.20 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 609.90 Tm (E018 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 609.90 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 598.70 Tm (6d/system@00065ef6fcb05961-4965a38994898b17.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 587.50 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 609.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 598.70 Tm (c7a93c565ae1f895ee87b38f5f8b9d15d462d545888b17) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 587.50 Tm (468c23c5ec8cc79915 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 576.60 m 551.00 576.60 l S
+0.970 0.980 0.990 rg 44.00 530.00 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 563.30 Tm (E019 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 563.30 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 552.10 Tm (6d/system@00065ef71fd7559c-631454cffb16dc6c.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 540.90 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 563.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 552.10 Tm (2e881e858a3ad0bb7f98c0a7c9b093482f6e25b5629a7e) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 540.90 Tm (7ba6339a02aa3cc33f | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 530.00 m 551.00 530.00 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 516.70 Tm (E020 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 516.70 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 505.50 Tm (6d/system@00065ef75320c8c7-1689392237516516.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 494.30 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 516.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 505.50 Tm (1b433d0fc024d7780679ca9aba550370baf9fc5a24b42d) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 494.30 Tm (df040cb7a532f5ac0c | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 483.40 m 551.00 483.40 l S
+0.970 0.980 0.990 rg 44.00 436.80 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 470.10 Tm (E021 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 470.10 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 458.90 Tm (6d/system@00065f104ca5eeb3-7c664629d1f5ab7f.jo) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 447.70 Tm (urnal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 470.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 458.90 Tm (576a12ca87e004e995874398f1f0f1834219731f330b4e) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 447.70 Tm (6aa3668c77bb271865 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 436.80 m 551.00 436.80 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 423.50 Tm (E022 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 423.50 Tm (...5a90c416e44700920474daac55bf6d/system@0668a2) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 412.30 Tm (bd1235483b95449346c8673c2b-000000000000c86c-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 401.10 Tm (065ede4329a52d.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 423.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 412.30 Tm (60aa5e1f777bf960467f02ee74dc4d84bd7e0f38db181a) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 401.10 Tm (e08dae4b40be4b59db | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 390.20 m 551.00 390.20 l S
+0.970 0.980 0.990 rg 44.00 343.60 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 376.90 Tm (E023 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 376.90 Tm (...5a90c416e44700920474daac55bf6d/system@0b729d) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 365.70 Tm (280cba4a89805c8cddcd1cd610-0000000000007e53-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 354.50 Tm (065e2a77e6d4bc.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 376.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 365.70 Tm (353f08a8942283611218b61700ea4166a0471580bca84e) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 354.50 Tm (a1c4d2a904f4a0d18b | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 343.60 m 551.00 343.60 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 330.30 Tm (E024 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 330.30 Tm (...5a90c416e44700920474daac55bf6d/system@1d7f0f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 319.10 Tm (a547204d62bc998a11f990341f-00000000000028f0-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 307.90 Tm (0617422093e9a2.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 330.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 319.10 Tm (5a97f21f203511e68fb90f3c57eeb6bfad786240f8ceee) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 307.90 Tm (32c2e1dd7ea209c3c7 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 297.00 m 551.00 297.00 l S
+0.970 0.980 0.990 rg 44.00 250.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 283.70 Tm (E025 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 283.70 Tm (...5a90c416e44700920474daac55bf6d/system@1d7f0f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 272.50 Tm (a547204d62bc998a11f990341f-0000000000002e77-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 261.30 Tm (0617422251f417.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 283.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 272.50 Tm (b8891c91ee90653806557febfeb2927b0448272a2546bd) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 261.30 Tm (a96a181af36e6eb7dd | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 250.40 m 551.00 250.40 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 237.10 Tm (E026 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 237.10 Tm (...5a90c416e44700920474daac55bf6d/system@38ed12) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 225.90 Tm (1971a3412395710ad5306834e0-000000000000172e-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 214.70 Tm (061742074c08de.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 237.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 225.90 Tm (336d28644cd450f6d5d9412ba65d8a2aa5659c16c62c54) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 214.70 Tm (b0a407ab42c7c99539 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 203.80 m 551.00 203.80 l S
+0.970 0.980 0.990 rg 44.00 157.20 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 190.50 Tm (E027 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 190.50 Tm (...5a90c416e44700920474daac55bf6d/system@38ed12) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 179.30 Tm (1971a3412395710ad5306834e0-0000000000001c80-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 168.10 Tm (0617420837dc55.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 190.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 179.30 Tm (071218f7657eb512253219f1345e07a677d0b41ede62c7) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 168.10 Tm (01389a6d02ee8b5e23 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 157.20 m 551.00 157.20 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 143.90 Tm (E028 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 143.90 Tm (...5a90c416e44700920474daac55bf6d/system@4a7a5f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 132.70 Tm (028f394b6fb8a7be536da996f1-0000000000000d72-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 121.50 Tm (061741f83bbbc1.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 143.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 132.70 Tm (7ef5ffee8d0ef48bb2566bbe593f10baf21a3abdb45383) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 121.50 Tm (a00b43c80ea86bf038 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 110.60 m 551.00 110.60 l S
+0.970 0.980 0.990 rg 44.00 64.00 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 97.30 Tm (E029 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 97.30 Tm (...5a90c416e44700920474daac55bf6d/system@4a7a5f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 86.10 Tm (028f394b6fb8a7be536da996f1-00000000000012bf-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 74.90 Tm (061741f909278e.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 97.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 86.10 Tm (b1989cfd126077cb3ca3e837393413f06369a183442cae) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 74.90 Tm (c0b3904b522c6a673a | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 64.00 m 551.00 64.00 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 8 OF 16) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 12432 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (REF / TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 774.00 Tm (FILE OR DIRECTORY) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 362.00 774.00 Tm (INTEGRITY / SIZE) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.70 Tm (E030 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 749.70 Tm (...5a90c416e44700920474daac55bf6d/system@54be78) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 738.50 Tm (4c9e4a4f8ead15ccc59f0a0b97-0000000000001eaa-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 727.30 Tm (0617420b3c8642.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 749.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 738.50 Tm (1d476833628c0424639ef4acb9c094e055d3093dd1eefd) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 727.30 Tm (4a4cc3b2531e668e83 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+0.970 0.980 0.990 rg 44.00 669.80 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.10 Tm (E031 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 703.10 Tm (...5a90c416e44700920474daac55bf6d/system@54be78) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 691.90 Tm (4c9e4a4f8ead15ccc59f0a0b97-00000000000023bd-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 680.70 Tm (06174212b194ee.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 703.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 691.90 Tm (12f4b865aaae4a82578e58bff51ff6da3c867da8b589f0) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 680.70 Tm (f8f8fd0ea55b6dc2ca | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.50 Tm (E032 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 656.50 Tm (...5a90c416e44700920474daac55bf6d/system@60c43f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 645.30 Tm (77d51b42a98c36588f520349a9-0000000000004d9a-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 634.10 Tm (065dda204b81ac.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 656.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 645.30 Tm (4e58cd5ba73d8f8567fc727747bbc00487f2ea01d97384) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 634.10 Tm (bca6bfdcaa047caf9d | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 623.20 m 551.00 623.20 l S
+0.970 0.980 0.990 rg 44.00 576.60 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 609.90 Tm (E033 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 609.90 Tm (...5a90c416e44700920474daac55bf6d/system@769293) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 598.70 Tm (9644a245e9bd79087bbdd21184-0000000000000257-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 587.50 Tm (06174197c575b1.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 609.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 598.70 Tm (9d5f3bc584adb0093d6c9befcd4d2a104e2756119c3a5c) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 587.50 Tm (c4f987fdb9144fb686 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 576.60 m 551.00 576.60 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 563.30 Tm (E034 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 563.30 Tm (...5a90c416e44700920474daac55bf6d/system@7c7404) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 552.10 Tm (cf2c5b4825a60db4f79f3f1a01-000000000000331b-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 540.90 Tm (065dd8d8250a5f.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 563.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 552.10 Tm (099a5a6d9207b052b845b4c00b913cec92cbb226d47fd5) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 540.90 Tm (8ed97469b9a1a9e0ed | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 530.00 m 551.00 530.00 l S
+0.970 0.980 0.990 rg 44.00 483.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 516.70 Tm (E035 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 516.70 Tm (...5a90c416e44700920474daac55bf6d/system@8f411b) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 505.50 Tm (2adca74d1eb53e3d787aa960d7-000000000000a2d1-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 494.30 Tm (065edd81aa7764.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 516.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 505.50 Tm (605a68b68e4d53fb7436226a158cb5c226de2541de0bea) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 494.30 Tm (e9089a318888eb8e23 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 483.40 m 551.00 483.40 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 470.10 Tm (E036 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 470.10 Tm (...5a90c416e44700920474daac55bf6d/system@b66c73) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 458.90 Tm (ff981148dd9ce091d5abc8a11d-0000000000005cd8-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 447.70 Tm (065df71cc8bab7.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 470.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 458.90 Tm (099c5f0b57485fafadcd609294495a8969cd0aa7130825) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 447.70 Tm (6eb77f160a4f52d8b9 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 436.80 m 551.00 436.80 l S
+0.970 0.980 0.990 rg 44.00 390.20 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 423.50 Tm (E037 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 423.50 Tm (...5a90c416e44700920474daac55bf6d/system@ba8ccf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 412.30 Tm (636cdc4417ac92580c00e72935-0000000000009863-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 401.10 Tm (065ec0ed8bafcb.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 423.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 412.30 Tm (c2f9e3095addb140f7b96c0f1d980df36ac311a4630f6e) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 401.10 Tm (ea0cdb8d595f3846e7 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 390.20 m 551.00 390.20 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 376.90 Tm (E038 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 376.90 Tm (...5a90c416e44700920474daac55bf6d/system@c2d454) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 365.70 Tm (ec3f6d407c9c2877cf4a0584f8-0000000000008efb-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 354.50 Tm (065eb5f8290ddf.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 376.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 365.70 Tm (8dbfd791525e3eee10f2c65e805040b6869bacbec9e4e9) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 354.50 Tm (80beaffc9d9153f4ca | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 343.60 m 551.00 343.60 l S
+0.970 0.980 0.990 rg 44.00 297.00 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 330.30 Tm (E039 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 330.30 Tm (...5a90c416e44700920474daac55bf6d/system@c494d8) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 319.10 Tm (2fa74f4b1c9398fbc5944f4d27-000000000000edcf-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 307.90 Tm (065ef75318d2ea.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 330.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 319.10 Tm (3d17b5ea6e3d1b91de2301a8b084c8e6d73cde7ec45e4f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 307.90 Tm (74ea1d8c3f3aa64bed | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 297.00 m 551.00 297.00 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 283.70 Tm (E040 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 283.70 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 272.50 Tm (6d/user-1000.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 283.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 272.50 Tm (b160d7f96317927eeafc9530348bdc41b6fb082caf6014) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 261.30 Tm (d846b4dcda2dfaec11 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 250.40 m 551.00 250.40 l S
+0.970 0.980 0.990 rg 44.00 203.80 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 237.10 Tm (E041 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 237.10 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 225.90 Tm (6d/user-1000@00065dd999c92012-925933c92657a0aa) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 214.70 Tm (.journal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 237.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 225.90 Tm (81afd3b187b3cf0c9f01e076b60638273b6443f7e63458) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 214.70 Tm (20023f9bfe5948a68d | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 203.80 m 551.00 203.80 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 190.50 Tm (E042 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 190.50 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 179.30 Tm (6d/user-1000@00065dd9bd31a76f-5a3e25633d19e640) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 168.10 Tm (.journal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 190.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 179.30 Tm (0dfd2af50519855108b1de2cafef58cc935b57cacae974) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 168.10 Tm (539fa6184ad07fbd07 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 157.20 m 551.00 157.20 l S
+0.970 0.980 0.990 rg 44.00 110.60 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 143.90 Tm (E043 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 143.90 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 132.70 Tm (6d/user-1000@00065dda21878652-75d7e77e2c36d485) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 121.50 Tm (.journal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 143.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 132.70 Tm (78f2845602daab84f121ccfcd560a5065686725c52f90e) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 121.50 Tm (45822e14932dcd48b3 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 110.60 m 551.00 110.60 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 97.30 Tm (E044 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 97.30 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 86.10 Tm (6d/user-1000@00065e2a8eb86d86-23663a92271eeda1) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 74.90 Tm (.journal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 97.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 86.10 Tm (90e08da6fa2e52ca0ea453771dd3428b0290e526502593) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 74.90 Tm (1c05d045ebae6c7faa | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 64.00 m 551.00 64.00 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 9 OF 16) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 12602 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (REF / TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 774.00 Tm (FILE OR DIRECTORY) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 362.00 774.00 Tm (INTEGRITY / SIZE) Tj ET
+0.970 0.980 0.990 rg 44.00 716.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.70 Tm (E045 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 749.70 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 738.50 Tm (6d/user-1000@00065eddbb79824c-ee72c2a5644d0ff1) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 727.30 Tm (.journal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 749.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 738.50 Tm (9fd18b9603f66cbca931a2c74c6c578b7bb2ce5a71487d) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 727.30 Tm (b2c98a8575216e01d0 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.10 Tm (E046 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 703.10 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 691.90 Tm (6d/user-1000@00065ef71a548038-800de6e265a6e141) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 680.70 Tm (.journal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 703.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 691.90 Tm (1f534aa9a0fdc1cbac249f643f939f0987f072ec89c622) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 680.70 Tm (d9c0a47be6f572df6e | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+0.970 0.980 0.990 rg 44.00 623.20 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.50 Tm (E047 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 656.50 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 645.30 Tm (6d/user-1000@00065ef727cbcdc1-86fcfa4bd6622e93) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 634.10 Tm (.journal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 656.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 645.30 Tm (af8c14c62ef5315f826a5e58dbc2746d6fea536860011f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 634.10 Tm (084195c6a700f27f4d | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 623.20 m 551.00 623.20 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 609.90 Tm (E048 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 609.90 Tm (/var/log/journal/825a90c416e44700920474daac55bf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 598.70 Tm (6d/user-1000@00065f1057ece46c-cdf60a660890e31b) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 587.50 Tm (.journal~) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 609.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 598.70 Tm (e83586c584c98722e1c8460335e95d2a4a1588448639fd) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 587.50 Tm (b73f2140ebee5f29d8 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 576.60 m 551.00 576.60 l S
+0.970 0.980 0.990 rg 44.00 530.00 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 563.30 Tm (E049 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 563.30 Tm (...0c416e44700920474daac55bf6d/user-1000@0b729d) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 552.10 Tm (280cba4a89805c8cddcd1cd610-000000000000843c-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 540.90 Tm (065e2a8eb86885.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 563.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 552.10 Tm (6b486161a478dab6c5b216414acc3179a22e2995161c42) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 540.90 Tm (0f7567d7d67cd27c90 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 530.00 m 551.00 530.00 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 516.70 Tm (E050 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 516.70 Tm (...0c416e44700920474daac55bf6d/user-1000@1bacb3) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 505.50 Tm (ba137b49f8810567c02872795a-000000000000e57e-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 494.30 Tm (065ef727cbc8bf.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 516.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 505.50 Tm (169ecfc77beb97ec5c303603043a925d69fd03621acb2d) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 494.30 Tm (25387debe55bab36db | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 483.40 m 551.00 483.40 l S
+0.970 0.980 0.990 rg 44.00 436.80 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 470.10 Tm (E051 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 470.10 Tm (...0c416e44700920474daac55bf6d/user-1000@1d7f0f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 458.90 Tm (a547204d62bc998a11f990341f-0000000000002e76-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 447.70 Tm (06174222503f43.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 470.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 458.90 Tm (e30536643038843c8b1a9447034cb85c92a3802d3bfd6b) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 447.70 Tm (d33d097c8bf30e65a3 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 436.80 m 551.00 436.80 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 423.50 Tm (E052 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 423.50 Tm (...0c416e44700920474daac55bf6d/user-1000@38ed12) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 412.30 Tm (1971a3412395710ad5306834e0-0000000000001c7f-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 401.10 Tm (06174208367197.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 423.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 412.30 Tm (8719a0a02159cc28d3ae150a11fd688c1272f6a42a840c) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 401.10 Tm (660eebb7256d8310ac | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 390.20 m 551.00 390.20 l S
+0.970 0.980 0.990 rg 44.00 343.60 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 376.90 Tm (E053 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 376.90 Tm (...0c416e44700920474daac55bf6d/user-1000@4a7a5f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 365.70 Tm (028f394b6fb8a7be536da996f1-00000000000012be-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 354.50 Tm (061741f90773f3.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 376.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 365.70 Tm (428a427c93986b01f36d9bda5d82b188087ba6e876d00a) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 354.50 Tm (ad8344d4f17bac2508 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 343.60 m 551.00 343.60 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 330.30 Tm (E054 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 330.30 Tm (...0c416e44700920474daac55bf6d/user-1000@4e6986) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 319.10 Tm (e116664822baffa58f0024aa4d-000000000000bcbf-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 307.90 Tm (065eddbb797913.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 330.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 319.10 Tm (85f79d4f67edb8aeb1a9b0584403454e394ccca846259b) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 307.90 Tm (e9773b762d6825cf53 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 297.00 m 551.00 297.00 l S
+0.970 0.980 0.990 rg 44.00 250.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 283.70 Tm (E055 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 283.70 Tm (...0c416e44700920474daac55bf6d/user-1000@54be78) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 272.50 Tm (4c9e4a4f8ead15ccc59f0a0b97-00000000000023bc-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 261.30 Tm (06174212afcacf.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 283.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 272.50 Tm (6106feb21874f75b21c37a45b7636dc2d886d235386e78) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 261.30 Tm (d1972ffeced38b9138 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 250.40 m 551.00 250.40 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 237.10 Tm (E056 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 237.10 Tm (...0c416e44700920474daac55bf6d/user-1000@60c43f) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 225.90 Tm (77d51b42a98c36588f520349a9-000000000000530f-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 214.70 Tm (065dda2187848e.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 237.10 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 225.90 Tm (0f8f90fdf59f3ed1da21f0bcf1f7c54f17ad0dc612ec00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 214.70 Tm (1c8482215a4aa4a466 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 203.80 m 551.00 203.80 l S
+0.970 0.980 0.990 rg 44.00 157.20 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 190.50 Tm (E057 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 190.50 Tm (...0c416e44700920474daac55bf6d/user-1000@769293) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 179.30 Tm (9644a245e9bd79087bbdd21184-00000000000008bd-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 168.10 Tm (0617419c78cd20.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 190.50 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 179.30 Tm (2c8739ff260a2ad416d0d5470d2cd6bc44dd2805b08e51) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 168.10 Tm (aff19d20c46d150307 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 157.20 m 551.00 157.20 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 143.90 Tm (E058 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 143.90 Tm (...0c416e44700920474daac55bf6d/user-1000@ba8ccf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 132.70 Tm (636cdc4417ac92580c00e72935-0000000000009e15-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 121.50 Tm (065ec0f0008249.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 143.90 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 132.70 Tm (c3c62731cd88e558e3ba8b1d136151012dc3388db7dddb) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 121.50 Tm (13da87b8c3989c6d67 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 110.60 m 551.00 110.60 l S
+0.970 0.980 0.990 rg 44.00 64.00 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 97.30 Tm (E059 System journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 97.30 Tm (...0c416e44700920474daac55bf6d/user-1000@c2d454) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 86.10 Tm (ec3f6d407c9c2877cf4a0584f8-0000000000009494-00) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 74.90 Tm (065eb5fb943800.journal) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 97.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 86.10 Tm (1dd63cfd986108e18a091cee2f30c87f531b18f6ccc5d6) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 74.90 Tm (84673f8ec72e820642 | 8388608 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 64.00 m 551.00 64.00 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 10 OF 16) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 10564 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (REF / TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 774.00 Tm (FILE OR DIRECTORY) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 362.00 774.00 Tm (INTEGRITY / SIZE) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.70 Tm (E060 Packet capture) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 749.70 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 749.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 738.50 Tm (0669763afa6cce06a5cf86bdab0dadd2a4b1100a31f35a) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 727.30 Tm (ef3f89ccc92e537329 | 6760 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 685.00 Tm (Appendix B  Finding index) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 674.40 m 551.00 674.40 l S
+0.090 0.160 0.240 rg 44.00 639.40 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 650.40 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 650.40 Tm (FINDING) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 316.00 650.40 Tm (LEVEL / SOURCE / TIME) Tj ET
+0.970 0.980 0.990 rg 44.00 615.20 507.00 24.20 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 626.20 Tm (F00001) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 626.20 Tm (Evidence timezone: America/New_York) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 626.20 Tm (context / confirmed. /usr/share/zoneinfo/America/New_York) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 615.20 m 551.00 615.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 602.00 Tm (F00002) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 602.00 Tm (apt install: wireguard-tools) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 602.00 Tm (presence / confirmed. /var/log/apt/history.log @ line 57 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 590.80 Tm (2026-10-15T04:56:29Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 579.80 m 551.00 579.80 l S
+0.970 0.980 0.990 rg 44.00 544.40 507.00 35.40 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 566.60 Tm (F00003) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 566.60 Tm (dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 566.60 Tm (presence / confirmed. /var/log/dpkg.log @ line 11844 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 555.40 Tm (2026-10-15T04:56:34Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 544.40 m 551.00 544.40 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 531.20 Tm (F00004) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 531.20 Tm (dpkg status: wireguard-tools 1.0.20210914-1ubuntu4) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 520.00 Tm (\(install ok installed\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 531.20 Tm (presence / confirmed. /var/lib/dpkg/status) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 509.00 m 551.00 509.00 l S
+0.970 0.980 0.990 rg 44.00 473.60 507.00 35.40 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 495.80 Tm (F00005) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 495.80 Tm (dpkg file list for wireguard-tools \(mtime ~ install/upgrade) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 484.60 Tm (time\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 495.80 Tm (presence / probable. /var/lib/dpkg/info/wireguard-tools.list |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 484.60 Tm (2026-10-15T04:56:34.702175Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 473.60 m 551.00 473.60 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 460.40 Tm (F00006) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 460.40 Tm (/etc/wireguard directory exists) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 460.40 Tm (presence / confirmed. /etc/wireguard | 2024-04-08T16:22:11Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 449.40 m 551.00 449.40 l S
+0.970 0.980 0.990 rg 44.00 402.80 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 436.20 Tm (F00007) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 436.20 Tm (WireGuard wg-quick configuration 'wg-lab') Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 436.20 Tm (configuration / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 425.00 Tm (/tmp/wg-netlab-20261030-223825/evidence/etc/wireguard/wg-l) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 413.80 Tm (ab.conf | 2026-10-30T15:38:33.539272Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 402.80 m 551.00 402.80 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 389.60 Tm (F00008) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 389.60 Tm (Binary present: /usr/bin/wg) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 389.60 Tm (presence / confirmed. /usr/bin/wg | 2024-04-08T16:22:11Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 378.60 m 551.00 378.60 l S
+0.970 0.980 0.990 rg 44.00 354.40 507.00 24.20 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 365.40 Tm (F00009) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 365.40 Tm (Binary present: /usr/bin/wg-quick) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 365.40 Tm (presence / confirmed. /usr/bin/wg-quick | 2024-04-08T16:22:11Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 354.40 m 551.00 354.40 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 341.20 Tm (F00010) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 341.20 Tm (Journal file coverage: system.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 341.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 330.00 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system.jo) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 318.80 Tm (urnal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 307.80 m 551.00 307.80 l S
+0.970 0.980 0.990 rg 44.00 261.20 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 294.60 Tm (F00011) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 294.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 283.40 Tm (system@0668a2bd1235483b95449346c8673c2b-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 272.20 Tm (0c86c-00065ede4329a52d.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 294.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 283.40 Tm (...5a90c416e44700920474daac55bf6d/system@0668a2bd1235483b95) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 272.20 Tm (449346c8673c2b-000000000000c86c-00065ede4329a52d.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 261.20 m 551.00 261.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 248.00 Tm (F00012) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 248.00 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 236.80 Tm (system@0b729d280cba4a89805c8cddcd1cd610-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 225.60 Tm (07e53-00065e2a77e6d4bc.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 248.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 236.80 Tm (...5a90c416e44700920474daac55bf6d/system@0b729d280cba4a8980) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 225.60 Tm (5c8cddcd1cd610-0000000000007e53-00065e2a77e6d4bc.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 214.60 m 551.00 214.60 l S
+0.970 0.980 0.990 rg 44.00 168.00 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 201.40 Tm (F00013) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 201.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 190.20 Tm (system@1d7f0fa547204d62bc998a11f990341f-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 179.00 Tm (028f0-000617422093e9a2.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 201.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 190.20 Tm (...5a90c416e44700920474daac55bf6d/system@1d7f0fa547204d62bc) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 179.00 Tm (998a11f990341f-00000000000028f0-000617422093e9a2.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 168.00 m 551.00 168.00 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 154.80 Tm (F00014) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 154.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 143.60 Tm (system@1d7f0fa547204d62bc998a11f990341f-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 132.40 Tm (02e77-000617422251f417.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 154.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 143.60 Tm (...5a90c416e44700920474daac55bf6d/system@1d7f0fa547204d62bc) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 132.40 Tm (998a11f990341f-0000000000002e77-000617422251f417.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 121.40 m 551.00 121.40 l S
+0.970 0.980 0.990 rg 44.00 74.80 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 108.20 Tm (F00015) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 108.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 97.00 Tm (system@38ed121971a3412395710ad5306834e0-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 85.80 Tm (0172e-00061742074c08de.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 108.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 97.00 Tm (...5a90c416e44700920474daac55bf6d/system@38ed121971a3412395) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 85.80 Tm (710ad5306834e0-000000000000172e-00061742074c08de.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 74.80 m 551.00 74.80 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 11 OF 16) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 12628 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 774.00 Tm (FINDING) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 316.00 774.00 Tm (LEVEL / SOURCE / TIME) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.80 Tm (F00016) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 749.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 738.60 Tm (system@38ed121971a3412395710ad5306834e0-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 727.40 Tm (01c80-000617420837dc55.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 749.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 738.60 Tm (...5a90c416e44700920474daac55bf6d/system@38ed121971a3412395) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 727.40 Tm (710ad5306834e0-0000000000001c80-000617420837dc55.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+0.970 0.980 0.990 rg 44.00 669.80 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.20 Tm (F00017) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 703.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 692.00 Tm (system@4a7a5f028f394b6fb8a7be536da996f1-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 680.80 Tm (00d72-00061741f83bbbc1.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 703.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 692.00 Tm (...5a90c416e44700920474daac55bf6d/system@4a7a5f028f394b6fb8) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 680.80 Tm (a7be536da996f1-0000000000000d72-00061741f83bbbc1.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.60 Tm (F00018) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 656.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 645.40 Tm (system@4a7a5f028f394b6fb8a7be536da996f1-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 634.20 Tm (012bf-00061741f909278e.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 656.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 645.40 Tm (...5a90c416e44700920474daac55bf6d/system@4a7a5f028f394b6fb8) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 634.20 Tm (a7be536da996f1-00000000000012bf-00061741f909278e.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 623.20 m 551.00 623.20 l S
+0.970 0.980 0.990 rg 44.00 576.60 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 610.00 Tm (F00019) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 610.00 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 598.80 Tm (system@54be784c9e4a4f8ead15ccc59f0a0b97-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 587.60 Tm (01eaa-000617420b3c8642.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 610.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 598.80 Tm (...5a90c416e44700920474daac55bf6d/system@54be784c9e4a4f8ead) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 587.60 Tm (15ccc59f0a0b97-0000000000001eaa-000617420b3c8642.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 576.60 m 551.00 576.60 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 563.40 Tm (F00020) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 563.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 552.20 Tm (system@54be784c9e4a4f8ead15ccc59f0a0b97-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 541.00 Tm (023bd-0006174212b194ee.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 563.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 552.20 Tm (...5a90c416e44700920474daac55bf6d/system@54be784c9e4a4f8ead) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 541.00 Tm (15ccc59f0a0b97-00000000000023bd-0006174212b194ee.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 530.00 m 551.00 530.00 l S
+0.970 0.980 0.990 rg 44.00 483.40 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 516.80 Tm (F00021) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 516.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 505.60 Tm (system@60c43f77d51b42a98c36588f520349a9-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 494.40 Tm (04d9a-00065dda204b81ac.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 516.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 505.60 Tm (...5a90c416e44700920474daac55bf6d/system@60c43f77d51b42a98c) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 494.40 Tm (36588f520349a9-0000000000004d9a-00065dda204b81ac.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 483.40 m 551.00 483.40 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 470.20 Tm (F00022) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 470.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 459.00 Tm (system@7692939644a245e9bd79087bbdd21184-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 447.80 Tm (00257-0006174197c575b1.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 470.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 459.00 Tm (...5a90c416e44700920474daac55bf6d/system@7692939644a245e9bd) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 447.80 Tm (79087bbdd21184-0000000000000257-0006174197c575b1.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 436.80 m 551.00 436.80 l S
+0.970 0.980 0.990 rg 44.00 390.20 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 423.60 Tm (F00023) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 423.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 412.40 Tm (system@7c7404cf2c5b4825a60db4f79f3f1a01-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 401.20 Tm (0331b-00065dd8d8250a5f.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 423.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 412.40 Tm (...5a90c416e44700920474daac55bf6d/system@7c7404cf2c5b4825a6) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 401.20 Tm (0db4f79f3f1a01-000000000000331b-00065dd8d8250a5f.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 390.20 m 551.00 390.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 377.00 Tm (F00024) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 377.00 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 365.80 Tm (system@8f411b2adca74d1eb53e3d787aa960d7-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 354.60 Tm (0a2d1-00065edd81aa7764.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 377.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 365.80 Tm (...5a90c416e44700920474daac55bf6d/system@8f411b2adca74d1eb5) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 354.60 Tm (3e3d787aa960d7-000000000000a2d1-00065edd81aa7764.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 343.60 m 551.00 343.60 l S
+0.970 0.980 0.990 rg 44.00 297.00 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 330.40 Tm (F00025) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 330.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 319.20 Tm (system@b66c73ff981148dd9ce091d5abc8a11d-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 308.00 Tm (05cd8-00065df71cc8bab7.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 330.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 319.20 Tm (...5a90c416e44700920474daac55bf6d/system@b66c73ff981148dd9c) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 308.00 Tm (e091d5abc8a11d-0000000000005cd8-00065df71cc8bab7.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 297.00 m 551.00 297.00 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 283.80 Tm (F00026) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 283.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 272.60 Tm (system@ba8ccf636cdc4417ac92580c00e72935-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 261.40 Tm (09863-00065ec0ed8bafcb.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 283.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 272.60 Tm (...5a90c416e44700920474daac55bf6d/system@ba8ccf636cdc4417ac) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 261.40 Tm (92580c00e72935-0000000000009863-00065ec0ed8bafcb.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 250.40 m 551.00 250.40 l S
+0.970 0.980 0.990 rg 44.00 203.80 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 237.20 Tm (F00027) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 237.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 226.00 Tm (system@c2d454ec3f6d407c9c2877cf4a0584f8-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 214.80 Tm (08efb-00065eb5f8290ddf.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 237.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 226.00 Tm (...5a90c416e44700920474daac55bf6d/system@c2d454ec3f6d407c9c) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 214.80 Tm (2877cf4a0584f8-0000000000008efb-00065eb5f8290ddf.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 203.80 m 551.00 203.80 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 190.60 Tm (F00028) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 190.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 179.40 Tm (system@c494d82fa74f4b1c9398fbc5944f4d27-00000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 168.20 Tm (0edcf-00065ef75318d2ea.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 190.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 179.40 Tm (...5a90c416e44700920474daac55bf6d/system@c494d82fa74f4b1c93) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 168.20 Tm (98fbc5944f4d27-000000000000edcf-00065ef75318d2ea.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 157.20 m 551.00 157.20 l S
+0.970 0.980 0.990 rg 44.00 110.60 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 144.00 Tm (F00029) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 144.00 Tm (Journal file coverage: user-1000.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 144.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 132.80 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 121.60 Tm (journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 110.60 m 551.00 110.60 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 97.40 Tm (F00030) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 97.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 86.20 Tm (user-1000@0b729d280cba4a89805c8cddcd1cd610-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 75.00 Tm (000843c-00065e2a8eb86885.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 97.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 86.20 Tm (...0c416e44700920474daac55bf6d/user-1000@0b729d280cba4a8980) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 75.00 Tm (5c8cddcd1cd610-000000000000843c-00065e2a8eb86885.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 64.00 m 551.00 64.00 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 12 OF 16) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 12371 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 774.00 Tm (FINDING) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 316.00 774.00 Tm (LEVEL / SOURCE / TIME) Tj ET
+0.970 0.980 0.990 rg 44.00 716.40 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.80 Tm (F00031) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 749.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 738.60 Tm (user-1000@1bacb3ba137b49f8810567c02872795a-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 727.40 Tm (000e57e-00065ef727cbc8bf.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 749.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 738.60 Tm (...0c416e44700920474daac55bf6d/user-1000@1bacb3ba137b49f881) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 727.40 Tm (0567c02872795a-000000000000e57e-00065ef727cbc8bf.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.20 Tm (F00032) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 703.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 692.00 Tm (user-1000@1d7f0fa547204d62bc998a11f990341f-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 680.80 Tm (0002e76-0006174222503f43.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 703.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 692.00 Tm (...0c416e44700920474daac55bf6d/user-1000@1d7f0fa547204d62bc) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 680.80 Tm (998a11f990341f-0000000000002e76-0006174222503f43.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+0.970 0.980 0.990 rg 44.00 623.20 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.60 Tm (F00033) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 656.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 645.40 Tm (user-1000@38ed121971a3412395710ad5306834e0-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 634.20 Tm (0001c7f-0006174208367197.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 656.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 645.40 Tm (...0c416e44700920474daac55bf6d/user-1000@38ed121971a3412395) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 634.20 Tm (710ad5306834e0-0000000000001c7f-0006174208367197.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 623.20 m 551.00 623.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 610.00 Tm (F00034) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 610.00 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 598.80 Tm (user-1000@4a7a5f028f394b6fb8a7be536da996f1-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 587.60 Tm (00012be-00061741f90773f3.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 610.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 598.80 Tm (...0c416e44700920474daac55bf6d/user-1000@4a7a5f028f394b6fb8) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 587.60 Tm (a7be536da996f1-00000000000012be-00061741f90773f3.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 576.60 m 551.00 576.60 l S
+0.970 0.980 0.990 rg 44.00 530.00 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 563.40 Tm (F00035) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 563.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 552.20 Tm (user-1000@4e6986e116664822baffa58f0024aa4d-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 541.00 Tm (000bcbf-00065eddbb797913.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 563.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 552.20 Tm (...0c416e44700920474daac55bf6d/user-1000@4e6986e116664822ba) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 541.00 Tm (ffa58f0024aa4d-000000000000bcbf-00065eddbb797913.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 530.00 m 551.00 530.00 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 516.80 Tm (F00036) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 516.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 505.60 Tm (user-1000@54be784c9e4a4f8ead15ccc59f0a0b97-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 494.40 Tm (00023bc-0006174212afcacf.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 516.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 505.60 Tm (...0c416e44700920474daac55bf6d/user-1000@54be784c9e4a4f8ead) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 494.40 Tm (15ccc59f0a0b97-00000000000023bc-0006174212afcacf.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 483.40 m 551.00 483.40 l S
+0.970 0.980 0.990 rg 44.00 436.80 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 470.20 Tm (F00037) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 470.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 459.00 Tm (user-1000@60c43f77d51b42a98c36588f520349a9-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 447.80 Tm (000530f-00065dda2187848e.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 470.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 459.00 Tm (...0c416e44700920474daac55bf6d/user-1000@60c43f77d51b42a98c) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 447.80 Tm (36588f520349a9-000000000000530f-00065dda2187848e.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 436.80 m 551.00 436.80 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 423.60 Tm (F00038) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 423.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 412.40 Tm (user-1000@7692939644a245e9bd79087bbdd21184-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 401.20 Tm (00008bd-000617419c78cd20.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 423.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 412.40 Tm (...0c416e44700920474daac55bf6d/user-1000@7692939644a245e9bd) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 401.20 Tm (79087bbdd21184-00000000000008bd-000617419c78cd20.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 390.20 m 551.00 390.20 l S
+0.970 0.980 0.990 rg 44.00 343.60 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 377.00 Tm (F00039) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 377.00 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 365.80 Tm (user-1000@ba8ccf636cdc4417ac92580c00e72935-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 354.60 Tm (0009e15-00065ec0f0008249.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 377.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 365.80 Tm (...0c416e44700920474daac55bf6d/user-1000@ba8ccf636cdc4417ac) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 354.60 Tm (92580c00e72935-0000000000009e15-00065ec0f0008249.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 343.60 m 551.00 343.60 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 330.40 Tm (F00040) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 330.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 319.20 Tm (user-1000@c2d454ec3f6d407c9c2877cf4a0584f8-000000000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 308.00 Tm (0009494-00065eb5fb943800.journal) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 330.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 319.20 Tm (...0c416e44700920474daac55bf6d/user-1000@c2d454ec3f6d407c9c) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 308.00 Tm (2877cf4a0584f8-0000000000009494-00065eb5fb943800.journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 297.00 m 551.00 297.00 l S
+0.970 0.980 0.990 rg 44.00 250.40 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 283.80 Tm (F00041) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 283.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 272.60 Tm (system@00065dd999c56488-06bad5d0508fe677.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 283.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 272.60 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 261.40 Tm (0065dd999c56488-06bad5d0508fe677.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 250.40 m 551.00 250.40 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 237.20 Tm (F00042) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 237.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 226.00 Tm (system@00065dd9bba7ceea-4ed5c9e7523e2d20.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 237.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 226.00 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 214.80 Tm (0065dd9bba7ceea-4ed5c9e7523e2d20.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 203.80 m 551.00 203.80 l S
+0.970 0.980 0.990 rg 44.00 157.20 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 190.60 Tm (F00043) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 190.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 179.40 Tm (system@00065dda204eb686-334e7939e772abd1.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 190.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 179.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 168.20 Tm (0065dda204eb686-334e7939e772abd1.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 157.20 m 551.00 157.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 144.00 Tm (F00044) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 144.00 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 132.80 Tm (system@00065df71ccc8505-f6d40eadd1cc71a3.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 144.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 132.80 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 121.60 Tm (0065df71ccc8505-f6d40eadd1cc71a3.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 110.60 m 551.00 110.60 l S
+0.970 0.980 0.990 rg 44.00 64.00 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 97.40 Tm (F00045) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 97.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 86.20 Tm (system@00065e2a77ef741c-707138a3278b9fa2.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 97.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 86.20 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 75.00 Tm (0065e2a77ef741c-707138a3278b9fa2.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 64.00 m 551.00 64.00 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 13 OF 16) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 11150 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 774.00 Tm (FINDING) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 316.00 774.00 Tm (LEVEL / SOURCE / TIME) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.80 Tm (F00046) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 749.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 738.60 Tm (system@00065ec0ed92666d-e97d58f62ea67a7a.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 749.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 738.60 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 727.40 Tm (0065ec0ed92666d-e97d58f62ea67a7a.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+0.970 0.980 0.990 rg 44.00 669.80 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.20 Tm (F00047) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 703.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 692.00 Tm (system@00065edd81b1f18f-95d29e41ce1360b9.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 703.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 692.00 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 680.80 Tm (0065edd81b1f18f-95d29e41ce1360b9.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.60 Tm (F00048) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 656.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 645.40 Tm (system@00065edda44da33e-4c187de2f683bef6.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 656.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 645.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 634.20 Tm (0065edda44da33e-4c187de2f683bef6.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 623.20 m 551.00 623.20 l S
+0.970 0.980 0.990 rg 44.00 576.60 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 610.00 Tm (F00049) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 610.00 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 598.80 Tm (system@00065eddb25f34f1-9917a7fb31d7697e.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 610.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 598.80 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 587.60 Tm (0065eddb25f34f1-9917a7fb31d7697e.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 576.60 m 551.00 576.60 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 563.40 Tm (F00050) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 563.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 552.20 Tm (system@00065ede432f1e50-0ad6e4e191c11f3c.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 563.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 552.20 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 541.00 Tm (0065ede432f1e50-0ad6e4e191c11f3c.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 530.00 m 551.00 530.00 l S
+0.970 0.980 0.990 rg 44.00 483.40 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 516.80 Tm (F00051) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 516.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 505.60 Tm (system@00065ede8c34a621-041ac2fbdeb09d0b.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 516.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 505.60 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 494.40 Tm (0065ede8c34a621-041ac2fbdeb09d0b.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 483.40 m 551.00 483.40 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 470.20 Tm (F00052) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 470.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 459.00 Tm (system@00065ef6fcb05961-4965a38994898b17.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 470.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 459.00 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 447.80 Tm (0065ef6fcb05961-4965a38994898b17.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 436.80 m 551.00 436.80 l S
+0.970 0.980 0.990 rg 44.00 390.20 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 423.60 Tm (F00053) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 423.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 412.40 Tm (system@00065ef71fd7559c-631454cffb16dc6c.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 423.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 412.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 401.20 Tm (0065ef71fd7559c-631454cffb16dc6c.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 390.20 m 551.00 390.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 377.00 Tm (F00054) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 377.00 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 365.80 Tm (system@00065ef75320c8c7-1689392237516516.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 377.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 365.80 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 354.60 Tm (0065ef75320c8c7-1689392237516516.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 343.60 m 551.00 343.60 l S
+0.970 0.980 0.990 rg 44.00 297.00 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 330.40 Tm (F00055) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 330.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 319.20 Tm (system@00065f104ca5eeb3-7c664629d1f5ab7f.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 330.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 319.20 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 308.00 Tm (0065f104ca5eeb3-7c664629d1f5ab7f.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 297.00 m 551.00 297.00 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 283.80 Tm (F00056) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 283.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 272.60 Tm (user-1000@00065dd999c92012-925933c92657a0aa.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 283.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 272.60 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 261.40 Tm (@00065dd999c92012-925933c92657a0aa.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 250.40 m 551.00 250.40 l S
+0.970 0.980 0.990 rg 44.00 203.80 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 237.20 Tm (F00057) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 237.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 226.00 Tm (user-1000@00065dd9bd31a76f-5a3e25633d19e640.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 237.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 226.00 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 214.80 Tm (@00065dd9bd31a76f-5a3e25633d19e640.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 203.80 m 551.00 203.80 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 190.60 Tm (F00058) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 190.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 179.40 Tm (user-1000@00065dda21878652-75d7e77e2c36d485.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 190.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 179.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 168.20 Tm (@00065dda21878652-75d7e77e2c36d485.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 157.20 m 551.00 157.20 l S
+0.970 0.980 0.990 rg 44.00 110.60 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 144.00 Tm (F00059) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 144.00 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 132.80 Tm (user-1000@00065e2a8eb86d86-23663a92271eeda1.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 144.00 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 132.80 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 121.60 Tm (@00065e2a8eb86d86-23663a92271eeda1.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 110.60 m 551.00 110.60 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 97.40 Tm (F00060) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 97.40 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 86.20 Tm (user-1000@00065eddbb79824c-ee72c2a5644d0ff1.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 97.40 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 86.20 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 75.00 Tm (@00065eddbb79824c-ee72c2a5644d0ff1.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 64.00 m 551.00 64.00 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 14 OF 16) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 10308 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 774.00 Tm (FINDING) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 316.00 774.00 Tm (LEVEL / SOURCE / TIME) Tj ET
+0.970 0.980 0.990 rg 44.00 716.40 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.80 Tm (F00061) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 749.80 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 738.60 Tm (user-1000@00065ef71a548038-800de6e265a6e141.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 749.80 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 738.60 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 727.40 Tm (@00065ef71a548038-800de6e265a6e141.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.20 Tm (F00062) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 703.20 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 692.00 Tm (user-1000@00065ef727cbcdc1-86fcfa4bd6622e93.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 703.20 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 692.00 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 680.80 Tm (@00065ef727cbcdc1-86fcfa4bd6622e93.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+0.970 0.980 0.990 rg 44.00 623.20 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.60 Tm (F00063) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 656.60 Tm (Journal file coverage:) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 645.40 Tm (user-1000@00065f1057ece46c-cdf60a660890e31b.journal~) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 656.60 Tm (context / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 645.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/user-1000) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 634.20 Tm (@00065f1057ece46c-cdf60a660890e31b.journal~) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 623.20 m 551.00 623.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 610.00 Tm (F00064) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 610.00 Tm (systemd journal parsed: 54 file\(s\), 65659 entries, 152) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 598.80 Tm (keyword candidate\(s\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 610.00 Tm (context / confirmed. /var/log/journal) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 587.80 m 551.00 587.80 l S
+0.970 0.980 0.990 rg 44.00 541.20 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 574.60 Tm (F00065) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 574.60 Tm (WireGuard kernel module 1.0.0 loaded) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 574.60 Tm (presence / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 563.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system.jo) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 552.20 Tm (urnal @ offset 0x4b2f08 seq 65653 | 2026-10-30T15:25:59.243120Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 541.20 m 551.00 541.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 528.00 Tm (F00066) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 528.00 Tm (WireGuard kernel module 1.0.0 loaded) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 528.00 Tm (presence / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 516.80 Tm (...5a90c416e44700920474daac55bf6d/system@60c43f77d51b42a98c) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 505.60 Tm (36588f520349a9-0000000000004d9a-00065dda204b81ac.journal @) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 494.40 Tm (offset 0x4b77b0 seq 22162 | 2026-10-15T07:18:50.145456Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 483.40 m 551.00 483.40 l S
+0.970 0.980 0.990 rg 44.00 425.60 507.00 57.80 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 470.20 Tm (F00067) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 470.20 Tm (WireGuard kernel module 1.0.0 loaded) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 470.20 Tm (presence / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 459.00 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 447.80 Tm (0065e2a77ef741c-707138a3278b9fa2.journal~ @ offset 0x3c4460) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 436.60 Tm (seq 26284 | 2026-10-16T16:03:55.056584Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 425.60 m 551.00 425.60 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 412.40 Tm (F00068) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 412.40 Tm (WireGuard kernel module 1.0.0 loaded) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 412.40 Tm (presence / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 401.20 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 390.00 Tm (0065edd81b1f18f-95d29e41ce1360b9.journal~ @ offset 0x3e57c8) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 378.80 Tm (seq 41580 | 2026-10-26T16:58:08.951302Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 367.80 m 551.00 367.80 l S
+0.970 0.980 0.990 rg 44.00 310.00 507.00 57.80 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 354.60 Tm (F00069) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 354.60 Tm (WireGuard kernel module 1.0.0 loaded) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 354.60 Tm (presence / confirmed.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 343.40 Tm (/var/log/journal/825a90c416e44700920474daac55bf6d/system@0) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 332.20 Tm (0065f104ca5eeb3-7c664629d1f5ab7f.journal~ @ offset 0x3e7710) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 321.00 Tm (seq 63306 | 2026-10-29T12:00:26.454390Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 310.00 m 551.00 310.00 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 296.80 Tm (F00070) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 296.80 Tm (WireGuard handshake initiation observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 285.60 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 296.80 Tm (handshake / probable.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 285.60 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 4 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 274.40 Tm (2026-10-30T15:38:33.941881Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 263.40 m 551.00 263.40 l S
+0.970 0.980 0.990 rg 44.00 216.80 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 250.20 Tm (F00071) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 250.20 Tm (WireGuard handshake response observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 239.00 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 250.20 Tm (handshake / probable.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 239.00 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 5 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 227.80 Tm (2026-10-30T15:38:33.942759Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 216.80 m 551.00 216.80 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 203.60 Tm (F00072) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 203.60 Tm (WireGuard handshake initiation observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 192.40 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 203.60 Tm (handshake / probable.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 192.40 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 36 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 181.20 Tm (2026-10-30T15:38:58.661843Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 170.20 m 551.00 170.20 l S
+0.970 0.980 0.990 rg 44.00 123.60 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 157.00 Tm (F00073) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 157.00 Tm (WireGuard handshake response observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 145.80 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 157.00 Tm (handshake / probable.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 145.80 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 37 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 134.60 Tm (2026-10-30T15:38:58.667517Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 123.60 m 551.00 123.60 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 110.40 Tm (F00074) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 110.40 Tm (WireGuard keepalive packets observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 99.20 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 110.40 Tm (context / probable.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 99.20 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 6 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 88.00 Tm (2026-10-30T15:38:33.942805Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 77.00 m 551.00 77.00 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 15 OF 16) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 36 0 R >>
+endobj
+36 0 obj
+<< /Length 3122 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 774.00 Tm (FINDING) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 316.00 774.00 Tm (LEVEL / SOURCE / TIME) Tj ET
+0.970 0.980 0.990 rg 44.00 716.40 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.80 Tm (F00075) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 749.80 Tm (WireGuard transport packets observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 738.60 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 749.80 Tm (activity / possible.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 738.60 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 7 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 727.40 Tm (2026-10-30T15:38:34.314842Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 703.20 Tm (F00076) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 703.20 Tm (WireGuard transport packets observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 692.00 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 703.20 Tm (activity / possible.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 692.00 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 8 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 680.80 Tm (2026-10-30T15:38:34.315436Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 669.80 m 551.00 669.80 l S
+0.970 0.980 0.990 rg 44.00 623.20 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 656.60 Tm (F00077) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 656.60 Tm (WireGuard keepalive packets observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 645.40 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 656.60 Tm (context / probable.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 645.40 Tm (.../tmp/wg-netlab-20261030-223825/traffic.pcap @ packet 38 |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 634.20 Tm (2026-10-30T15:38:58.673194Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 623.20 m 551.00 623.20 l S
+BT /F1 8.20 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 607.00 Tm (Source locators, methods, hashes, raw structured fields, and all warnings remain available in case.json and) Tj ET
+BT /F1 8.20 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 594.60 Tm (evidence-manifest.json. This PDF is an explanatory view of those saved records.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE ubuntu-offline-disk-20261030-155319  |  PAGE 16 OF 16) Tj ET
+endstream
+endobj
+xref
+0 37
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000225 00000 n 
+0000000322 00000 n 
+0000000424 00000 n 
+0000000560 00000 n 
+0000008659 00000 n 
+0000008795 00000 n 
+0000017516 00000 n 
+0000017653 00000 n 
+0000027560 00000 n 
+0000027698 00000 n 
+0000036656 00000 n 
+0000036794 00000 n 
+0000046464 00000 n 
+0000046602 00000 n 
+0000054746 00000 n 
+0000054884 00000 n 
+0000065590 00000 n 
+0000065728 00000 n 
+0000078322 00000 n 
+0000078460 00000 n 
+0000090945 00000 n 
+0000091083 00000 n 
+0000103738 00000 n 
+0000103876 00000 n 
+0000114493 00000 n 
+0000114631 00000 n 
+0000127312 00000 n 
+0000127450 00000 n 
+0000139874 00000 n 
+0000140012 00000 n 
+0000151215 00000 n 
+0000151353 00000 n 
+0000161714 00000 n 
+0000161852 00000 n 
+trailer
+<< /Size 37 /Root 1 0 R >>
+startxref
+165026
+%%EOF

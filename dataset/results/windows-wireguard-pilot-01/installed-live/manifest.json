@@ -1,0 +1,45 @@
+﻿{
+    "acquisition_type":  "windows_live",
+    "started_utc":  "2026-11-23T03:34:15.2147402Z",
+    "completed_utc":  "2026-11-23T03:34:27.6599879Z",
+    "memory_status":  "not_requested",
+    "memory_tool_path":  null,
+    "memory_tool_sha256":  null,
+    "files":  [
+                  {
+                      "path":  "diagnostic-log.txt",
+                      "size":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "interface-addresses.json",
+                      "size":  1994,
+                      "sha256":  "35f419968c113ec12880a752f3a5f80a84d9230972bdc4f0aa4ca681b65e4426"
+                  },
+                  {
+                      "path":  "os.json",
+                      "size":  200,
+                      "sha256":  "d05a1a9d71483579c45b543b1a50913387c1eece67a03008bc1994892f6391cf"
+                  },
+                  {
+                      "path":  "routes.json",
+                      "size":  6489,
+                      "sha256":  "4fed3dae88c8aa4cc875b5fe349d0934790e376c74b0c42e72981d0b64313394"
+                  },
+                  {
+                      "path":  "eventlogs\\Application.evtx",
+                      "size":  1118208,
+                      "sha256":  "0c75d293bea6fb6a3c6e176a3c9852a414a19ae59a515f52bcf7061e6839381b"
+                  },
+                  {
+                      "path":  "eventlogs\\System.evtx",
+                      "size":  1118208,
+                      "sha256":  "b3c873df985a47973db05f8b0d41a72d38f14307121f04a6b98dcadfad6a254c"
+                  }
+              ],
+    "warnings":  [
+                     "wireguard /dumplog exited 1",
+                     "WireGuard configuration directory not found or inaccessible."
+                 ],
+    "note":  "Live commands and physical RAM acquisition alter target state. RAM and logs may contain secrets. DPAPI configurations remain encrypted."
+}

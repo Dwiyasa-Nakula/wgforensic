@@ -1,0 +1,532 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 8356 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 19.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 762.00 Tm (WireGuard forensic case) Tj ET
+BT /F1 9.00 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 742.00 Tm (rosenpass-20261103-234948 | linux | Examiner: Forensic Analyst | Case created: 2026-11-03T16:55:02.307214Z) Tj ET
+0.920 0.960 0.970 rg 44.00 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 53.00 701.60 Tm (7) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 53.00 685.30 Tm (FINDINGS) Tj ET
+0.920 0.960 0.970 rg 172.25 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 181.25 701.60 Tm (3) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 181.25 685.30 Tm (EVIDENCE ITEMS) Tj ET
+0.920 0.960 0.970 rg 300.50 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 309.50 701.60 Tm (8) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 309.50 685.30 Tm (TIMELINE EVENTS) Tj ET
+0.920 0.960 0.970 rg 428.75 674.60 122.25 53.00 re f
+BT /F2 19.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 437.75 701.60 Tm (0) Tj ET
+BT /F2 7.30 Tf 0.340 0.400 0.460 rg 1 0 0 1 437.75 685.30 Tm (WARNINGS) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 650.60 Tm (This PDF explains the role of each evidence source and presents the observations in a readable order. Counts) Tj ET
+BT /F1 9.00 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 638.20 Tm (describe records, not independent connections or a measured accuracy rate.) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 616.80 Tm (This automated case parses the public WireGuard configuration and outer PCAP. Rosenpass process logs, public) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 604.40 Tm (identities, instrumented PSK checks and release provenance are documented in pilot-findings.md and) Tj ET
+BT /F1 9.00 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 592.00 Tm (pilot-verification.json. The PDF does not decode Rosenpass messages or disclose secret PSKs.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 556.20 Tm (1  What the evidence files mean) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 545.60 m 551.00 545.60 l S
+0.090 0.160 0.240 rg 44.00 510.60 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 521.60 Tm (FILE TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 521.60 Tm (WHY AN INVESTIGATOR USES IT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 377.00 521.60 Tm (INTERPRETATION LIMIT) Tj ET
+0.970 0.980 0.990 rg 44.00 464.00 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 496.80 Tm (Acquisition directory \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 496.80 Tm (Root folder for extracted or collected files.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 485.60 Tm (Establishes which copied files were available to the) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 474.40 Tm (parser.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 496.80 Tm (The folder itself has no SHA-256; inspect) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 485.60 Tm (file hashes and acquisition manifest.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 464.00 m 551.00 464.00 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 450.20 Tm (WireGuard configuration) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 439.00 Tm (\(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 450.20 Tm (Interface and peer settings, including public keys and) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 439.00 Tm (endpoints. Connects candidate peer identities to) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 427.80 Tm (addresses and captures.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 450.20 Tm (A saved configuration does not establish) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 439.00 Tm (activation or contact.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 417.40 m 551.00 417.40 l S
+0.970 0.980 0.990 rg 44.00 359.60 507.00 57.80 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 403.60 Tm (Packet capture \(1\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 403.60 Tm (Outer UDP packets with timestamps,) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 392.40 Tm (source/destination IPs, and ports. Shows) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 381.20 Tm (handshake-shaped packets and encrypted traffic) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 370.00 Tm (direction.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 403.60 Tm (Encrypted payload and user activity are not) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 377.00 392.40 Tm (visible from outer PCAP alone.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 359.60 m 551.00 359.60 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 343.10 Tm (The evidence register at the end lists every file and SHA-256 that the analyzer recorded. For complete structured fields,) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 330.70 Tm (use case.json.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 294.40 Tm (Linked case files beyond parser inputs) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 283.80 m 551.00 283.80 l S
+0.090 0.160 0.240 rg 44.00 248.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 259.80 Tm (FILE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 201.00 259.80 Tm (WHAT IT RECORDS / WHY IT MATTERS) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 399.00 259.80 Tm (LIMIT) Tj ET
+0.970 0.980 0.990 rg 44.00 202.20 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 235.00 Tm (client.rosenpass.stdout.log +) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 223.80 Tm (server.rosenpass.stdout.log) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 235.00 Tm (Two exchanged notifications at each peer,) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 223.80 Tm (supporting that the separate Rosenpass) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 212.60 Tm (processes ran through two key epochs.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 235.00 Tm (Notifications alone do not prove the) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 223.80 Tm (same PSK was installed in WireGuard.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 202.20 m 551.00 202.20 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 188.40 Tm (client.rosenpass.public +) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 177.20 Tm (server.rosenpass.public) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 188.40 Tm (Public Rosenpass identities, distinct from) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 177.20 Tm (WireGuard public keys. They identify which) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 166.00 Tm (exchange peers were configured in this) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 154.80 Tm (controlled run.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 188.40 Tm (Public keys do not reveal secret PSKs) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 177.20 Tm (or a human identity.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 144.40 m 551.00 144.40 l S
+0.970 0.980 0.990 rg 44.00 97.80 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 130.60 Tm (ground-truth.json +) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 119.40 Tm (pilot-verification.json) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 130.60 Tm (Instrumented guest observations record PSK) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 119.40 Tm (equality/installation gates, workload results and) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 108.20 Tm (copy-integrity checks.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 130.60 Tm (PSK equality cannot be independently) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 119.40 Tm (recomputed from the public export.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 97.80 m 551.00 97.80 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE rosenpass-20261103-234948  |  PAGE 1 OF 5) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 8007 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+0.090 0.160 0.240 rg 44.00 763.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 774.00 Tm (FILE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 201.00 774.00 Tm (WHAT IT RECORDS / WHY IT MATTERS) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 399.00 774.00 Tm (LIMIT) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 749.20 Tm (tool-provenance.json +) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 738.00 Tm (official-release.json) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 749.20 Tm (Pinned version, commit, asset metadata and) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 201.00 738.00 Tm (hashes connect the run to Rosenpass v0.2.3.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 749.20 Tm (The archive digest matched metadata) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 738.00 Tm (from the same GitHub source, not an) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 399.00 726.80 Tm (independent publisher signature.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 716.40 m 551.00 716.40 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 685.00 Tm (2  What the findings support) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 674.40 m 551.00 674.40 l S
+0.090 0.160 0.240 rg 44.00 639.40 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 650.40 Tm (CLAIM LEVEL) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 154.00 650.40 Tm (COUNT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 204.00 650.40 Tm (MEANING) Tj ET
+0.970 0.980 0.990 rg 44.00 615.20 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 625.20 Tm (Presence) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 625.20 Tm (1) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 625.20 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 615.20 m 551.00 615.20 l S
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 601.00 Tm (Configuration) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 601.00 Tm (1) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 601.00 Tm (Peer or interface settings; does not establish contact.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 591.00 m 551.00 591.00 l S
+0.970 0.980 0.990 rg 44.00 566.80 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 576.80 Tm (Handshake) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 576.80 Tm (2) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 576.80 Tm (Packet or log observation; endpoint corroboration is needed for completion.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 566.80 m 551.00 566.80 l S
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 552.60 Tm (Activity) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 552.60 Tm (2) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 552.60 Tm (Encrypted transport or related activity; payload type remains unknown.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 542.60 m 551.00 542.60 l S
+0.970 0.980 0.990 rg 44.00 518.40 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 528.40 Tm (Context) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 154.00 528.40 Tm (1) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 204.00 528.40 Tm (Supporting inventory or timing; not a connection count.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 518.40 m 551.00 518.40 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 501.90 Tm (A candidate MAC1 match links packet bytes to a possible receiver public key. It does not authenticate the sender. A packet) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 489.50 Tm (source IP is an outer-network address; a WireGuard tunnel IP is a separate address.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 453.20 Tm (3  Packet-observed source and destination IPs) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 442.60 m 551.00 442.60 l S
+0.090 0.160 0.240 rg 44.00 407.60 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 418.60 Tm (OUTER SOURCE IP:PORT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 253.00 418.60 Tm (OUTER DESTINATION IP:PORT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 481.00 418.60 Tm (FINDINGS) Tj ET
+0.970 0.980 0.990 rg 44.00 383.40 507.00 24.20 re f
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 393.40 Tm (172.31.254.1:51821) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 393.40 Tm (172.31.254.2:51820) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 481.00 393.40 Tm (3) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 383.40 m 551.00 383.40 l S
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 369.20 Tm (172.31.254.2:51820) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 253.00 369.20 Tm (172.31.254.1:51821) Tj ET
+BT /F1 8.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 481.00 369.20 Tm (2) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 359.20 m 551.00 359.20 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 342.70 Tm (Rows summarize network findings, not raw packet counts. Private lab addresses do not establish a public Internet IP.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 306.40 Tm (Address roles in this lab) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 295.80 m 551.00 295.80 l S
+0.090 0.160 0.240 rg 44.00 260.80 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 271.80 Tm (ADDRESS ROLE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 167.00 271.80 Tm (VALUE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 322.00 271.80 Tm (HOW TO READ IT) Tj ET
+0.970 0.980 0.990 rg 44.00 225.40 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 247.00 Tm (VM LAN / SSH) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 247.00 Tm (192.168.1.22) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 247.00 Tm (Guest adapter used for SSH transfer during the November) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 235.80 Tm (run; not the packet source inside the namespace capture.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 225.40 m 551.00 225.40 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 211.60 Tm (Outer WG source) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 211.60 Tm (172.31.254.1:51821 \(client\),) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 200.40 Tm (172.31.254.2:51820 \(server\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 211.60 Tm (Underlay addresses and ports visible in the WG capture.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 190.00 m 551.00 190.00 l S
+0.970 0.980 0.990 rg 44.00 154.60 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 176.20 Tm (Rosenpass source) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 176.20 Tm (172.31.254.1:9999 \(client\),) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 165.00 Tm (172.31.254.2:9999 \(server\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 176.20 Tm (Separate UDP path associated with the controlled) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 165.00 Tm (Rosenpass processes.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 154.60 m 551.00 154.60 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 140.80 Tm (WireGuard tunnel IP) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 140.80 Tm (10.239.0.1 \(client\), 10.239.0.2) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 129.60 Tm (\(server\)) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 140.80 Tm (Addresses assigned inside wg0; not public Internet) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 322.00 129.60 Tm (addresses.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 119.20 m 551.00 119.20 l S
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE rosenpass-20261103-234948  |  PAGE 2 OF 5) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 9347 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 764.60 Tm (4  Investigative highlights) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 754.00 m 551.00 754.00 l S
+0.090 0.160 0.240 rg 44.00 719.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 730.00 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 730.00 Tm (OBSERVATION) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 318.00 730.00 Tm (WHY IT MATTERS / SOURCE) Tj ET
+0.970 0.980 0.990 rg 44.00 661.20 507.00 57.80 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 705.30 Tm (F00003) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 705.30 Tm (WireGuard handshake initiation observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 694.10 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 705.30 Tm (Packet or log observation; endpoint corroboration is needed) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 694.10 Tm (for completion. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 682.90 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 671.70 Tm (packet 15) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 661.20 m 551.00 661.20 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 647.50 Tm (F00004) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 647.50 Tm (WireGuard handshake response observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 636.30 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 647.50 Tm (Packet or log observation; endpoint corroboration is needed) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 636.30 Tm (for completion. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 625.10 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 613.90 Tm (packet 16) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 603.40 m 551.00 603.40 l S
+0.970 0.980 0.990 rg 44.00 545.60 507.00 57.80 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 589.70 Tm (F00006) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 589.70 Tm (WireGuard transport packets observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 578.50 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 589.70 Tm (Encrypted transport or related activity; payload type) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 578.50 Tm (remains unknown. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 567.30 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 556.10 Tm (packet 20) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 545.60 m 551.00 545.60 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 531.90 Tm (F00007) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 531.90 Tm (WireGuard transport packets observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 520.70 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 531.90 Tm (Encrypted transport or related activity; payload type) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 520.70 Tm (remains unknown. Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 509.50 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 498.30 Tm (packet 21) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 487.80 m 551.00 487.80 l S
+0.970 0.980 0.990 rg 44.00 452.40 507.00 35.40 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 474.10 Tm (F00001) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 474.10 Tm (WireGuard wg-quick configuration 'wg-lab') Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 474.10 Tm (Peer or interface settings; does not establish contact.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 462.90 Tm (Source: /etc/wireguard/wg-lab.conf) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 452.40 m 551.00 452.40 l S
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 438.70 Tm (F00002) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 438.70 Tm (/etc/wireguard directory exists) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 438.70 Tm (Software or file presence; does not establish tunnel use.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 427.50 Tm (Source: /etc/wireguard) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 417.00 m 551.00 417.00 l S
+0.970 0.980 0.990 rg 44.00 359.20 507.00 57.80 re f
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 403.30 Tm (F00005) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 403.30 Tm (WireGuard keepalive packets observed \(outer) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 392.10 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 403.30 Tm (Supporting inventory or timing; not a connection count.) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 392.10 Tm (Source:) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 380.90 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 318.00 369.70 Tm (packet 17) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 359.20 m 551.00 359.20 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 327.80 Tm (5  Independent checks and case limits) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 317.20 m 551.00 317.20 l S
+0.090 0.160 0.240 rg 44.00 282.20 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 293.20 Tm (CHECK) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 167.00 293.20 Tm (RESULT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 359.00 293.20 Tm (WHY IT MATTERS) Tj ET
+0.970 0.980 0.990 rg 44.00 235.60 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 268.40 Tm (Copied bundle) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 268.40 Tm (16/16 source-manifest file sizes and SHA-256) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 257.20 Tm (values matched after transfer.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 268.40 Tm (Supports integrity of the exported files; the) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 257.20 Tm (guest's transient secret comparisons are not) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 246.00 Tm (reproducible from the public bundle.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 235.60 m 551.00 235.60 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 221.80 Tm (Initial PSK gate) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 221.80 Tm (Guest checks confirmed equal Rosenpass) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 210.60 Tm (outputs installed at both WG peers before the) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 199.40 Tm (first WG handshake.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 221.80 Tm (Supports the initial integration claim for this) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 210.60 Tm (controlled run.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 189.00 m 551.00 189.00 l S
+0.970 0.980 0.990 rg 44.00 142.40 507.00 46.60 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 175.20 Tm (Second PSK epoch) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 175.20 Tm (A distinct matching PSK was installed at both) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 164.00 Tm (peers about 130.36 seconds later.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 175.20 Tm (Shows runtime key update. The existing WG) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 164.00 Tm (session was not shown to renegotiate with that) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 152.80 Tm (newer PSK.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 142.40 m 551.00 142.40 l S
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 128.60 Tm (TShark) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 128.60 Tm (Agreed on 1 WG initiation, 1 response, 2) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 117.40 Tm (keepalives and 13 other transport packets; 8) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 167.00 106.20 Tm (UDP/9999 datagrams observed.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 128.60 Tm (Supports packet observations. Port-based) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 117.40 Tm (grouping does not authenticate Rosenpass) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 359.00 106.20 Tm (messages.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 95.80 m 551.00 95.80 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 79.30 Tm (Limit: No Rosenpass-specific RAM image or offline disk checkpoint was supplied with this run.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE rosenpass-20261103-234948  |  PAGE 3 OF 5) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 7409 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 779.50 Tm (Limit: This pilot and the earlier plain-WireGuard run have different observation windows; packet-count differences are not) Tj ET
+BT /F1 8.50 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 767.10 Tm (causal or performance estimates.) Tj ET
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 734.80 Tm (6  Timeline) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 724.20 m 551.00 724.20 l S
+0.090 0.160 0.240 rg 44.00 689.20 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 700.20 Tm (TIME) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 183.00 700.20 Tm (EVENT) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 298.00 700.20 Tm (OBSERVATION / SOURCE) Tj ET
+0.970 0.980 0.990 rg 44.00 653.80 507.00 35.40 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 675.60 Tm (2026-11-03T16:50:16Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 675.60 Tm (config_file_modified) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 675.60 Tm (WireGuard wg-quick configuration 'wg-lab' |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 664.40 Tm (/etc/wireguard/wg-lab.conf | file mtime) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 653.80 m 551.00 653.80 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 640.20 Tm (2026-11-03T16:50:16Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 640.20 Tm (wireguard_dir_changed) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 640.20 Tm (/etc/wireguard directory exists | /etc/wireguard | directory) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 629.00 Tm (mtime \(last add/remove\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 618.40 m 551.00 618.40 l S
+0.970 0.980 0.990 rg 44.00 560.60 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 604.80 Tm (2026-11-03T16:50:18.406285Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 604.80 Tm (wg_initiation) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 604.80 Tm (WireGuard handshake initiation observed \(outer 172.31.254.1:51821) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 593.60 Tm (-> 172.31.254.2:51820\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 582.40 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 571.20 Tm (packet 15 | capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 560.60 m 551.00 560.60 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 547.00 Tm (2026-11-03T16:50:18.406523Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 547.00 Tm (wg_response) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 547.00 Tm (WireGuard handshake response observed \(outer 172.31.254.2:51820) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 535.80 Tm (-> 172.31.254.1:51821\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 524.60 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 513.40 Tm (packet 16 | capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 502.80 m 551.00 502.80 l S
+0.970 0.980 0.990 rg 44.00 445.00 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 489.20 Tm (2026-11-03T16:50:18.408221Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 489.20 Tm (wg_keepalive) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 489.20 Tm (WireGuard keepalive packets observed \(outer 172.31.254.1:51821 ->) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 478.00 Tm (172.31.254.2:51820\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 466.80 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 455.60 Tm (packet 17 | first capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 445.00 m 551.00 445.00 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 431.40 Tm (2026-11-03T16:50:19.100204Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 431.40 Tm (wg_transport) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 431.40 Tm (WireGuard transport packets observed \(outer 172.31.254.1:51821) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 420.20 Tm (-> 172.31.254.2:51820\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 409.00 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 397.80 Tm (packet 20 | first capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 387.20 m 551.00 387.20 l S
+0.970 0.980 0.990 rg 44.00 329.40 507.00 57.80 re f
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 373.60 Tm (2026-11-03T16:50:19.100335Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 373.60 Tm (wg_transport) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 373.60 Tm (WireGuard transport packets observed \(outer 172.31.254.2:51820) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 362.40 Tm (-> 172.31.254.1:51821\) |) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 351.20 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 340.00 Tm (packet 21 | first capture timestamp \(UTC\)) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 329.40 m 551.00 329.40 l S
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 315.80 Tm (2026-11-03T16:53:45.062944Z) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 183.00 315.80 Tm (config_file_created) Tj ET
+BT /F1 7.60 Tf 0.090 0.160 0.240 rg 1 0 0 1 298.00 315.80 Tm (Config 'wg-lab' created | /etc/wireguard/wg-lab.conf | file crtime) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 305.20 m 551.00 305.20 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 273.80 Tm (7  Packet correlations) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 263.20 m 551.00 263.20 l S
+0.090 0.160 0.240 rg 44.00 228.20 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 239.20 Tm (PACKETS) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 127.00 239.20 Tm (OBSERVED LINK) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 264.00 239.20 Tm (LIMIT) Tj ET
+0.970 0.980 0.990 rg 44.00 192.80 507.00 35.40 re f
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 214.40 Tm (15 -> 16) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 127.00 214.40 Tm (initiation_response_observed) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 264.00 214.40 Tm (Candidate key: ncOSQgaGFfETFV5UaNViA4tk5FxtA3Qbc0SNTTts6w0=.) Tj ET
+BT /F1 7.80 Tf 0.090 0.160 0.240 rg 1 0 0 1 264.00 203.20 Tm (Authentication proven: False.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 192.80 m 551.00 192.80 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 161.40 Tm (8  Warnings and interpretation) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 150.80 m 551.00 150.80 l S
+BT /F1 8.70 Tf 0.090 0.160 0.240 rg 1 0 0 1 44.00 132.10 Tm (No analyzer warning was recorded. This is not a filesystem integrity or acquisition-completeness certificate.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE rosenpass-20261103-234948  |  PAGE 4 OF 5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 7842 >>
+stream
+0.090 0.160 0.240 rg 0.00 833.00 595.00 9.00 re f
+BT /F2 8.20 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 802.80 Tm (WGFORENSIC  /  CASE REPORT) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 803.00 m 551.00 803.00 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 764.60 Tm (Appendix A  Evidence register) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 754.00 m 551.00 754.00 l S
+0.090 0.160 0.240 rg 44.00 719.00 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 730.00 Tm (REF / TYPE) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 163.00 730.00 Tm (FILE OR DIRECTORY) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 362.00 730.00 Tm (INTEGRITY / SIZE) Tj ET
+0.970 0.980 0.990 rg 44.00 683.60 507.00 35.40 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 705.70 Tm (E001 Acquisition directory) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 705.70 Tm (.../vm-data/wg-rosenpass-20261103-234948/eviden) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 694.50 Tm (ce) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 705.70 Tm (SHA-256: not recorded) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 683.60 m 551.00 683.60 l S
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 670.30 Tm (E002 WireGuard) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 659.10 Tm (configuration) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 670.30 Tm (/etc/wireguard/wg-lab.conf) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 670.30 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 659.10 Tm (e4cab8a7ef558a3c837362c411ea1fc2aa99d60f640480) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 647.90 Tm (7b3af5e12199db8caf | 214 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 637.00 m 551.00 637.00 l S
+0.970 0.980 0.990 rg 44.00 590.40 507.00 46.60 re f
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 623.70 Tm (E003 Packet capture) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 623.70 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffi) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 163.00 612.50 Tm (c.pcap) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 623.70 Tm (SHA-256:) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 612.50 Tm (87b77e2fe0c37b64c0c1f86d3bdad0637d98cfea96944a) Tj ET
+BT /F1 7.30 Tf 0.090 0.160 0.240 rg 1 0 0 1 362.00 601.30 Tm (0ce545c7b71314e49c | 11650 bytes) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 590.40 m 551.00 590.40 l S
+BT /F2 12.40 Tf 0.040 0.370 0.470 rg 1 0 0 1 44.00 559.00 Tm (Appendix B  Finding index) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 548.40 m 551.00 548.40 l S
+0.090 0.160 0.240 rg 44.00 513.40 507.00 25.00 re f
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 51.00 524.40 Tm (ID) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 97.00 524.40 Tm (FINDING) Tj ET
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 316.00 524.40 Tm (LEVEL / SOURCE / TIME) Tj ET
+0.970 0.980 0.990 rg 44.00 478.00 507.00 35.40 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 500.20 Tm (F00001) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 500.20 Tm (WireGuard wg-quick configuration 'wg-lab') Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 500.20 Tm (configuration / confirmed. /etc/wireguard/wg-lab.conf |) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 489.00 Tm (2026-11-03T16:50:16Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 478.00 m 551.00 478.00 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 464.80 Tm (F00002) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 464.80 Tm (/etc/wireguard directory exists) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 464.80 Tm (presence / confirmed. /etc/wireguard | 2026-11-03T16:50:16Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 453.80 m 551.00 453.80 l S
+0.970 0.980 0.990 rg 44.00 407.20 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 440.60 Tm (F00003) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 440.60 Tm (WireGuard handshake initiation observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 429.40 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 440.60 Tm (handshake / probable.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 429.40 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 418.20 Tm (packet 15 | 2026-11-03T16:50:18.406285Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 407.20 m 551.00 407.20 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 394.00 Tm (F00004) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 394.00 Tm (WireGuard handshake response observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 382.80 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 394.00 Tm (handshake / probable.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 382.80 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 371.60 Tm (packet 16 | 2026-11-03T16:50:18.406523Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 360.60 m 551.00 360.60 l S
+0.970 0.980 0.990 rg 44.00 314.00 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 347.40 Tm (F00005) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 347.40 Tm (WireGuard keepalive packets observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 336.20 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 347.40 Tm (context / probable.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 336.20 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 325.00 Tm (packet 17 | 2026-11-03T16:50:18.408221Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 314.00 m 551.00 314.00 l S
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 300.80 Tm (F00006) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 300.80 Tm (WireGuard transport packets observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 289.60 Tm (172.31.254.1:51821 -> 172.31.254.2:51820\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 300.80 Tm (activity / possible.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 289.60 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 278.40 Tm (packet 20 | 2026-11-03T16:50:19.100204Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 267.40 m 551.00 267.40 l S
+0.970 0.980 0.990 rg 44.00 220.80 507.00 46.60 re f
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 51.00 254.20 Tm (F00007) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 254.20 Tm (WireGuard transport packets observed \(outer) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 97.00 243.00 Tm (172.31.254.2:51820 -> 172.31.254.1:51821\)) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 254.20 Tm (activity / possible.) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 243.00 Tm (.../vm-data/wg-rosenpass-20261103-234948/traffic.pcap @) Tj ET
+BT /F1 7.20 Tf 0.090 0.160 0.240 rg 1 0 0 1 316.00 231.80 Tm (packet 21 | 2026-11-03T16:50:19.100335Z) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 220.80 m 551.00 220.80 l S
+BT /F1 8.20 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 204.60 Tm (Source locators, methods, hashes, raw structured fields, and all warnings remain available in case.json and) Tj ET
+BT /F1 8.20 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 192.20 Tm (evidence-manifest.json. This PDF is an explanatory view of those saved records.) Tj ET
+0.790 0.840 0.870 RG 0.6 w 44.00 38 m 551.00 38 l S
+BT /F1 7.5 Tf 0.340 0.400 0.460 rg 1 0 0 1 44.00 24 Tm (CASE rosenpass-20261103-234948  |  PAGE 5 OF 5) Tj ET
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000000244 00000 n 
+0000000346 00000 n 
+0000000482 00000 n 
+0000008889 00000 n 
+0000009025 00000 n 
+0000017083 00000 n 
+0000017220 00000 n 
+0000026619 00000 n 
+0000026757 00000 n 
+0000034218 00000 n 
+0000034356 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+42250
+%%EOF

@@ -1,0 +1,51 @@
+[
+  {
+    "kind": "directory",
+    "note": "Offline VDI SHA-256 verified; sparse LVM LV view; selected ext4 files extracted with 7-Zip 24.09, which reported Headers Error; this is a pilot extraction, not full deleted-file recovery.",
+    "path": "<WORKSPACE>/vm-data\\disk-extract\\ubuntu-offline-20261026-171338",
+    "sha256": null,
+    "size": null
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/tmp/wg-netlab-20261027-000106/evidence/etc/wireguard/wg-lab.conf",
+    "sha256": "371f646c8b1021baa571c6341c3e5dabf2139c8c454609ca37b0da53ec95ee16",
+    "size": 214
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/lib/dpkg/status",
+    "sha256": "d62217cb1c7b21b44323e3ea262334f1f8c27d18544a5d80b93b6787a6b273fe",
+    "size": 1661560
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/apt/history.log",
+    "sha256": "1e2704165a759432b7416b1044d34a8a166fb82ba4627cf12b04d4eee167fe21",
+    "size": 136446
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/dpkg.log",
+    "sha256": "e3def2daed7621a2f858768339f5f47eebcdd34f1af7f7db165bf99075040303",
+    "size": 1352015
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/var/log/journal/825a90c416e44700920474daac55bf6d/system.journal",
+    "sha256": "8ca982bc345e4e417b083261209ab0628cc2526a07017488a90e03d8191cc7c1",
+    "size": 8388608
+  },
+  {
+    "kind": "pcap",
+    "note": "",
+    "path": "<WORKSPACE>/vm-data\\disk-extract\\ubuntu-offline-20261026-171338\\tmp\\wg-netlab-20261027-000106\\traffic.pcap",
+    "sha256": "03ba91a35824f405ef0558c13626442abb0fb7ee0ec26d899746aa9041fd192f",
+    "size": 5480
+  }
+]

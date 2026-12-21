@@ -1,0 +1,2 @@
+2026-10-30T11:25:59.243120-04:00 ubuntu2204 kernel: wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+2026-10-30T11:25:59.243774-04:00 ubuntu2204 kernel: wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.

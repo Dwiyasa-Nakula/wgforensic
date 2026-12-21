@@ -1,0 +1,178 @@
+{
+  "case_id": "case-a405ec17e9392626",
+  "correlations": [],
+  "created": "2026-11-11T03:07:05.200208Z",
+  "evidence": [
+    {
+      "kind": "directory",
+      "note": "Sanitized selected-source export; not a disk image.",
+      "path": "<WORKSPACE>/results\\formal-scoring-v1\\blind-inputs\\case-a405ec17e9392626\\evidence",
+      "sha256": null,
+      "size": null
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/lib/dpkg/status",
+      "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+      "size": 1618009
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/log/apt/history.log",
+      "sha256": "2fa70504130697273395054d256530930bb52559c383978744cc3de80f2906ac",
+      "size": 82376
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/log/dpkg.log",
+      "sha256": "1abc8ea6e4067b9c267cecf2e706eaf3046e3f5a696a0e77435bb903aab10de9",
+      "size": 870910
+    },
+    {
+      "kind": "extracted-file",
+      "note": "",
+      "path": "/var/log/syslog",
+      "sha256": "bfe670ab94fdaa8555981eb1127641fb803ee1e8722f438ea788581b01cc44c5",
+      "size": 439
+    }
+  ],
+  "examiner": "Forensic Analyst",
+  "findings": [
+    {
+      "category": "system",
+      "confidence": "confirmed",
+      "data": {},
+      "description": "Used to interpret naive local timestamps (apt/dpkg logs, RFC3164 syslog).",
+      "id": "F00001",
+      "level": "context",
+      "locator": null,
+      "method": "TZif parse",
+      "source": "/usr/share/zoneinfo/America/New_York",
+      "source_sha256": null,
+      "timestamp": null,
+      "timestamp_note": null,
+      "title": "Evidence timezone: America/New_York"
+    },
+    {
+      "category": "installation",
+      "confidence": "confirmed",
+      "data": {
+        "action": "Install",
+        "commandline": "apt-get install -y wireguard-tools=1.0.20210914-1ubuntu4",
+        "packages": [
+          "wireguard-tools"
+        ],
+        "raw": "wireguard-tools:amd64 (1.0.20210914-1ubuntu4)",
+        "removal": false,
+        "requested_by": "ubuntu (1000)"
+      },
+      "description": "Commandline: apt-get install -y wireguard-tools=1.0.20210914-1ubuntu4; Requested-By: ubuntu (1000)",
+      "id": "F00002",
+      "level": "presence",
+      "locator": "line 57",
+      "method": "apt history.log parser",
+      "source": "/var/log/apt/history.log",
+      "source_sha256": "2fa70504130697273395054d256530930bb52559c383978744cc3de80f2906ac",
+      "timestamp": "2026-11-10T09:33:31Z",
+      "timestamp_note": "apt Start-Date (local time)",
+      "title": "apt install: wireguard-tools"
+    },
+    {
+      "category": "installation",
+      "confidence": "confirmed",
+      "data": {
+        "action": "install",
+        "new": "1.0.20210914-1ubuntu4",
+        "old": "<none>",
+        "package": "wireguard-tools:amd64"
+      },
+      "description": "2026-11-10 04:33:32 install wireguard-tools:amd64 <none> 1.0.20210914-1ubuntu4",
+      "id": "F00003",
+      "level": "presence",
+      "locator": "line 11862",
+      "method": "dpkg.log parser",
+      "source": "/var/log/dpkg.log",
+      "source_sha256": "1abc8ea6e4067b9c267cecf2e706eaf3046e3f5a696a0e77435bb903aab10de9",
+      "timestamp": "2026-11-10T09:33:32Z",
+      "timestamp_note": "dpkg.log (local time)",
+      "title": "dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4"
+    },
+    {
+      "category": "installation",
+      "confidence": "confirmed",
+      "data": {
+        "package": "wireguard-tools",
+        "status": "install ok installed",
+        "version": "1.0.20210914-1ubuntu4"
+      },
+      "description": "Package state at time of acquisition.",
+      "id": "F00004",
+      "level": "presence",
+      "locator": null,
+      "method": "dpkg status parser",
+      "source": "/var/lib/dpkg/status",
+      "source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+      "timestamp": null,
+      "timestamp_note": null,
+      "title": "dpkg status: wireguard-tools 1.0.20210914-1ubuntu4 (install ok installed)"
+    },
+    {
+      "category": "log",
+      "confidence": "confirmed",
+      "data": {
+        "event": "module_loaded",
+        "identifier": "kernel",
+        "unit": null,
+        "ver": "1.0.0"
+      },
+      "description": "wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.",
+      "id": "F00005",
+      "level": "presence",
+      "locator": "line 1",
+      "method": "log classifier (journal/syslog)",
+      "source": "/var/log/syslog",
+      "source_sha256": "bfe670ab94fdaa8555981eb1127641fb803ee1e8722f438ea788581b01cc44c5",
+      "timestamp": "2026-11-10T09:33:46.708806Z",
+      "timestamp_note": "syslog RFC3339",
+      "title": "WireGuard kernel module 1.0.0 loaded"
+    }
+  ],
+  "os_profile": "linux",
+  "peers": [],
+  "redacted": true,
+  "sessions": [],
+  "timeline": [
+    {
+      "confidence": "confirmed",
+      "description": "apt install: wireguard-tools",
+      "event": "package_install",
+      "finding_id": "F00002",
+      "source": "/var/log/apt/history.log @ line 57",
+      "timestamp": "2026-11-10T09:33:31Z",
+      "timestamp_note": "apt Start-Date (local time)"
+    },
+    {
+      "confidence": "confirmed",
+      "description": "dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4",
+      "event": "dpkg_install",
+      "finding_id": "F00003",
+      "source": "/var/log/dpkg.log @ line 11862",
+      "timestamp": "2026-11-10T09:33:32Z",
+      "timestamp_note": "dpkg.log (local time)"
+    },
+    {
+      "confidence": "confirmed",
+      "description": "WireGuard kernel module 1.0.0 loaded",
+      "event": "module_loaded",
+      "finding_id": "F00005",
+      "source": "/var/log/syslog @ line 1",
+      "timestamp": "2026-11-10T09:33:46.708806Z",
+      "timestamp_note": "syslog RFC3339"
+    }
+  ],
+  "tool_version": "0.1.0",
+  "warnings": []
+}

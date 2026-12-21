@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-11-10T04:45:14.769724+00:00",
+  "run_id": "linux-N1-03",
+  "scenario_id": "N1",
+  "replicate": 3,
+  "status": "collected",
+  "baseline_snapshot_uuid": "d136ee20-41b8-4c48-98f7-f6700fb2500a",
+  "preflight_path": "<WORKSPACE>/results\\formal-preflight\\preflight-20261110-042009.json",
+  "preflight_sha256": "94a9794643075356c109d1fd086a0cab2bee758865a8daec5d3391f870283872",
+  "post_snapshot_uuid": "c15a730c-d640-4c2e-b046-5d895b02b734",
+  "verification_path": "<WORKSPACE>/results\\lifecycle-study\\linux-N1-03\\verification.json",
+  "verification_sha256": "44f965d2ca760e85d97c682afb989c4bb1ef720e11682b4f3023e4d1bae42e41",
+  "disk_chain_path": "<WORKSPACE>/results\\lifecycle-study\\linux-N1-03\\disk-chain.json",
+  "disk_chain_sha256": "f602c2ccd6dce28d2f0a80f6ace0adc0237461ac141b520e97939207b2b49656",
+  "baseline_disk_chain_sha256": "0e00870dfd96ae417fadbac07ad284df93c3350d9884b11d45af4a7302ada665",
+  "pcap_sha256": "2499bead3532a86ccb6a1698c7a90433d1a7c395e2c15c63c310a750c3373626",
+  "after_restart_pcap_sha256": null,
+  "paired_views": null,
+  "ground_truth_manifest": "<WORKSPACE>/results\\lifecycle-study\\linux-N1-03\\ground-truth-manifest.json",
+  "clock_checks": {
+    "client": {
+      "guest_minus_host_before_ms": 51.173,
+      "guest_minus_host_after_ms": 54.585,
+      "offset_shift_ms": 3.412,
+      "best_half_round_trip_before_ms": 5.453,
+      "best_half_round_trip_after_ms": 1.506,
+      "host_synchronized_before": true,
+      "host_synchronized_after": true,
+      "subsecond_timing_qualified": true
+    }
+  },
+  "subsecond_timing_qualified": true,
+  "limitations": [
+    "No independent accuracy or persistence score has been calculated.",
+    "The post snapshot VDI chain remains in VirtualBox; no full clone is implied by its hashes."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "linux-S4b-04",
+  "scenario_id": "S4b",
+  "evaluator_only": true,
+  "sources": [
+    {
+      "path": "run-notes.md",
+      "sha256": "e25a860da364fec869fa7258a2243c1b0a4c84129a6ae1b594cbf42243bc51c1",
+      "bytes": 3641
+    },
+    {
+      "path": "client-setup.json",
+      "sha256": "2e9a532e2d2a2c66dec67ff4575ca52f6d660e220709749b200e2e61267255f3",
+      "bytes": 634
+    },
+    {
+      "path": "peer-activation.json",
+      "sha256": "6bb9b147427a3cb20cb061b207370e7b2da1483681e3d2196f9a3d803630b9dc",
+      "bytes": 606
+    },
+    {
+      "path": "peer-state.json",
+      "sha256": "ad52c37e91701fc1ca395f3c232ba33de7add21a1fb8a4c4797abd6d114009cb",
+      "bytes": 511
+    },
+    {
+      "path": "wg-peer-linux-S4b-04/events.jsonl",
+      "sha256": "f4c10f4e722db7b2fa5c77ef4df6443daab4add04e70299a31d241e44550b3fb",
+      "bytes": 467
+    },
+    {
+      "path": "wg-peer-linux-S4b-04/summary.json",
+      "sha256": "a7690ccf6c7589d304a7b8488ce739a9f0e6a4b6d9c54cf2f5f46ef1675cf734",
+      "bytes": 406
+    },
+    {
+      "path": "wg-peer-linux-S4b-04/manifest.sha256",
+      "sha256": "3f4d6d5b47c7f52a11e5f5b4314e0b72f4dd7c60ff23dbcfeae85b27e2900003",
+      "bytes": 539
+    },
+    {
+      "path": "lifecycle-action.json",
+      "sha256": "d4799bb88768aaa82406d544093deb50dd548f336484dcced784bb2d1d3ea5ea",
+      "bytes": 513
+    }
+  ],
+  "note": "Keep stimulus and peer witness records out of wgforensic inputs during blind analysis. Client setup records document actions but are not an independent packet witness."
+}

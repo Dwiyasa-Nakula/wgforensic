@@ -1,0 +1,22 @@
+{
+    "run_id":  "linux-S2-02",
+    "status":  "invalid",
+    "reason":  "NIC trace was turned off after the S2 workload, but capture.json finalization failed on an absent stop_method property.",
+    "original_capture_record":  "<WORKSPACE>/results\\lifecycle-study\\linux-S2-02\\capture.json",
+    "capture_observation":  "<WORKSPACE>/results\\lifecycle-study\\linux-S2-02\\invalid-capture-observation.json",
+    "capture_observation_sha256":  "36b772f8350d7e8b665a755117feaddf43d5bce2827c0857d44c2ed876a59a4a",
+    "pcap_sha256":  "dec769db362bb87c75f9d8ca560c4eeb76b99e21a0487debb26fc1c18c55625a",
+    "pcap_bytes":  3173422,
+    "live_manifest":  "<WORKSPACE>/vm-data\\wg-live-linux-S2-02\\manifest.json",
+    "live_manifest_sha256":  "923f4bd44d8c3a327fda6460da035d2e537afb7c078488b15bd1e5a7ffed3486",
+    "sanitized_export_manifest":  "<WORKSPACE>/vm-data\\wg-pilot-linux-S2-02\\export-manifest.json",
+    "sanitized_export_manifest_sha256":  "01a7eac122134ff67622a25fde6290e94d9be157e00f43b0337cc2a08c7874c2",
+    "peer_manifest":  "<WORKSPACE>/results\\lifecycle-study\\linux-S2-02\\wg-peer-linux-S2-02\\manifest.sha256",
+    "peer_manifest_sha256":  "0f43b79ab4a26ba6416c67eef110401ceffa3184d79507117a93a0446c8a8f6e",
+    "post_snapshot_name":  "linux-S2-02-invalid-post",
+    "post_snapshot_uuid":  "8bcafc14-e85e-4b47-82bb-4dfd4dc7a87e",
+    "disk_chain":  "<WORKSPACE>/results\\lifecycle-study\\linux-S2-02\\invalid-disk-chain.json",
+    "disk_chain_sha256":  "4aa572cd072c005e54f35c1b5dc7032c9225e0011db5dd45bd984ca147a4ddd0",
+    "completed_utc":  "2026-11-10T01:28:13.3922635Z",
+    "note":  "This preserves a failed collection; it does not convert S2-02 into a scored replicate."
+}

@@ -1,0 +1,13 @@
+{
+  "time_utc": "2026-11-10T09:33:45.309032+00:00",
+  "role": "wireguard_peer",
+  "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+  "client_public_key": "Gt/447OnnG8qNG7qrkhrToCgSC2Zod0xopl5VcK6Tm4=",
+  "hostonly_ip": "192.168.56.20",
+  "tunnel_ip": "10.239.0.2",
+  "wg_interfaces": "wg0",
+  "wg_endpoints": "Gt/447OnnG8qNG7qrkhrToCgSC2Zod0xopl5VcK6Tm4=\t(none)",
+  "wg_latest_handshakes": "Gt/447OnnG8qNG7qrkhrToCgSC2Zod0xopl5VcK6Tm4=\t0",
+  "wg_transfer": "Gt/447OnnG8qNG7qrkhrToCgSC2Zod0xopl5VcK6Tm4=\t0\t0",
+  "note": "Public peer-side setup witness; private key remains on peer."
+}

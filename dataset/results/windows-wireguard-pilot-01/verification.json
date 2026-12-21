@@ -1,0 +1,50 @@
+﻿{
+    "checked_utc":  "2026-11-23T17:15:01.1889309Z",
+    "scope":  "Windows install, active workload, stop, and post-reboot live checkpoints",
+    "views":  [
+                  {
+                      "view":  "installed-live",
+                      "files_verified":  6
+                  },
+                  {
+                      "view":  "active-live",
+                      "files_verified":  7
+                  },
+                  {
+                      "view":  "stopped-live",
+                      "files_verified":  7
+                  },
+                  {
+                      "view":  "rebooted-live",
+                      "files_verified":  7
+                  }
+              ],
+    "packet_types":  [
+                         {
+                             "type":  1,
+                             "count":  1
+                         },
+                         {
+                             "type":  2,
+                             "count":  1
+                         },
+                         {
+                             "type":  4,
+                             "count":  13
+                         }
+                     ],
+    "capture_sha256":  "a265f5fefa806762fc97cb3788113cf9e21c815b384a9d09b2f4bd3e3f88a1ee",
+    "checks":  {
+                   "captured_bytes_match_peer":  true,
+                   "initiation_and_response_in_opposite_directions":  true,
+                   "http_witness_matches":  true,
+                   "dns_witness_matches":  true,
+                   "service_running_then_stopped":  true,
+                   "tunnel_interface_absent_after_stop":  true,
+                   "tunnel_adapter_up_after_reboot":  true,
+                   "changed_boot_time":  true,
+                   "tunnel_service_running_after_reboot":  true
+               },
+    "all_checks_passed":  true,
+    "timing_qualified":  false
+}

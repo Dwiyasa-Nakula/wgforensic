@@ -19,6 +19,8 @@ dist/
 # Local VM images, memory captures, packet captures, and collected evidence
 /vm-data/
 /results/
+/release-dataset/
+/release-dataset-zenodo/
 *.vdi
 *.vbox
 *.vbox-prev
@@ -93,3 +95,7 @@ id_rsa
 /docs/linux-evidence-archive.json
 /docs/vm-pilot-handoff.md
 /scripts/vm-screen*.png
+
+# Tracked sanitized inspectable dataset copy
+!/dataset/
+!/dataset/**

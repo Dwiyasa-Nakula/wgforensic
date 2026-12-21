@@ -1,0 +1,64 @@
+﻿{
+    "stage":  "rebooted",
+    "host":  "WIN11-VM",
+    "start_utc":  "2026-11-27T03:43:37.4315152Z",
+    "end_utc":  "2026-11-27T03:43:45.4571748Z",
+    "memory":  "not_requested_in_this_collector",
+    "files":  [
+                  {
+                      "name":  "adapters.json",
+                      "bytes":  1759,
+                      "sha256":  "7ca21e5d5975d705e405e3e401187cf3f915223e60aaee6b54fe1adbe50da0d6"
+                  },
+                  {
+                      "name":  "connector-events.json",
+                      "bytes":  83,
+                      "sha256":  "2bd8ce7fa066a925c0690bb9799cde396bd7b6b74c2bc46ef1b180109c17b9ed"
+                  },
+                  {
+                      "name":  "dns.json",
+                      "bytes":  856,
+                      "sha256":  "82874779a21a899dd78c40bc1ae24a4d1527c7472f48ca00865a50373fa3d2f7"
+                  },
+                  {
+                      "name":  "interfaces.json",
+                      "bytes":  969,
+                      "sha256":  "8957589aad3941a177dfdfd84309bdcb77be274ab49ba432e97cf1052ad7ce09"
+                  },
+                  {
+                      "name":  "ovpnconnector.log",
+                      "bytes":  8244,
+                      "sha256":  "e1e701e67a650f2c57363525584d79abd68f186badac7e67ac2d3870274e7b74"
+                  },
+                  {
+                      "name":  "processes.json",
+                      "bytes":  629,
+                      "sha256":  "368de0b0481fbeb25d83cd2a1b90da1324d2f238f8e2e48d710a79c3932708a3"
+                  },
+                  {
+                      "name":  "routes.json",
+                      "bytes":  4722,
+                      "sha256":  "ac3b80aa7350c1716eddb6dd52f565f77db85830d5a3c7f2bc5b78db76c52654"
+                  },
+                  {
+                      "name":  "services.json",
+                      "bytes":  994,
+                      "sha256":  "8fc55f47533c4f18cff9a1b50ba0f48b13ee55f9749d11e1292f24f5cdf94602"
+                  },
+                  {
+                      "name":  "state.json",
+                      "bytes":  583,
+                      "sha256":  "678887109b97911b8fe3739f70d493845cd6a57d7222141f73f0529699475718"
+                  },
+                  {
+                      "name":  "system-service-events.json",
+                      "bytes":  2363,
+                      "sha256":  "741a28cbeb4ba58d1f30cb7b245072ccd4721a9e3516aff63aee360773d6c3b7"
+                  },
+                  {
+                      "name":  "udp-endpoints.json",
+                      "bytes":  122,
+                      "sha256":  "f9255d962626855d2b74ba80a490e5b574575e39d18153394d2d8e0786da89e3"
+                  }
+              ]
+}

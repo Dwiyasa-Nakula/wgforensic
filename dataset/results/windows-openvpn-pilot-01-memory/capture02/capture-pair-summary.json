@@ -1,0 +1,134 @@
+{
+  "outer_udp_frames": 31,
+  "openvpn_data_frames": 31,
+  "inner_ipv4_icmp_frames": 234,
+  "directions": [
+    {
+      "direction": "windows_to_peer",
+      "encrypted_data_frames": 0,
+      "same_length_near_time_pairs": []
+    },
+    {
+      "direction": "peer_to_windows",
+      "encrypted_data_frames": 31,
+      "same_length_near_time_pairs": [
+        {
+          "outer_frame": 6,
+          "inner_frame": 1,
+          "difference_ms": 0.121
+        },
+        {
+          "outer_frame": 7,
+          "inner_frame": 2,
+          "difference_ms": 0.976
+        },
+        {
+          "outer_frame": 11,
+          "inner_frame": 3,
+          "difference_ms": 0.114
+        },
+        {
+          "outer_frame": 12,
+          "inner_frame": 4,
+          "difference_ms": 0.089
+        },
+        {
+          "outer_frame": 13,
+          "inner_frame": 5,
+          "difference_ms": 0.162
+        },
+        {
+          "outer_frame": 14,
+          "inner_frame": 6,
+          "difference_ms": 0.153
+        },
+        {
+          "outer_frame": 15,
+          "inner_frame": 7,
+          "difference_ms": 0.207
+        },
+        {
+          "outer_frame": 16,
+          "inner_frame": 8,
+          "difference_ms": 0.092
+        },
+        {
+          "outer_frame": 17,
+          "inner_frame": 9,
+          "difference_ms": 0.096
+        },
+        {
+          "outer_frame": 18,
+          "inner_frame": 10,
+          "difference_ms": 0.147
+        },
+        {
+          "outer_frame": 19,
+          "inner_frame": 11,
+          "difference_ms": 0.114
+        },
+        {
+          "outer_frame": 20,
+          "inner_frame": 12,
+          "difference_ms": 0.194
+        },
+        {
+          "outer_frame": 21,
+          "inner_frame": 13,
+          "difference_ms": 0.212
+        },
+        {
+          "outer_frame": 22,
+          "inner_frame": 14,
+          "difference_ms": 0.153
+        },
+        {
+          "outer_frame": 23,
+          "inner_frame": 15,
+          "difference_ms": 0.146
+        },
+        {
+          "outer_frame": 24,
+          "inner_frame": 16,
+          "difference_ms": 0.104
+        },
+        {
+          "outer_frame": 25,
+          "inner_frame": 17,
+          "difference_ms": 0.145
+        },
+        {
+          "outer_frame": 26,
+          "inner_frame": 18,
+          "difference_ms": 0.141
+        },
+        {
+          "outer_frame": 27,
+          "inner_frame": 19,
+          "difference_ms": 0.318
+        },
+        {
+          "outer_frame": 28,
+          "inner_frame": 20,
+          "difference_ms": 0.1
+        },
+        {
+          "outer_frame": 29,
+          "inner_frame": 21,
+          "difference_ms": 0.165
+        },
+        {
+          "outer_frame": 30,
+          "inner_frame": 22,
+          "difference_ms": 0.185
+        },
+        {
+          "outer_frame": 31,
+          "inner_frame": 23,
+          "difference_ms": 0.08
+        }
+      ]
+    }
+  ],
+  "scope": "Verified copies of U24 captures while Windows was stalled. Pairs are candidate associations from the same clock and are not decryption results."
+}

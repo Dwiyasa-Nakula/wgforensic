@@ -1,0 +1,9 @@
+﻿{
+    "acquired_utc":  "2026-11-26T01:35:26.9233860Z",
+    "method":  "Robocopy backup mode, ciphertext only",
+    "source":  "C:\\Program Files\\WireGuard\\Data\\Configurations\\wg-winpilot-dpapi-01.conf.dpapi",
+    "direct_sha256_access":  "access denied",
+    "source_sha256_if_readable":  null,
+    "bytes":  478,
+    "sha256":  "6523A8BC6F1F1DC9EE3B8BB1C5960FC0011CBA3A7EB90AF2A8BAB24BD66F3214"
+}

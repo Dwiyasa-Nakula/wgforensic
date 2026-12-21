@@ -1,0 +1,4 @@
+4fff90: Invalid hash (5df55c0df9bee5f3 vs. d7ef453ed354df7e)
+4fff90: Invalid object contents: Bad message
+File corruption detected at <WORKSPACE>/vm-data/disk-extract/ubuntu-offline-20261030-155319/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065ede432f1e50-0ad6e4e191c11f3c.journal~:5242768 (of 8388608 bytes, 62%).
+FAIL: <WORKSPACE>/vm-data/disk-extract/ubuntu-offline-20261030-155319/var/log/journal/825a90c416e44700920474daac55bf6d/system@00065ede432f1e50-0ad6e4e191c11f3c.journal~ (Bad message)

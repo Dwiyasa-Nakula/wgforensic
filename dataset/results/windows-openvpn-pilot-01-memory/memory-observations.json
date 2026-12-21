@@ -1,0 +1,391 @@
+{
+  "measured_utc": "2026-11-27T06:02:28.981317+00:00",
+  "core_sha256": "cb64a08b5906254f4c21ebf32da97af333ac5b1fc473417aa0007b2b637cfeb0",
+  "core_size_bytes": 6606241900,
+  "scope": "Exact string search in ELF file-backed PT_LOAD ranges. A hit does not identify a process or import time.",
+  "observations": {
+    "connector_executable": [
+      {
+        "needle": "ovpnconnector.exe",
+        "encoding": "ascii",
+        "count": 10,
+        "first_locations": [
+          {
+            "file_offset": 2674710330,
+            "guest_physical_address": "0x9f7196ce"
+          },
+          {
+            "file_offset": 3162747194,
+            "guest_physical_address": "0xbc8870ce"
+          },
+          {
+            "file_offset": 3182940763,
+            "guest_physical_address": "0xbdbc91ef"
+          },
+          {
+            "file_offset": 5042803462,
+            "guest_physical_address": "0x143ffd29a"
+          },
+          {
+            "file_offset": 5042803479,
+            "guest_physical_address": "0x143ffd2ab"
+          }
+        ]
+      },
+      {
+        "needle": "ovpnconnector.exe",
+        "encoding": "utf-16le",
+        "count": 112,
+        "first_locations": [
+          {
+            "file_offset": 25170354,
+            "guest_physical_address": "0x184d146"
+          },
+          {
+            "file_offset": 25170626,
+            "guest_physical_address": "0x184d256"
+          },
+          {
+            "file_offset": 28295634,
+            "guest_physical_address": "0x1b48166"
+          },
+          {
+            "file_offset": 978774880,
+            "guest_physical_address": "0x3a5baaf4"
+          },
+          {
+            "file_offset": 1602714912,
+            "guest_physical_address": "0x5f8c3cb4"
+          }
+        ]
+      }
+    ],
+    "profile_filename": [
+      {
+        "needle": "windows-openvpn-pilot-01.ovpn",
+        "encoding": "ascii",
+        "count": 2,
+        "first_locations": [
+          {
+            "file_offset": 4592555923,
+            "guest_physical_address": "0x129299727"
+          },
+          {
+            "file_offset": 5461918484,
+            "guest_physical_address": "0x15cfb02a8"
+          }
+        ]
+      },
+      {
+        "needle": "windows-openvpn-pilot-01.ovpn",
+        "encoding": "utf-16le",
+        "count": 17,
+        "first_locations": [
+          {
+            "file_offset": 2699663422,
+            "guest_physical_address": "0xa0ee57d2"
+          },
+          {
+            "file_offset": 3936544592,
+            "guest_physical_address": "0x1020fa6e4"
+          },
+          {
+            "file_offset": 4916442294,
+            "guest_physical_address": "0x13c77b44a"
+          },
+          {
+            "file_offset": 4920009686,
+            "guest_physical_address": "0x13cae236a"
+          },
+          {
+            "file_offset": 4920011350,
+            "guest_physical_address": "0x13cae29ea"
+          }
+        ]
+      }
+    ],
+    "server_certificate_name": [
+      {
+        "needle": "windows-openvpn-pilot-01-server",
+        "encoding": "ascii",
+        "count": 21,
+        "first_locations": [
+          {
+            "file_offset": 5088560412,
+            "guest_physical_address": "0x146ba04b0"
+          },
+          {
+            "file_offset": 5088562743,
+            "guest_physical_address": "0x146ba0dcb"
+          },
+          {
+            "file_offset": 5088647040,
+            "guest_physical_address": "0x146bb5714"
+          },
+          {
+            "file_offset": 5088684908,
+            "guest_physical_address": "0x146bbeb00"
+          },
+          {
+            "file_offset": 5532370556,
+            "guest_physical_address": "0x1612e0610"
+          }
+        ]
+      },
+      {
+        "needle": "windows-openvpn-pilot-01-server",
+        "encoding": "utf-16le",
+        "count": 1,
+        "first_locations": [
+          {
+            "file_offset": 5630365638,
+            "guest_physical_address": "0x167054f5a"
+          }
+        ]
+      }
+    ],
+    "lab_peer_endpoint": [
+      {
+        "needle": "192.168.56.105:1194",
+        "encoding": "ascii",
+        "count": 21,
+        "first_locations": [
+          {
+            "file_offset": 4916573830,
+            "guest_physical_address": "0x13c79b61a"
+          },
+          {
+            "file_offset": 5088559481,
+            "guest_physical_address": "0x146ba010d"
+          },
+          {
+            "file_offset": 5088561254,
+            "guest_physical_address": "0x146ba07fa"
+          },
+          {
+            "file_offset": 5088561811,
+            "guest_physical_address": "0x146ba0a27"
+          },
+          {
+            "file_offset": 5097148365,
+            "guest_physical_address": "0x1473d0f61"
+          }
+        ]
+      },
+      {
+        "needle": "192.168.56.105:1194",
+        "encoding": "utf-16le",
+        "count": 7,
+        "first_locations": [
+          {
+            "file_offset": 5096605456,
+            "guest_physical_address": "0x14734c6a4"
+          },
+          {
+            "file_offset": 5096606688,
+            "guest_physical_address": "0x14734cb74"
+          },
+          {
+            "file_offset": 5211803984,
+            "guest_physical_address": "0x14e1290e4"
+          },
+          {
+            "file_offset": 5211804512,
+            "guest_physical_address": "0x14e1292f4"
+          },
+          {
+            "file_offset": 5629327328,
+            "guest_physical_address": "0x166f57774"
+          }
+        ]
+      }
+    ],
+    "client_tunnel_ipv4": [
+      {
+        "needle": "10.240.0.2",
+        "encoding": "ascii",
+        "count": 69,
+        "first_locations": [
+          {
+            "file_offset": 1772917679,
+            "guest_physical_address": "0x69b15343"
+          },
+          {
+            "file_offset": 1772917714,
+            "guest_physical_address": "0x69b15366"
+          },
+          {
+            "file_offset": 2063959601,
+            "guest_physical_address": "0x7b0a45c5"
+          },
+          {
+            "file_offset": 2063959636,
+            "guest_physical_address": "0x7b0a45e8"
+          },
+          {
+            "file_offset": 2561015292,
+            "guest_physical_address": "0x98aabd90"
+          }
+        ]
+      },
+      {
+        "needle": "10.240.0.2",
+        "encoding": "utf-16le",
+        "count": 385,
+        "first_locations": [
+          {
+            "file_offset": 50827036,
+            "guest_physical_address": "0x30c4eb0"
+          },
+          {
+            "file_offset": 1147697196,
+            "guest_physical_address": "0x446d37c0"
+          },
+          {
+            "file_offset": 1713037292,
+            "guest_physical_address": "0x661f9f80"
+          },
+          {
+            "file_offset": 1940831068,
+            "guest_physical_address": "0x73b37af0"
+          },
+          {
+            "file_offset": 2109054380,
+            "guest_physical_address": "0x7dba5d40"
+          }
+        ]
+      }
+    ],
+    "connected_event": [
+      {
+        "needle": "EVENT: CONNECTED",
+        "encoding": "ascii",
+        "count": 12,
+        "first_locations": [
+          {
+            "file_offset": 4916573813,
+            "guest_physical_address": "0x13c79b609"
+          },
+          {
+            "file_offset": 5088561237,
+            "guest_physical_address": "0x146ba07e9"
+          },
+          {
+            "file_offset": 5097148348,
+            "guest_physical_address": "0x1473d0f50"
+          },
+          {
+            "file_offset": 5455636597,
+            "guest_physical_address": "0x15c9b2809"
+          },
+          {
+            "file_offset": 5583982617,
+            "guest_physical_address": "0x164418fad"
+          }
+        ]
+      },
+      {
+        "needle": "EVENT: CONNECTED",
+        "encoding": "utf-16le",
+        "count": 6,
+        "first_locations": [
+          {
+            "file_offset": 5096605422,
+            "guest_physical_address": "0x14734c682"
+          },
+          {
+            "file_offset": 5096606654,
+            "guest_physical_address": "0x14734cb52"
+          },
+          {
+            "file_offset": 5211803950,
+            "guest_physical_address": "0x14e1290c2"
+          },
+          {
+            "file_offset": 5211804478,
+            "guest_physical_address": "0x14e1292d2"
+          },
+          {
+            "file_offset": 5629327294,
+            "guest_physical_address": "0x166f57752"
+          }
+        ]
+      }
+    ],
+    "aes_gcm_data_channel": [
+      {
+        "needle": "data channel: cipher AES-256-GCM",
+        "encoding": "ascii",
+        "count": 10,
+        "first_locations": [
+          {
+            "file_offset": 5088561060,
+            "guest_physical_address": "0x146ba0738"
+          },
+          {
+            "file_offset": 5096607262,
+            "guest_physical_address": "0x14734cdb2"
+          },
+          {
+            "file_offset": 5522375470,
+            "guest_physical_address": "0x1609582c2"
+          },
+          {
+            "file_offset": 5522375822,
+            "guest_physical_address": "0x160958422"
+          },
+          {
+            "file_offset": 5532367950,
+            "guest_physical_address": "0x1612dfbe2"
+          }
+        ]
+      },
+      {
+        "needle": "data channel: cipher AES-256-GCM",
+        "encoding": "utf-16le",
+        "count": 1,
+        "first_locations": [
+          {
+            "file_offset": 5630364738,
+            "guest_physical_address": "0x167054bd6"
+          }
+        ]
+      }
+    ],
+    "peer_probe_marker": [
+      {
+        "needle": "OVPN-RAM-PEER-02",
+        "encoding": "ascii",
+        "count": 32,
+        "first_locations": [
+          {
+            "file_offset": 4656066472,
+            "guest_physical_address": "0x12cf2af3c"
+          },
+          {
+            "file_offset": 4656066488,
+            "guest_physical_address": "0x12cf2af4c"
+          },
+          {
+            "file_offset": 4656066504,
+            "guest_physical_address": "0x12cf2af5c"
+          },
+          {
+            "file_offset": 4656066520,
+            "guest_physical_address": "0x12cf2af6c"
+          },
+          {
+            "file_offset": 4731058952,
+            "guest_physical_address": "0x1316afa9c"
+          }
+        ]
+      },
+      {
+        "needle": "OVPN-RAM-PEER-02",
+        "encoding": "utf-16le",
+        "count": 0,
+        "first_locations": []
+      }
+    ]
+  }
+}

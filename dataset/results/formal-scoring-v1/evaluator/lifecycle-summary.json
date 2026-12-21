@@ -1,0 +1,57 @@
+{
+  "note": "Snapshot-chain integrity is separate from post-mortem content extraction.",
+  "paired_live_and_export": {
+    "S3": {
+      "disk_content_extracted": 0,
+      "pairs": 3,
+      "post_config": 3,
+      "post_package": 3,
+      "post_wg0": 0,
+      "pre_config": 3,
+      "pre_package": 3,
+      "pre_wg0": 3
+    },
+    "S4a": {
+      "disk_content_extracted": 0,
+      "pairs": 3,
+      "post_config": 3,
+      "post_package": 3,
+      "post_wg0": 0,
+      "pre_config": 3,
+      "pre_package": 3,
+      "pre_wg0": 3
+    },
+    "S4b": {
+      "disk_content_extracted": 0,
+      "pairs": 3,
+      "post_config": 3,
+      "post_package": 3,
+      "post_wg0": 0,
+      "pre_config": 3,
+      "pre_package": 3,
+      "pre_wg0": 3
+    },
+    "S5a": {
+      "disk_content_extracted": 0,
+      "pairs": 3,
+      "post_config": 0,
+      "post_package": 3,
+      "post_wg0": 0,
+      "pre_config": 3,
+      "pre_package": 3,
+      "pre_wg0": 3
+    },
+    "S5b": {
+      "disk_content_extracted": 0,
+      "pairs": 3,
+      "post_config": 3,
+      "post_package": 0,
+      "post_wg0": 0,
+      "pre_config": 3,
+      "pre_package": 3,
+      "pre_wg0": 3
+    }
+  },
+  "post_disk_artifact_content_analyzed": 0,
+  "post_snapshots_with_chain_records": 15
+}

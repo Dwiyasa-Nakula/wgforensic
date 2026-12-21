@@ -1,0 +1,372 @@
+{
+  "created_utc": "2026-11-10T10:24:09.715083+00:00",
+  "scope": "record and referenced-file integrity before blind scoring",
+  "audit_script_sha256": "cd574a919456ea37630c4479b7cb9ae56d7964b79ec881cd6e49d2ba2e5e9da3",
+  "register_sha256": "8397e2881d7fbb508d68aad5476829097d7b0d739ad2feb831f5c2ae1f575cc4",
+  "register_rows": 34,
+  "status_counts": {
+    "collected": 30,
+    "invalid": 4
+  },
+  "collected_by_scenario": {
+    "N0": 3,
+    "N1": 3,
+    "S0": 3,
+    "S1": 3,
+    "S2": 3,
+    "S3": 3,
+    "S4a": 3,
+    "S4b": 3,
+    "S5a": 3,
+    "S5b": 3
+  },
+  "timing_by_scenario": {
+    "N0": {
+      "qualified": 3
+    },
+    "N1": {
+      "qualified": 3
+    },
+    "S0": {
+      "qualified": 3
+    },
+    "S1": {
+      "qualified": 2,
+      "unqualified": 1
+    },
+    "S2": {
+      "qualified": 2,
+      "unqualified": 1
+    },
+    "S3": {
+      "qualified": 3
+    },
+    "S4a": {
+      "unqualified": 3
+    },
+    "S4b": {
+      "unqualified": 3
+    },
+    "S5a": {
+      "qualified": 3
+    },
+    "S5b": {
+      "qualified": 3
+    }
+  },
+  "timing_unqualified_run_ids": [
+    "linux-S1-03",
+    "linux-S2-04",
+    "linux-S4a-01",
+    "linux-S4a-02",
+    "linux-S4a-03",
+    "linux-S4b-02",
+    "linux-S4b-03",
+    "linux-S4b-04"
+  ],
+  "case_summaries": [
+    {
+      "run_id": "linux-N0-01",
+      "scenario_id": "N0",
+      "checks_passed": 9,
+      "checks_total": 9,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "da861dd7-456b-4b84-8aab-622130b80dc3",
+      "problems": []
+    },
+    {
+      "run_id": "linux-N0-02",
+      "scenario_id": "N0",
+      "checks_passed": 9,
+      "checks_total": 9,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "78a3c930-6715-44ba-aea8-cce6039937e8",
+      "problems": []
+    },
+    {
+      "run_id": "linux-N0-03",
+      "scenario_id": "N0",
+      "checks_passed": 9,
+      "checks_total": 9,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "ec7c67a7-0d36-4705-a031-4a04fa73a4f3",
+      "problems": []
+    },
+    {
+      "run_id": "linux-N1-01",
+      "scenario_id": "N1",
+      "checks_passed": 9,
+      "checks_total": 9,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "fd745cfc-f366-43a6-957b-efb1867e9a6e",
+      "problems": []
+    },
+    {
+      "run_id": "linux-N1-02",
+      "scenario_id": "N1",
+      "checks_passed": 9,
+      "checks_total": 9,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "0b387f7c-ca8d-4652-ae67-78ebe912306e",
+      "problems": []
+    },
+    {
+      "run_id": "linux-N1-03",
+      "scenario_id": "N1",
+      "checks_passed": 9,
+      "checks_total": 9,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "c15a730c-d640-4c2e-b046-5d895b02b734",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S0-01",
+      "scenario_id": "S0",
+      "checks_passed": 11,
+      "checks_total": 11,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "71d628e2-d252-490d-89e9-b7a65d67031a",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S0-03",
+      "scenario_id": "S0",
+      "checks_passed": 11,
+      "checks_total": 11,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "25842971-ce08-4619-b2bc-1fdff33e1a8f",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S0-04",
+      "scenario_id": "S0",
+      "checks_passed": 11,
+      "checks_total": 11,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "f4f59131-0177-4ce6-bc2e-ebd4f7dcb7be",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S1-01",
+      "scenario_id": "S1",
+      "checks_passed": 12,
+      "checks_total": 12,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "747a3edd-81bd-4dbe-ac41-95dbbb7d8c4c",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S1-02",
+      "scenario_id": "S1",
+      "checks_passed": 12,
+      "checks_total": 12,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "f9717c09-c212-4428-aa78-a092563127b5",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S1-03",
+      "scenario_id": "S1",
+      "checks_passed": 12,
+      "checks_total": 12,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": false,
+      "post_snapshot_uuid": "b0512a6a-98f2-4e8e-b1f3-1ca11c230481",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S2-03",
+      "scenario_id": "S2",
+      "checks_passed": 18,
+      "checks_total": 18,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "1e58a5b3-6ffa-47de-8ded-4fcb1e501efc",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S2-04",
+      "scenario_id": "S2",
+      "checks_passed": 18,
+      "checks_total": 18,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": false,
+      "post_snapshot_uuid": "d8806576-95a6-4fe7-906e-532c8942087e",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S2-05",
+      "scenario_id": "S2",
+      "checks_passed": 18,
+      "checks_total": 18,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "418ec0fa-280d-47ef-9923-cadcde78bd0f",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S3-01",
+      "scenario_id": "S3",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "69c7da8e-b619-4f4f-a4f2-9f9646de4bf2",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S3-02",
+      "scenario_id": "S3",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "aca35cce-9a28-450d-9c82-674a7c9d0533",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S3-03",
+      "scenario_id": "S3",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "f4200993-08e6-4f76-8d21-4ddd1c845756",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S4a-01",
+      "scenario_id": "S4a",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": false,
+      "post_snapshot_uuid": "e745e03c-5ecf-4d34-80d5-47e9be2438a7",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S4a-02",
+      "scenario_id": "S4a",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": false,
+      "post_snapshot_uuid": "91c07da6-2676-4ddc-8425-986cc91401cf",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S4a-03",
+      "scenario_id": "S4a",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": false,
+      "post_snapshot_uuid": "d206fce7-6bc7-4e75-b73f-ff68fcfe9c4e",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S4b-02",
+      "scenario_id": "S4b",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 2,
+      "subsecond_timing_qualified": false,
+      "post_snapshot_uuid": "0e231112-abd2-491b-bafb-10abed57c824",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S4b-03",
+      "scenario_id": "S4b",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 2,
+      "subsecond_timing_qualified": false,
+      "post_snapshot_uuid": "172bd94b-c309-44a9-8588-24e9ffb4d9c6",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S4b-04",
+      "scenario_id": "S4b",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 2,
+      "subsecond_timing_qualified": false,
+      "post_snapshot_uuid": "cc1080b1-73af-4613-989b-402f4b769fed",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S5a-01",
+      "scenario_id": "S5a",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "3cf7b755-1919-45a7-8324-a0fd6922c21b",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S5a-02",
+      "scenario_id": "S5a",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "a0920e44-cf31-4f91-9f7a-843b7110b59c",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S5a-03",
+      "scenario_id": "S5a",
+      "checks_passed": 21,
+      "checks_total": 21,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "ec2ee94f-ee10-4046-8d23-1deac7dbae23",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S5b-01",
+      "scenario_id": "S5b",
+      "checks_passed": 22,
+      "checks_total": 22,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "026a8c6d-d0b2-4f0c-82c5-d4de49405371",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S5b-02",
+      "scenario_id": "S5b",
+      "checks_passed": 22,
+      "checks_total": 22,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "fe394f8c-d95d-41f7-ae8a-4e5d0a0f12e9",
+      "problems": []
+    },
+    {
+      "run_id": "linux-S5b-03",
+      "scenario_id": "S5b",
+      "checks_passed": 22,
+      "checks_total": 22,
+      "pcap_segments": 1,
+      "subsecond_timing_qualified": true,
+      "post_snapshot_uuid": "a3cf33c1-e395-44af-ad75-0976e3887226",
+      "problems": []
+    }
+  ],
+  "failures": [],
+  "ready_for_blind_scoring": true,
+  "limitation": "This audit checks stored VDI-chain records and their hashes; it does not rehash the underlying VDI bytes or score forensic claims."
+}

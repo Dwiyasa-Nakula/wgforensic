@@ -1,0 +1,289 @@
+{
+  "acquisition_type": "linux_live",
+  "memory_status": "not_requested",
+  "memory_tool": null,
+  "kernel": "7.0.0-38-generic",
+  "files": [
+    {
+      "path": "acquisition-end-utc.txt",
+      "size": 21,
+      "sha256": "397cdce0737a34c208cbc8d5898a58a07466a7a631fa402b44b6a4456cb8acc4"
+    },
+    {
+      "path": "acquisition-start-utc.txt",
+      "size": 21,
+      "sha256": "921b6c5df656a80ed9d73085ef372943941775260558e7b49eec777b9815fcc5"
+    },
+    {
+      "path": "clock-utc.txt",
+      "size": 21,
+      "sha256": "921b6c5df656a80ed9d73085ef372943941775260558e7b49eec777b9815fcc5"
+    },
+    {
+      "path": "interface-addresses.json",
+      "size": 2162,
+      "sha256": "59a7e5e36e83961ca3bb4f8947090d1a6850039eabe96212ce98e3474a718405"
+    },
+    {
+      "path": "ip-address-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ip-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ip-route-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "journal-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "journal-wireguard.txt",
+      "size": 272,
+      "sha256": "de9d76d910742e8f98a2823ee74fbc8b50613dd0e118a8aea0398b7e765e4e83"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/interface-addresses.json",
+      "size": 1455,
+      "sha256": "4580bc8922362944c32bb9ec011f42031f09eb07c6348a4620897005e75caa23"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/ip-address-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/ip-route-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/routes.json",
+      "size": 1626,
+      "sha256": "6d77f70d1ed64c090abf1bb945ee417fe1bd3882f5ce74c135e12dce6e1c3965"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/ss-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/udp-sockets.txt",
+      "size": 198,
+      "sha256": "4081845925838772fcedf29d04a0253e229fda8773226338cba983162e51d149"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/wg-endpoints.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/wg-endpoints.txt",
+      "size": 68,
+      "sha256": "bb35c4d8fea37bcc5e4470b50fcf0c0a69100bf0dbc8c98f57e92a2004d84c91"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/wg-interfaces.txt",
+      "size": 4,
+      "sha256": "58284e12bf64f65aeee84eb7c5e28c7b81a3b625e70e38fbfa6c8fac1cd2389b"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/wg-latest-handshakes.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/wg-latest-handshakes.txt",
+      "size": 60,
+      "sha256": "5098d612fafc4faadc21ac7b86d00e4c1030d19020504b870981a83fedb65396"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/wg-public-key.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/wg-public-key.txt",
+      "size": 49,
+      "sha256": "f0de1f7674070ad96ab7117cb358ae158eaf1d18053d0df69eae1fac8e5fd008"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/wg-transfer.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-c-cb2ac5d7/wg-transfer.txt",
+      "size": 59,
+      "sha256": "3ac09c186599ace527ffa5c12aa79966c22897f44dffffccfc5a27778e4fc615"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/interface-addresses.json",
+      "size": 1455,
+      "sha256": "f1cd99af0553a996c543c23c56480ea10c9ff9677c47ea4954f0969999cf79b6"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/ip-address-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/ip-route-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/routes.json",
+      "size": 1626,
+      "sha256": "75165f542a749baba3529e21e6d493d8079dfc2f71efd851055edcb4aa23b69b"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/ss-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/udp-sockets.txt",
+      "size": 198,
+      "sha256": "f445ec89fec85b076066b8adb4032aa7bc6f92831be0eae32ddb1190f27ea73a"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/wg-endpoints.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/wg-endpoints.txt",
+      "size": 68,
+      "sha256": "82b2684c784dd8b152d0cb0858375d798334532de001d983f8612733a5c4a47a"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/wg-interfaces.txt",
+      "size": 4,
+      "sha256": "58284e12bf64f65aeee84eb7c5e28c7b81a3b625e70e38fbfa6c8fac1cd2389b"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/wg-latest-handshakes.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/wg-latest-handshakes.txt",
+      "size": 60,
+      "sha256": "66059918fbf5fc866914e943b7672ef222db561136a437813c94dff2360388ad"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/wg-public-key.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/wg-public-key.txt",
+      "size": 49,
+      "sha256": "00280f2a991c8121f56f147a4d003b732283df809a9de08aa352872ba687b26f"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/wg-transfer.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "netns-wf-s-cb2ac5d7/wg-transfer.txt",
+      "size": 59,
+      "sha256": "f8dc4d758ca3f1f0850a88571182325eca66360ad41c8d32c891a54b976d757f"
+    },
+    {
+      "path": "network-namespaces.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "network-namespaces.txt",
+      "size": 44,
+      "sha256": "c40a98c009579b7da710c8a871a20f425ebb567d8de9f54ba489146685814939"
+    },
+    {
+      "path": "routes.json",
+      "size": 2803,
+      "sha256": "52b732cebd3786583081fe26c7ce10aa2070f96fa280130defac78dba3badf72"
+    },
+    {
+      "path": "ss-error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "udp-sockets.txt",
+      "size": 963,
+      "sha256": "dfe71270499e689c6d2fe92a56c55b58b9b0c8c41ae6c4bba97996e6a62a9ae4"
+    },
+    {
+      "path": "uname.txt",
+      "size": 130,
+      "sha256": "9e16f55986d9ce1136b6c0a994649f45ac1fa476de1302e67a96ad50f833eef1"
+    },
+    {
+      "path": "wg-endpoints.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-endpoints.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-interfaces.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-interfaces.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-latest-handshakes.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-latest-handshakes.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-public-key.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-public-key.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-transfer.error.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wg-transfer.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wireguard-links.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "note": "Live commands and RAM capture alter target state; memory may contain secrets."
+}

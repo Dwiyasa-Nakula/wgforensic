@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "offline_record_matches_chain_manifest": true,
+    "two_vdi_hashes_recorded": true,
+    "host_confirmed_poweroff": true,
+    "installed_cli_hash_matches": true,
+    "stopped_live_state_hash_matches": true,
+    "three_service_logs_match_stopped_live": true,
+    "audit_log_matches_empty_json": true,
+    "ntfs_volume_metadata_read": true
+  },
+  "passed": 8,
+  "total": 8,
+  "service_log_matches": [
+    {
+      "path": "\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261127T173750-1795775870.txt",
+      "offline_sha256": "1427c7d741c24ce95cb302319cee145dfe4e875e1ee9ef94f32f5a0df3505c08",
+      "stopped_live_matches": true
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261129T213836-1795963116.txt",
+      "offline_sha256": "80f9a721966180dfc86aafa62b7033f9ed088dbd065e721824902c35db1e3569",
+      "stopped_live_matches": true
+    },
+    {
+      "path": "\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261129T222049-1795965649.txt",
+      "offline_sha256": "e7e8666fcbe2d18caac54e6e1773d7c8f70734598f630adb9299a6f63266551f",
+      "stopped_live_matches": true
+    }
+  ]
+}

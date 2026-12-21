@@ -1,0 +1,33 @@
+﻿{
+    "stage":  "active",
+    "boot_utc":  "2026-11-29T15:20:09.5000000Z",
+    "backend_state":  "Running",
+    "service_state":  "Running",
+    "version":  "1.104.7-tfb3b9b296-g0651cc45e",
+    "self":  {
+                 "HostName":  "Win11-VM",
+                 "TailscaleIPs":  [
+                                      "100.103.23.90",
+                                      "fd7a:115c:a1e0::a101:17f1"
+                                  ],
+                 "Online":  true,
+                 "InNetworkMap":  true
+             },
+    "lab_peer":  [
+                     {
+                         "HostName":  "ubuntu2204",
+                         "TailscaleIPs":  [
+                                              "100.69.83.46",
+                                              "fd7a:115c:a1e0::222d:532f"
+                                          ],
+                         "Online":  true,
+                         "Active":  true,
+                         "CurAddr":  "192.168.56.105:41641",
+                         "Relay":  "sin",
+                         "PeerRelay":  "",
+                         "LastHandshake":  "2026-11-29T23:04:59.1694602+07:00",
+                         "RxBytes":  1900,
+                         "TxBytes":  956
+                     }
+                 ]
+}

@@ -1,0 +1,325 @@
+{
+  "run_id": "linux-S2-05",
+  "scenario_id": "S2",
+  "rehearsal_only": false,
+  "checks": {
+    "capture_manifest_hash_and_size": true,
+    "live_file_hashes": true,
+    "sanitized_export_hashes": true,
+    "post_snapshot_present": true,
+    "wireguard_tools_installed": true,
+    "wg0_config_exported": true,
+    "config_private_key_redacted": true,
+    "live_wg0_interface": true,
+    "client_handshake_recorded": true,
+    "peer_handshake_recorded": true,
+    "outer_initiation_and_response": true,
+    "peer_clock_records": true,
+    "peer_ground_truth_hashes": true,
+    "client_http_matches_peer": true,
+    "peer_http_event": true,
+    "peer_dns_event": true,
+    "wireguard_transport_in_outer_pcap": true,
+    "peer_ready_before_summary": true
+  },
+  "all_checks_passed": true,
+  "pcap": {
+    "path": "<WORKSPACE>/results\\lifecycle-study\\linux-S2-05\\outer.pcap",
+    "bytes": 3148901,
+    "sha256": "a15efad69c669cacf554cfc5a24c585dfe5a66f67ce7247bf5fd3d6aa64fce8f",
+    "udp_packets": 65,
+    "udp_packets_on_51820": 20,
+    "packets_on_51820": [
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "69a64233ffddebd7e74f1f84c0709710e3238e89c4e7f8e00f89415ec30a3444",
+        "payload_bytes": 148
+      },
+      {
+        "source_ip": "192.168.56.20",
+        "destination_ip": "192.168.56.10",
+        "source_port": 51820,
+        "destination_port": 51291,
+        "payload_sha256": "eaf4b4055851b740aaf774ccaf6e3c576dc97d8897be5a232f5f6845eeca8154",
+        "payload_bytes": 92
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "9375d0994bf43bc4042eed16919268e608f5111ab4fb862ee8587f150662a526",
+        "payload_bytes": 32
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "5535c08c3d58ee27b6a936dd359ded4c5b83cf57994c2d2e83b1cb61469f5317",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.20",
+        "destination_ip": "192.168.56.10",
+        "source_port": 51820,
+        "destination_port": 51291,
+        "payload_sha256": "c185a1a16cb0534e152bd29ab4bd48ad0eaded992a180818173d00cf4832d819",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "50d0ba8a602ee0a5c90ad517ed006636c04895ab182e40d610da12ad1039f5ee",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "fcced6cc858f2a35c51277fe610940f4d2927e9047122aac2daba44ec124e64f",
+        "payload_bytes": 176
+      },
+      {
+        "source_ip": "192.168.56.20",
+        "destination_ip": "192.168.56.10",
+        "source_port": 51820,
+        "destination_port": 51291,
+        "payload_sha256": "96740b8bbf3c00761f62f288273032d6412f7765daa83d54c7ae177ff13b6f82",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.20",
+        "destination_ip": "192.168.56.10",
+        "source_port": 51820,
+        "destination_port": 51291,
+        "payload_sha256": "db209826676029d192845dc3bf8663630a9995cb2a129ded1659dc72a2d02310",
+        "payload_bytes": 240
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "0e5c9eb8c6a4caa6f9b938628732e2eeff41794259b18911cc85138d0243e800",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.20",
+        "destination_ip": "192.168.56.10",
+        "source_port": 51820,
+        "destination_port": 51291,
+        "payload_sha256": "e3bfe4548918dd01278a8ef050a5bf8c34da179315ae1c2e1028b253340faecc",
+        "payload_bytes": 1120
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "565a5b0c754830e54c7e1c7edd652ad448ce6d339285d0727b73ba84f05a8984",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "e0d19d1cf42b582d6a955791d026163027cc5b161dfd5fb8da4a25630a06a9ab",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.20",
+        "destination_ip": "192.168.56.10",
+        "source_port": 51820,
+        "destination_port": 51291,
+        "payload_sha256": "dca3418a83a536739d060b608c66f78a08fbf57f3816717559a5fceb03062742",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "a3c9fb309385933bb80e23ae78482426f66324c3a522c2ae0863406fa10cad81",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "f8182956a6ec7413a34f0357086c64c782846bf9cfedb8a227b4c2309ec05e03",
+        "payload_bytes": 96
+      },
+      {
+        "source_ip": "192.168.56.20",
+        "destination_ip": "192.168.56.10",
+        "source_port": 51820,
+        "destination_port": 51291,
+        "payload_sha256": "489f24903b65686c38a4802f0084e37d3db875e94422ae002af7a513cdbeaa17",
+        "payload_bytes": 112
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "b4580a1e52cb3d3d7d25edb49543a4a0aecf77b664d03e54eb0444a2e6b21882",
+        "payload_bytes": 32
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "cc8a1774b1a7d3326ca9e7abd3f277949abe524726731876de099f8a44222f6e",
+        "payload_bytes": 32
+      },
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.20",
+        "source_port": 51291,
+        "destination_port": 51820,
+        "payload_sha256": "a3e8244d6bf79eeaf4a24a03a619a506a414bb58415dfb0b2ef26ea7ef8b8956",
+        "payload_bytes": 32
+      }
+    ],
+    "wireguard_structures": {
+      "initiation": 1,
+      "response": 1,
+      "keepalive": 4,
+      "transport": 14
+    }
+  },
+  "live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S2-05",
+    "verified_file_hashes": 26,
+    "failures": [],
+    "wireguard_interfaces_text": "wg0",
+    "wireguard_link_has_wg0": true
+  },
+  "sanitized_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S2-05",
+    "verified_file_hashes": 7,
+    "failures": [],
+    "wireguard_tools_installed": true,
+    "wireguard_config_sources": [
+      "/etc/wireguard/wg0.conf"
+    ],
+    "journal_record_count": 3
+  },
+  "post_snapshot_uuid": "418ec0fa-280d-47ef-9923-cadcde78bd0f",
+  "stimulus": null,
+  "client_setup": {
+    "created_utc": "2026-11-10T06:35:44.864724+00:00",
+    "scenario_id": "S0",
+    "client_public_key": "BxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=",
+    "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+    "wireguard_package": "1.0.20210914-1ubuntu4",
+    "package_index_mode": "frozen_v3_baseline_indices_no_update",
+    "wireguard_version": "wireguard-tools v1.0.20210914 - https://git.zx2c4.com/wireguard-tools/",
+    "client_wg_interface_present": false,
+    "config_path": "/etc/wireguard/wg0.conf",
+    "config_mode": "0o600",
+    "note": "Client private key and configuration are not exported in this ground-truth record."
+  },
+  "client_handshake": {
+    "time_utc": "2026-11-10T06:35:50.812365+00:00",
+    "scenario_stage": "S1_handshake",
+    "client_public_key": "BxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=",
+    "interfaces": "wg0",
+    "endpoints": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t192.168.56.20:51820",
+    "latest_handshakes": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t1794292550",
+    "transfer": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=\t92\t180",
+    "hostonly_ip": "192.168.56.10",
+    "tunnel_ip": "10.239.0.1",
+    "application_workload_started": false
+  },
+  "peer_activation": {
+    "time_utc": "2026-11-10T06:35:48.999284+00:00",
+    "role": "wireguard_peer",
+    "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+    "client_public_key": "BxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=",
+    "hostonly_ip": "192.168.56.20",
+    "tunnel_ip": "10.239.0.2",
+    "wg_interfaces": "wg0",
+    "wg_endpoints": "BxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=\t(none)",
+    "wg_latest_handshakes": "BxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=\t0",
+    "wg_transfer": "BxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=\t0\t0",
+    "note": "Public peer-side setup witness; private key remains on peer."
+  },
+  "peer_state": {
+    "time_utc": "2026-11-10T06:36:56.216455+00:00",
+    "role": "wireguard_peer",
+    "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+    "interfaces": "wg0",
+    "endpoints": "BxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=\t192.168.56.10:51291",
+    "latest_handshakes": "BxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=\t1794292550",
+    "transfer": "BxZyTVbfb9HqyOFRG+Lz64eCEH14urWdGHV7L/m3G3M=\t1124\t1852",
+    "hostonly_interface": "enp0s9",
+    "hostonly_ip": "192.168.56.20",
+    "tunnel_ip": "10.239.0.2"
+  },
+  "client_workload": {
+    "started_utc": "2026-11-10T06:35:53.279493689Z",
+    "ended_utc": "2026-11-10T06:35:53.406542699Z",
+    "scenario_stage": "S2_application_workload",
+    "http_url": "http://10.239.0.2:18080/workload.bin",
+    "http_response_bytes": 1024,
+    "http_payload_sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9",
+    "dns_query": "pilot.test",
+    "dns_answer": "10.239.0.2",
+    "note": "Client-side observation; compare with independent peer ground truth."
+  },
+  "peer_ground_truth": {
+    "path": "<WORKSPACE>/results\\lifecycle-study\\linux-S2-05\\wg-peer-linux-S2-05",
+    "summary": {
+      "start_utc": "2026-11-10T06:35:52.447247+00:00",
+      "end_utc": "2026-11-10T06:36:54.642648+00:00",
+      "bind_ip": "10.239.0.2",
+      "http_port": 18080,
+      "dns_port": 15353,
+      "workload_bytes": 1024,
+      "workload_sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9",
+      "counts": {
+        "http_get": 1,
+        "dns_query": 1
+      },
+      "note": "Independent peer-side application ground truth."
+    },
+    "events": [
+      {
+        "time_utc": "2026-11-10T06:35:53.484146+00:00",
+        "event": "http_get",
+        "source_ip": "10.239.0.1",
+        "source_port": 42806,
+        "path": "/workload.bin",
+        "response_status": 200,
+        "response_bytes": 1024,
+        "payload_sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"
+      },
+      {
+        "time_utc": "2026-11-10T06:35:53.559273+00:00",
+        "event": "dns_query",
+        "source_ip": "10.239.0.1",
+        "source_port": 34371,
+        "query": "pilot.test",
+        "answer": "10.239.0.2",
+        "response_bytes": 44
+      }
+    ],
+    "hash_failures": []
+  },
+  "limitations": [
+    "Evidence verification checks integrity and scenario consistency; it does not calculate research accuracy or persistence rates.",
+    "The sanitized export is not a post-mortem disk image.",
+    "A negative PCAP result applies only to this captured interval."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+    "observed_utc":  "2026-11-29T16:26:54.2007550Z",
+    "virtualbox_reported_state":  "01:48:22.632403 Console: Machine state changed to \u0027PoweredOff\u0027",
+    "host_log":  "<VBOX_VMS>/Win11-VM\\Logs\\VBox.log",
+    "log_sha256":  "80113c4e5bf52ee4a814d9109aa665194ab6d50902f33953c39270cd0507e0a0",
+    "transitions":  [
+                        "01:48:17.096239 Console: Machine state changed to \u0027Paused\u0027",
+                        "01:48:22.369287 Console: Machine state changed to \u0027Stopping\u0027",
+                        "01:48:22.632403 Console: Machine state changed to \u0027PoweredOff\u0027"
+                    ],
+    "acquisition_context":  "Operator powered off Win11-VM while Windows Update was taking a long time",
+    "clean_shutdown":  false
+}

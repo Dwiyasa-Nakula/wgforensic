@@ -1,0 +1,266 @@
+﻿[
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  3,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "255.255.255.255/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "255.255.255.255/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "255.255.255.255/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  3,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "224.0.0.0/4",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "224.0.0.0/4",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "224.0.0.0/4",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  3,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "192.168.56.255/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  3,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "192.168.56.104/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  3,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "192.168.56.0/24",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "127.255.255.255/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "127.0.0.1/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "127.0.0.0/8",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "wg-winpilot-01",
+        "InterfaceIndex":  14,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "10.239.0.2/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  0
+    },
+    {
+        "InterfaceAlias":  "wg-winpilot-01",
+        "InterfaceIndex":  14,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "10.239.0.1/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "10.0.2.255/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "10.0.2.15/32",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "10.0.2.0/24",
+        "NextHop":  "0.0.0.0",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  2,
+        "DestinationPrefix":  "0.0.0.0/0",
+        "NextHop":  "10.0.2.2",
+        "RouteMetric":  0
+    },
+    {
+        "InterfaceAlias":  "wg-winpilot-01",
+        "InterfaceIndex":  14,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "ff00::/8",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  3,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "ff00::/8",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "ff00::/8",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "ff00::/8",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  3,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "fe80::65bc:9b77:dbb3:1f1b/128",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "fe80::2b97:750d:cc88:1c2/128",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "wg-winpilot-01",
+        "InterfaceIndex":  14,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "fe80::1b2d:80ac:6470:cc1d/128",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "wg-winpilot-01",
+        "InterfaceIndex":  14,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "fe80::/64",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet 2",
+        "InterfaceIndex":  3,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "fe80::/64",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "fe80::/64",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "fd17:625c:f037:2:7855:f0ed:8e87:c3d3/128",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "fd17:625c:f037:2:1b91:cbc2:a6d:d3d3/128",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "fd17:625c:f037:2::/64",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+        "InterfaceIndex":  1,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "::1/128",
+        "NextHop":  "::",
+        "RouteMetric":  256
+    },
+    {
+        "InterfaceAlias":  "Ethernet",
+        "InterfaceIndex":  7,
+        "AddressFamily":  23,
+        "DestinationPrefix":  "::/0",
+        "NextHop":  "fe80::2",
+        "RouteMetric":  256
+    }
+]

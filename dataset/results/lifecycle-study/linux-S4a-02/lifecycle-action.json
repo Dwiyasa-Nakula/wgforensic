@@ -1,0 +1,11 @@
+﻿{
+    "scenario_id":  "S4a",
+    "success":  true,
+    "started_utc":  "2026-11-10T07:11:33.6327119Z",
+    "ssh_returned_utc":  "2026-11-10T07:12:17.1616202Z",
+    "ended_utc":  "2026-11-10T07:15:17.1665461Z",
+    "method":  "sudo systemctl reboot",
+    "before_boot_id":  "ee3ce2a8-deff-46d4-ac5c-45cac6db0b27",
+    "after_boot_id":  "d0a64ad2-2fd4-4559-b65a-afc92cb56d65",
+    "note":  "The S4b pre-restart PCAP was finalized after poweroff; its post-restart PCAP is separate."
+}

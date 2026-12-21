@@ -1,0 +1,6 @@
+﻿{
+    "host_request_utc":  "2026-11-26T01:21:26.0966613+00:00",
+    "host_reply_utc":  "2026-11-26T01:21:26.6590391+00:00",
+    "peer_epoch_ns":  "1795656085617160585",
+    "note":  "One post-capture SSH sample. It bounds the clock reading during this sample only."
+}

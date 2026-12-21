@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-11-23T17:59:06.012639+00:00",
+  "snapshot_uuid": "662fe203-3aaf-46e7-a3e8-8e9486a36bf2",
+  "disk_chain_manifest_sha256": "7a29e416513f0b6e950105fd46898b7d8c8a5fe18d80ece186abca193687b598",
+  "method": "Read-only VDI overlay, BitLocker clear protector, and allocated NTFS paths",
+  "parser_versions": {
+    "dissect.fve": "4.6",
+    "dissect.ntfs": "3.16"
+  },
+  "artifacts": [
+    {
+      "path": "\\Program Files\\WireGuard\\wireguard.exe",
+      "status": "file present",
+      "bytes": 9354360,
+      "sha256": "04c71fb1a555a6ace40d3ae9113c90c4829d7ca1d6c903fd20a8d41a0e2bef94"
+    },
+    {
+      "path": "\\Program Files\\WireGuard\\wg.exe",
+      "status": "file present",
+      "bytes": 140408,
+      "sha256": "e1f8cb5c9e30a878fa7eb0b2251bb4eb4946e669063e6fd5e4383ca4bd0dcaf2"
+    },
+    {
+      "path": "\\Program Files\\WireGuard\\Data\\log.bin",
+      "status": "file present",
+      "bytes": 1064968,
+      "sha256": "d6caa36009078ec4852c8a040c42e89c73e52e5e36c829f676d39643a9715d55"
+    },
+    {
+      "path": "\\Program Files\\WireGuard\\Data\\Configurations",
+      "status": "not found"
+    },
+    {
+      "path": "\\ProgramData\\WG-Forensics-Pilot-01\\tunnel-identity\\wg-winpilot-01.conf",
+      "status": "file present",
+      "bytes": 219,
+      "sha256": "95298bf0fa564081b7a8e5659b0fde64b36f5b2540f356c67ac9da80b708b264"
+    },
+    {
+      "path": "\\Windows\\System32\\config\\SYSTEM",
+      "status": "file present",
+      "bytes": 16252928,
+      "sha256": "df75d18c2df380e04c9123713c258a626d3da70cf1ecbd854ec0600d3dae90b8"
+    },
+    {
+      "path": "\\Windows\\System32\\winevt\\Logs\\System.evtx",
+      "status": "file present",
+      "bytes": 1118208,
+      "sha256": "7733ca1ca3b04c09224eaa423b1df5bc268a445b794d6ae52e8b710a361cc189"
+    },
+    {
+      "path": "\\Windows\\System32\\winevt\\Logs\\Application.evtx",
+      "status": "file present",
+      "bytes": 1118208,
+      "sha256": "2b5951dfeffae052d45fa17238072755b8b9f500a3a54425e831a5bdb6ba662f"
+    }
+  ],
+  "comparison": {
+    "wireguard_executable_install_sha256": "04c71fb1a555a6ace40d3ae9113c90c4829d7ca1d6c903fd20a8d41a0e2bef94",
+    "wireguard_executable_matches_install": true
+  }
+}

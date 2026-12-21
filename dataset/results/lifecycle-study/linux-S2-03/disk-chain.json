@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-11-10T04:26:22.341026+00:00",
+  "vm_config": "<VBOX_VMS>/WGCleanENV\\WGCleanENV.vbox",
+  "vm_config_sha256": "1b94d1afd22215db21ae0d48205b0a5083900e0e7a3e8ac9c4065262e80cace8",
+  "machine_uuid": "e33069de-fa34-4081-abfa-694814331a1c",
+  "snapshot_name": "linux-S2-03-post",
+  "snapshot_uuid": "1e58a5b3-6ffa-47de-8ded-4fcb1e501efc",
+  "snapshot_disk_controller": "SATA",
+  "metadata_only": false,
+  "chain_root_to_snapshot": [
+    {
+      "uuid": "76d1fe5b-a9da-494f-a577-cfef08abe798",
+      "parent_uuid": null,
+      "path": "<DOWNLOADS>/Ubuntu_24.04_WGCleanENV\\Ubuntu_24.04_WGCleanENV.COM.vdi",
+      "bytes": 7739539456,
+      "mtime_ns": 1794150045993945500,
+      "sha256": "61a4e7ff5a40c2dcdb5cf6129af31467ed4f0d60f345fcaeb1bd525085a51008"
+    },
+    {
+      "uuid": "49b6c0c4-16d6-489e-9149-03babe1abd58",
+      "parent_uuid": "76d1fe5b-a9da-494f-a577-cfef08abe798",
+      "path": "<VBOX_VMS>/WGCleanENV\\Snapshots\\{49b6c0c4-16d6-489e-9149-03babe1abd58}.vdi",
+      "bytes": 111149056,
+      "mtime_ns": 1794221225985898400,
+      "sha256": "3ce9baecb538443777eadea3157e08a3240c36c9210cc2a1a7ff7c89e75cc2a2"
+    },
+    {
+      "uuid": "3db76dcb-1f19-4992-92bd-8ece732b364d",
+      "parent_uuid": "49b6c0c4-16d6-489e-9149-03babe1abd58",
+      "path": "<VBOX_VMS>/WGCleanENV\\Snapshots\\{3db76dcb-1f19-4992-92bd-8ece732b364d}.vdi",
+      "bytes": 96468992,
+      "mtime_ns": 1794225735145159600,
+      "sha256": "062286cc78276f9af3a8b1fe9b3c5dce5f2575810311e3d290805f12b84bb44d"
+    },
+    {
+      "uuid": "ab479e80-99a8-4ee4-9a4e-8b48d1beb4f8",
+      "parent_uuid": "3db76dcb-1f19-4992-92bd-8ece732b364d",
+      "path": "<VBOX_VMS>/WGCleanENV\\Snapshots\\{ab479e80-99a8-4ee4-9a4e-8b48d1beb4f8}.vdi",
+      "bytes": 495976448,
+      "mtime_ns": 1794284757052936700,
+      "sha256": "c96c2e31ded4afb91f6d126e71594f3bf6aac1c902dc8eb266be404e0e108f5d"
+    }
+  ],
+  "note": "Every listed parent VDI is required to reconstruct this snapshot's disk. Hashes identify original source files; do not delete or merge a parent."
+}

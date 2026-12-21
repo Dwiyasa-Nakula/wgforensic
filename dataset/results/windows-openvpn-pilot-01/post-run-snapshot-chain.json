@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-27T04:24:10.634733+00:00",
+  "vm_config": "<VBOX_VMS>/Win11-VM\\Win11-VM.vbox",
+  "vm_config_sha256": "eb4da4c47431d0787e1adaeca3f1643883f6b3db183bef43512ca5c42120ecab",
+  "machine_uuid": "f406f760-12d0-4d3d-97cd-f11d9d3334d0",
+  "snapshot_name": "windows-openvpn-pilot-01-post",
+  "snapshot_uuid": "e1480ab8-8ff5-451d-aad6-93db2ae7e2eb",
+  "snapshot_disk_controller": "SATA",
+  "metadata_only": false,
+  "chain_root_to_snapshot": [
+    {
+      "uuid": "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+      "parent_uuid": null,
+      "path": "<VBOX_VMS>/Win11-VM\\Win11-VM.vdi",
+      "bytes": 33334231040,
+      "mtime_ns": 1795400464597439800,
+      "sha256": "e906e0cf0b3736e1dfb39e92a011ae197447c005a47b386cc638217a126151a5"
+    },
+    {
+      "uuid": "e0d1afbd-b52d-4170-8302-22e5ebf61678",
+      "parent_uuid": "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+      "path": "<VBOX_VMS>/Win11-VM\\Snapshots\\{e0d1afbd-b52d-4170-8302-22e5ebf61678}.vdi",
+      "bytes": 6804209664,
+      "mtime_ns": 1795751305931700900,
+      "sha256": "5bd10a6f8bc13b7a6aa9204fbd5d4a9f3d768179085cfc94e891c1c8e1fddcca"
+    }
+  ],
+  "note": "Every listed parent VDI is required to reconstruct this snapshot's disk. Hashes identify original source files; do not delete or merge a parent."
+}

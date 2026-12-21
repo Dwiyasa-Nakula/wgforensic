@@ -1,0 +1,4 @@
+timestamp,event,description,source,confidence,finding_id,timestamp_note
+2026-11-10T09:33:31Z,package_install,apt install: wireguard-tools,/var/log/apt/history.log @ line 57,confirmed,F00002,apt Start-Date (local time)
+2026-11-10T09:33:32Z,dpkg_install,dpkg install wireguard-tools:amd64 1.0.20210914-1ubuntu4,/var/log/dpkg.log @ line 11862,confirmed,F00003,dpkg.log (local time)
+2026-11-10T09:33:46.708806Z,module_loaded,WireGuard kernel module 1.0.0 loaded,/var/log/syslog @ line 1,confirmed,F00005,syslog RFC3339

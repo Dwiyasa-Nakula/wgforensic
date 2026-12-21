@@ -1,0 +1,81 @@
+﻿[
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\audit-log.json",
+        "bytes":  2,
+        "last_write_utc":  "2026-11-27T10:37:57.3508099Z",
+        "sha256":  "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\derpmap.cached.json",
+        "bytes":  15538,
+        "last_write_utc":  "2026-11-29T15:26:33.5579616Z",
+        "sha256":  "6e9f4e0763dc40a2172470e9c9adaffb427f48b248d97b1f35a94055c3c2d26a",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\server-state.conf",
+        "bytes":  2540,
+        "last_write_utc":  "2026-11-29T15:26:33.5264135Z",
+        "sha256":  "f8ed3ff0427c9099da143ce2f5fceee364b11952ce73a464a8c474ccab0280b3",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\tailscaled.log.conf",
+        "bytes":  209,
+        "last_write_utc":  "2026-11-27T10:37:50.7181206Z",
+        "sha256":  "f92e15bc441683022775a7923ae5a55545c232b51bf5aa2090298fe53cec4c89",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\tailscaled.log1.txt",
+        "bytes":  0,
+        "last_write_utc":  "2026-11-29T16:05:11.0241395Z",
+        "status":  "hash_unavailable"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\tailscaled.log2.txt",
+        "bytes":  0,
+        "last_write_utc":  "2026-11-29T16:05:07.7766907Z",
+        "status":  "hash_unavailable"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261127T173750-1795775870.txt",
+        "bytes":  25647,
+        "last_write_utc":  "2026-11-27T10:54:50.3746996Z",
+        "sha256":  "1427c7d741c24ce95cb302319cee145dfe4e875e1ee9ef94f32f5a0df3505c08",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261129T213836-1795963116.txt",
+        "bytes":  8875,
+        "last_write_utc":  "2026-11-29T15:11:55.8686371Z",
+        "sha256":  "80f9a721966180dfc86aafa62b7033f9ed088dbd065e721824902c35db1e3569",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\ProgramData\\Tailscale\\Logs\\tailscale-service-20261129T222049-1795965649.txt",
+        "bytes":  36662,
+        "last_write_utc":  "2026-11-29T15:31:12.0989524Z",
+        "status":  "hash_unavailable"
+    },
+    {
+        "path":  "C:\\Users\\vboxuser\\AppData\\Local\\Tailscale\\tailscale-ipn.log.conf",
+        "bytes":  209,
+        "last_write_utc":  "2026-11-27T10:37:54.9950667Z",
+        "sha256":  "d278066c08a20fbebc33bd1fadc533c14dee2af3790377fabac6094fc77a1885",
+        "status":  "stable_size_and_mtime_during_read"
+    },
+    {
+        "path":  "C:\\Users\\vboxuser\\AppData\\Local\\Tailscale\\tailscale-ipn.log1.txt",
+        "bytes":  0,
+        "last_write_utc":  "2026-11-29T15:26:35.1174459Z",
+        "status":  "hash_unavailable"
+    },
+    {
+        "path":  "C:\\Users\\vboxuser\\AppData\\Local\\Tailscale\\tailscale-ipn.log2.txt",
+        "bytes":  0,
+        "last_write_utc":  "2026-11-29T15:25:40.7151135Z",
+        "status":  "hash_unavailable"
+    }
+]

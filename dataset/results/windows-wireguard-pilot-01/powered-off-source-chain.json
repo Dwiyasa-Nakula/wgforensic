@@ -1,0 +1,29 @@
+{
+    "observed_utc":  "2026-11-23T17:15:40.7589683Z",
+    "completed_utc":  "2026-11-23T17:17:44.8106223Z",
+    "vm_name":  "Win11-VM",
+    "machine_uuid":  "f406f760-12d0-4d3d-97cd-f11d9d3334d0",
+    "vm_config":  "<VBOX_VMS>/Win11-VM\\Win11-VM.vbox",
+    "vm_config_sha256":  "5f892095fa6ee6c1e125b5975a02842ac0e8507257a9ea0721f60a213148f64e",
+    "view":  "powered-off current attachment before snapshot",
+    "snapshot_name":  null,
+    "snapshot_uuid":  null,
+    "chain_root_to_disk":  [
+                               {
+                                   "uuid":  "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+                                   "parent_uuid":  null,
+                                   "path":  "<VBOX_VMS>/Win11-VM\\Win11-VM.vdi",
+                                   "bytes":  33334231040,
+                                   "last_write_utc":  "2026-11-23T02:21:04.5974398Z",
+                                   "sha256":  "e906e0cf0b3736e1dfb39e92a011ae197447c005a47b386cc638217a126151a5"
+                               },
+                               {
+                                   "uuid":  "e49a8201-05fe-44c2-a9a0-b71a99c6c4a1",
+                                   "parent_uuid":  "3a1b0e67-8bb9-49f0-9ffd-c5706d488217",
+                                   "path":  "<VBOX_VMS>/Win11-VM\\Snapshots\\{e49a8201-05fe-44c2-a9a0-b71a99c6c4a1}.vdi",
+                                   "bytes":  21429747712,
+                                   "last_write_utc":  "2026-11-23T17:14:30.5517866Z",
+                                   "sha256":  "38172a1f8d23aec3a151ba8198f3822cbf69b29f15e6344b03f6f48e8dc3e8a4"
+                               }
+                           ]
+}

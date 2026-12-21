@@ -1,0 +1,37 @@
+e2fsck 1.47.0 (5-Feb-2023)
+Warning: skipping journal recovery because doing a read-only filesystem check.
+Pass 1: Checking inodes, blocks, and sizes
+Inode 657894, end of extent exceeds allowed value
+	(logical block 512, physical block 199168, len 384)
+Clear? no
+
+Inode 657894, i_blocks is 7152, should be 4104.  Fix? no
+
+Inodes that were part of a corrupted orphan linked list found.  Fix? no
+
+Inode 2621504 was part of the orphaned inode list.  IGNORED.
+Inode 2621508 was part of the orphaned inode list.  IGNORED.
+Inode 2621510 was part of the orphaned inode list.  IGNORED.
+Deleted inode 2621593 has zero dtime.  Fix? no
+
+Inode 2621604 was part of the orphaned inode list.  IGNORED.
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+Block bitmap differences:  -(199168--199551) -(2710130--2710138) -(2711075--2711076) -(2711142--2711143) -(3731122--3731123)
+Fix? no
+
+Free blocks count wrong (27198665, counted=27194258).
+Fix? no
+
+Inode bitmap differences:  -2621504 -2621508 -2621510 -2621593 -2621604
+Fix? no
+
+Free inodes count wrong (7680916, counted=7680881).
+Fix? no
+
+
+<USER_HOME>/Documents/Assignment/ITS/ASSIGNMENT/SMT_1/Topik_dalam_Forensik_Digital/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img: ********** WARNING: Filesystem still has errors **********
+
+<USER_HOME>/Documents/Assignment/ITS/ASSIGNMENT/SMT_1/Topik_dalam_Forensik_Digital/vm-data/disk-images/ubuntu-offline-20261030-155319-root-lv.img: 314476/7995392 files (0.2% non-contiguous), 4781879/31980544 blocks

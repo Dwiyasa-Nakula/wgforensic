@@ -1,0 +1,94 @@
+{
+  "run_id": "linux-S4a-03",
+  "scenario_id": "S4a",
+  "rehearsal_only": false,
+  "checks": {
+    "main_capture_hash_and_size": true,
+    "main_capture_identity": true,
+    "main_capture_handshake_and_transport": true,
+    "restart_capture_if_required": true,
+    "restart_capture_identity": true,
+    "pre_live_hashes": true,
+    "post_live_hashes": true,
+    "pre_export_hashes": true,
+    "post_export_hashes": true,
+    "paired_bundle_identity": true,
+    "pre_active_post_inactive": true,
+    "pre_package_pinned": true,
+    "post_package_expected": true,
+    "pre_config_redacted": true,
+    "post_config_expected": true,
+    "client_peer_identity": true,
+    "peer_ground_truth_hashes": true,
+    "http_dns_workload_matches_peer": true,
+    "declared_action_and_boot": true,
+    "post_snapshot_present": true,
+    "client_peer_clock_records": true
+  },
+  "all_checks_passed": true,
+  "post_snapshot_uuid": "d206fce7-6bc7-4e75-b73f-ff68fcfe9c4e",
+  "main_capture": {
+    "record": {
+      "run_id": "linux-S4a-03",
+      "scenario_id": "S4a",
+      "status": "trace_collected",
+      "vm_name": "WGCleanENV",
+      "nic_number": 2,
+      "trace_start_utc": "2026-11-10T07:18:46.8204964Z",
+      "trace_stop_utc": "2026-11-10T07:24:42.1029946Z",
+      "segment": "Main",
+      "pcap_path": "outer.pcap",
+      "pcap_bytes": 6180458,
+      "pcap_sha256": "072158b32dd1dfe4678dc71c91379e2ec2c4c71099bf76e9253ada422dd62ef0",
+      "note": "lifecycle-study collector record; scenario actions and peer ground truth are separate.",
+      "stop_method": "controlvm trace off"
+    },
+    "valid": true,
+    "wireguard_types": {
+      "initiation": 1,
+      "response": 1,
+      "keepalive": 4,
+      "transport": 14
+    },
+    "udp_51820_packets": 20
+  },
+  "after_restart_capture": null,
+  "pre_live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S4a-03-pre",
+    "verified_file_hashes": 26,
+    "wg0": true
+  },
+  "post_live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S4a-03-post",
+    "verified_file_hashes": 26,
+    "wg0": false
+  },
+  "pre_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S4a-03-pre",
+    "verified_file_hashes": 7,
+    "package_version": "1.0.20210914-1ubuntu4",
+    "config_present": true
+  },
+  "post_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S4a-03-post",
+    "verified_file_hashes": 7,
+    "package_version": "1.0.20210914-1ubuntu4",
+    "config_present": true
+  },
+  "peer_ground_truth_hash_failures": [],
+  "action": {
+    "scenario_id": "S4a",
+    "success": true,
+    "started_utc": "2026-11-10T07:20:41.3387362Z",
+    "ssh_returned_utc": "2026-11-10T07:21:25.3952148Z",
+    "ended_utc": "2026-11-10T07:24:25.4002868Z",
+    "method": "sudo systemctl reboot",
+    "before_boot_id": "e8a9d00a-d610-49ba-8790-74f6b16666da",
+    "after_boot_id": "133acd27-869e-4f7a-8d39-1e64ed0a9c48",
+    "note": "The S4b pre-restart PCAP was finalized after poweroff; its post-restart PCAP is separate."
+  },
+  "limitations": [
+    "Paired live and sanitized exports do not imply matched pre/post disk images.",
+    "No persistence or accuracy rate is calculated by this integrity verifier."
+  ]
+}

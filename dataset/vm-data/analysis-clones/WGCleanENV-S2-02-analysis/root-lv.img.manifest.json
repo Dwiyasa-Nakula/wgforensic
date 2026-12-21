@@ -1,0 +1,18 @@
+{
+  "derived_from_vdi": "<WORKSPACE>/vm-data\\analysis-clones\\WGCleanENV-S2-02-analysis\\WGCleanENV-S2-02-analysis-disk1.vdi",
+  "derived_file": "<WORKSPACE>/vm-data\\analysis-clones\\WGCleanENV-S2-02-analysis\\root-lv.img",
+  "source_vdi_logical_offset": 2150629376,
+  "root_lv_logical_size_bytes": 130992308224,
+  "allocated_blocks_written": 7361,
+  "block_size_bytes": 1048576,
+  "lvm_metadata_fields": {
+    "extent_size": 8192,
+    "pe_start": 2048,
+    "pe_count": 31231,
+    "segment_count": 1,
+    "start_extent": 0,
+    "extent_count": 31231,
+    "stripe_count": 1
+  },
+  "note": "Derived sparse LV view, not original evidence; preserve and hash source VDI separately."
+}

@@ -1,0 +1,763 @@
+{
+  "created_utc": "2026-11-11T03:41:09.134560+00:00",
+  "method": "read-only VDI chain overlay, GPT/LVM mapping, direct ext4 extent and directory read",
+  "scope": "current allocated file instances in post-run snapshot; no journal replay or deleted-file recovery",
+  "run_count": 15,
+  "rows": [
+    {
+      "run_id": "linux-S3-01",
+      "scenario_id": "S3",
+      "snapshot_uuid": "69c7da8e-b619-4f4f-a4f2-9f9646de4bf2",
+      "disk_chain_record_sha256": "c270ba3c5eea9b15af4a2ae56c9d813855afd7e0c86d8a2b898604dd07cdf086",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "defeb627410415fbcf83ad9d6c5500a38ac4b91d4ebf43812c9bbbb2490865c6",
+          "live_export_source_sha256": "defeb627410415fbcf83ad9d6c5500a38ac4b91d4ebf43812c9bbbb2490865c6",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "7d7b13de2029f21479269a0dfdbc10d73d09c77b46d517b13e512e6e0a795948",
+          "live_export_source_sha256": "7d7b13de2029f21479269a0dfdbc10d73d09c77b46d517b13e512e6e0a795948",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "3f83af292f39bf31ce809f2e7af0577f093679669479f26ef0367a070cc282fd",
+          "live_export_source_sha256": "3f83af292f39bf31ce809f2e7af0577f093679669479f26ef0367a070cc282fd",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S3-02",
+      "scenario_id": "S3",
+      "snapshot_uuid": "aca35cce-9a28-450d-9c82-674a7c9d0533",
+      "disk_chain_record_sha256": "83fe2f81385ac3583c3afaace9e5d9fa790f993264114f0369f0fb18dff02d4e",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "743a5a9902e2558821fb83facbfcff742e659961b6115184391c81b4933c5d2f",
+          "live_export_source_sha256": "743a5a9902e2558821fb83facbfcff742e659961b6115184391c81b4933c5d2f",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "03cbea99aa4d307618db5f6a3eb4fe49cb1f54915e48908ef8c545494550b3f6",
+          "live_export_source_sha256": "03cbea99aa4d307618db5f6a3eb4fe49cb1f54915e48908ef8c545494550b3f6",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "6e758c1083282a9e136e2019936760b309f5cfe0cd5202514351105a8dc92b89",
+          "live_export_source_sha256": "6e758c1083282a9e136e2019936760b309f5cfe0cd5202514351105a8dc92b89",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S3-03",
+      "scenario_id": "S3",
+      "snapshot_uuid": "f4200993-08e6-4f76-8d21-4ddd1c845756",
+      "disk_chain_record_sha256": "3a1f838b91ade068e14a86de050ec7bd0e42c27650337d5a45ec0b6caa3b20ee",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "536c82f60d4463f8f9ed1d88fb76735a61ef18a26bd2d58689e6706c36eb8c1a",
+          "live_export_source_sha256": "536c82f60d4463f8f9ed1d88fb76735a61ef18a26bd2d58689e6706c36eb8c1a",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "8f2d319a74b518b73c853ed9d47349a2f24894e90e8c2cdb62d1546f66618041",
+          "live_export_source_sha256": "8f2d319a74b518b73c853ed9d47349a2f24894e90e8c2cdb62d1546f66618041",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "1f2cf11db7815ba7450807e265eef956c8a69a5edde98f6eeed1b6ba77cb5c1e",
+          "live_export_source_sha256": "1f2cf11db7815ba7450807e265eef956c8a69a5edde98f6eeed1b6ba77cb5c1e",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4a-01",
+      "scenario_id": "S4a",
+      "snapshot_uuid": "e745e03c-5ecf-4d34-80d5-47e9be2438a7",
+      "disk_chain_record_sha256": "d8e4aa374b1816fc0b638664b90b17e65b2a19cc3d9b563ec4e5558d7ef098bc",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "5d592479121bea31feb153533a6281da0b0e6c8b2d5ab06e2eed3dbe27aa205e",
+          "live_export_source_sha256": "5d592479121bea31feb153533a6281da0b0e6c8b2d5ab06e2eed3dbe27aa205e",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "9b7975f39de4805510003b4737417a0afa3678edb46b9e480f28f90218e540cb",
+          "live_export_source_sha256": "9b7975f39de4805510003b4737417a0afa3678edb46b9e480f28f90218e540cb",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "4b8345204a14bd6b00cd0c074a44113bce8b28b1bccff430491a2b371e0b39ee",
+          "live_export_source_sha256": "4b8345204a14bd6b00cd0c074a44113bce8b28b1bccff430491a2b371e0b39ee",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4a-02",
+      "scenario_id": "S4a",
+      "snapshot_uuid": "91c07da6-2676-4ddc-8425-986cc91401cf",
+      "disk_chain_record_sha256": "942611a1167702db3c136de5568e7eb439ccfb9a2dd8a679565686dbcc260aa4",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "1ae1acab1e837ffbab480a9639f09103027df89fcc3bfb4e32b7b1cfcb69f000",
+          "live_export_source_sha256": "1ae1acab1e837ffbab480a9639f09103027df89fcc3bfb4e32b7b1cfcb69f000",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "d1ee71733383dbd1ae814acf0a9b25817c498c2b731a936818eb58af22515fc3",
+          "live_export_source_sha256": "d1ee71733383dbd1ae814acf0a9b25817c498c2b731a936818eb58af22515fc3",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "11d0b7bb93afa9f05d15934b0be8476a40e3ff66840ec62195fda25b1d469dd3",
+          "live_export_source_sha256": "11d0b7bb93afa9f05d15934b0be8476a40e3ff66840ec62195fda25b1d469dd3",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4a-03",
+      "scenario_id": "S4a",
+      "snapshot_uuid": "d206fce7-6bc7-4e75-b73f-ff68fcfe9c4e",
+      "disk_chain_record_sha256": "b96abf7531e7e6a2ac613aa90f9321890a46b6e138c15b394916f825d701fea8",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "9d2035c5c0bab1408193844d2c2a23b99c03320f8b92a8706a5bcd20aa9ab355",
+          "live_export_source_sha256": "9d2035c5c0bab1408193844d2c2a23b99c03320f8b92a8706a5bcd20aa9ab355",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "7984952f8d106d35e87aa48e5e97797be8da45713c97f5c059dba133802940f7",
+          "live_export_source_sha256": "7984952f8d106d35e87aa48e5e97797be8da45713c97f5c059dba133802940f7",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "dac14aa8c3d1963e9e5c908a6f65b0f8c22cb46c748c6d9d37d999e6ffa10b73",
+          "live_export_source_sha256": "dac14aa8c3d1963e9e5c908a6f65b0f8c22cb46c748c6d9d37d999e6ffa10b73",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4b-02",
+      "scenario_id": "S4b",
+      "snapshot_uuid": "0e231112-abd2-491b-bafb-10abed57c824",
+      "disk_chain_record_sha256": "ad37316fb183a5366205bd543aedbc2f35c66a430127ba843dc9a6635e3cd266",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "24afe79f7ea61dcdfdd37a72aca922ad59f802c607c8edde7ee2bb15acede386",
+          "live_export_source_sha256": "24afe79f7ea61dcdfdd37a72aca922ad59f802c607c8edde7ee2bb15acede386",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "92c15e9a55239db89525402497e24d4e63ca784f1a94cf8805e6336bae3abb13",
+          "live_export_source_sha256": "92c15e9a55239db89525402497e24d4e63ca784f1a94cf8805e6336bae3abb13",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "978f10e805aa85b829d9aee562b408426c748f1cf8a680969e8a589851847ef0",
+          "live_export_source_sha256": "978f10e805aa85b829d9aee562b408426c748f1cf8a680969e8a589851847ef0",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4b-03",
+      "scenario_id": "S4b",
+      "snapshot_uuid": "172bd94b-c309-44a9-8588-24e9ffb4d9c6",
+      "disk_chain_record_sha256": "f3ee461b80d7eec83a45a672eb4e701508e7c81113ab238e38957702231ca1f4",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "e8562b04c0515866a0f40458c4247025d18fc7fb95d18c45cbe347f192e2a5a7",
+          "live_export_source_sha256": "e8562b04c0515866a0f40458c4247025d18fc7fb95d18c45cbe347f192e2a5a7",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "33f86b529a1a23125a66c36f77c2df3154a473736d3ea13f99e9beeb8872787f",
+          "live_export_source_sha256": "33f86b529a1a23125a66c36f77c2df3154a473736d3ea13f99e9beeb8872787f",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "632967cc102b18e00f54d1320b2b7a0f0d98eb265d2df1dd0dfc38f5c5ed539a",
+          "live_export_source_sha256": "632967cc102b18e00f54d1320b2b7a0f0d98eb265d2df1dd0dfc38f5c5ed539a",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S4b-04",
+      "scenario_id": "S4b",
+      "snapshot_uuid": "cc1080b1-73af-4613-989b-402f4b769fed",
+      "disk_chain_record_sha256": "017e8b5052f363b6332790a158a54afec9ac804de082831a892cf0f84b637bad",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "e53e135a3334813cb32da5bf6b783b3db4f3127d9294387e87d31fffe6f43cee",
+          "live_export_source_sha256": "e53e135a3334813cb32da5bf6b783b3db4f3127d9294387e87d31fffe6f43cee",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "1012db0afca08e983492f774132e1b2b94c30d6fe4dffab28771760241f70df0",
+          "live_export_source_sha256": "1012db0afca08e983492f774132e1b2b94c30d6fe4dffab28771760241f70df0",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "a23292e888ccd0f7ffdd08453e6b378989008731824593f582b16c9b1abfc7b4",
+          "live_export_source_sha256": "a23292e888ccd0f7ffdd08453e6b378989008731824593f582b16c9b1abfc7b4",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5a-01",
+      "scenario_id": "S5a",
+      "snapshot_uuid": "3cf7b755-1919-45a7-8324-a0fd6922c21b",
+      "disk_chain_record_sha256": "ef6de1ad9fe1d4f0481cee3d2cd444bedd05ffe1e4c4cb9bdc3e6d892e5e8a8c",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": false,
+          "bytes": null,
+          "sha256": null,
+          "live_export_source_sha256": null,
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "0fc13f37dfde43d927482b38d18a240618d072782c573a6280d764327528e89a",
+          "live_export_source_sha256": "0fc13f37dfde43d927482b38d18a240618d072782c573a6280d764327528e89a",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "22af5597fa7168bf76a210fe4f2a9750a23bcd32b3940b1ca6ebf4e4affa8dcc",
+          "live_export_source_sha256": "22af5597fa7168bf76a210fe4f2a9750a23bcd32b3940b1ca6ebf4e4affa8dcc",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5a-02",
+      "scenario_id": "S5a",
+      "snapshot_uuid": "a0920e44-cf31-4f91-9f7a-843b7110b59c",
+      "disk_chain_record_sha256": "535575d5a295dfce51c942ae4d4079540b35a4140db24bae3559a40d7b2c96d4",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": false,
+          "bytes": null,
+          "sha256": null,
+          "live_export_source_sha256": null,
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "c9168c1ea5e00a53d70eabe7fb30916599e1fac04be5cbf2181c34d5e2cc7f44",
+          "live_export_source_sha256": "c9168c1ea5e00a53d70eabe7fb30916599e1fac04be5cbf2181c34d5e2cc7f44",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "a34dacc7f60639034f816c40fae12b3e46730c5d55f64b6241f2df0167627112",
+          "live_export_source_sha256": "a34dacc7f60639034f816c40fae12b3e46730c5d55f64b6241f2df0167627112",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5a-03",
+      "scenario_id": "S5a",
+      "snapshot_uuid": "ec2ee94f-ee10-4046-8d23-1deac7dbae23",
+      "disk_chain_record_sha256": "0b07406055e57a6a04d0cfca0dafd6420a279722224992fe02b6f56efe34fb8e",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": false,
+          "bytes": null,
+          "sha256": null,
+          "live_export_source_sha256": null,
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1618009,
+          "sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "live_export_source_sha256": "ae0982e4ff05a50f99df9554d252c25919392bfba78ac3385c3f0688a9b14175",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": true
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 870910,
+          "sha256": "1abc8ea6e4067b9c267cecf2e706eaf3046e3f5a696a0e77435bb903aab10de9",
+          "live_export_source_sha256": "1abc8ea6e4067b9c267cecf2e706eaf3046e3f5a696a0e77435bb903aab10de9",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82376,
+          "sha256": "2fa70504130697273395054d256530930bb52559c383978744cc3de80f2906ac",
+          "live_export_source_sha256": "2fa70504130697273395054d256530930bb52559c383978744cc3de80f2906ac",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5b-01",
+      "scenario_id": "S5b",
+      "snapshot_uuid": "026a8c6d-d0b2-4f0c-82c5-d4de49405371",
+      "disk_chain_record_sha256": "3d106e23e301f11b294b0299fd71f11fca437db4546e8d64905afed33df638a0",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "dd5cf77e7ade1de4ad97ba8212d0ac05ce0d48e27f614ae44e799358c0598a1c",
+          "live_export_source_sha256": "dd5cf77e7ade1de4ad97ba8212d0ac05ce0d48e27f614ae44e799358c0598a1c",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1616835,
+          "sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283",
+          "live_export_source_sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": false
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 872010,
+          "sha256": "accf5e233c22e45cf12fbd1b5baf2947f4df0656dadb790fb1a644261c617282",
+          "live_export_source_sha256": "accf5e233c22e45cf12fbd1b5baf2947f4df0656dadb790fb1a644261c617282",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82568,
+          "sha256": "9a69f4846eea8ce9759cee0d67b2b182bbfd5117d0075fa37d152fe70684097b",
+          "live_export_source_sha256": "9a69f4846eea8ce9759cee0d67b2b182bbfd5117d0075fa37d152fe70684097b",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5b-02",
+      "scenario_id": "S5b",
+      "snapshot_uuid": "fe394f8c-d95d-41f7-ae8a-4e5d0a0f12e9",
+      "disk_chain_record_sha256": "9a91b22fc8c3671a3b81d72fcaafd037cede8cffb400b0c7ec89d85749a3fe2e",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "dacf228e80914a3e31e21fa0bc0a9078c5c873b5e1c14f4ad99627e1bc1ca3a3",
+          "live_export_source_sha256": "dacf228e80914a3e31e21fa0bc0a9078c5c873b5e1c14f4ad99627e1bc1ca3a3",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1616835,
+          "sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283",
+          "live_export_source_sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": false
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 872010,
+          "sha256": "af5248e1814e128c76d90357d38729a844fdf90b80bb3193a2b316b1c62e7067",
+          "live_export_source_sha256": "af5248e1814e128c76d90357d38729a844fdf90b80bb3193a2b316b1c62e7067",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82568,
+          "sha256": "68b9bca0426c463d558a8c9c74cbb5af9dd122c4e06de4e07d71b5c36d585bde",
+          "live_export_source_sha256": "68b9bca0426c463d558a8c9c74cbb5af9dd122c4e06de4e07d71b5c36d585bde",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    },
+    {
+      "run_id": "linux-S5b-03",
+      "scenario_id": "S5b",
+      "snapshot_uuid": "a3cf33c1-e395-44af-ad75-0976e3887226",
+      "disk_chain_record_sha256": "33c48d8eae726250a40016534ac205d3681be6935bd1440dab1e93f25d4342ef",
+      "chain_layers": 4,
+      "chain_size_mtime_and_uuid_match": true,
+      "root_lv_offset": 2150629376,
+      "root_lv_size": 130992308224,
+      "ext4_block_size": 4096,
+      "lvm_extent_count": 31231,
+      "observations": {
+        "/etc/wireguard/wg0.conf": {
+          "present": true,
+          "bytes": 242,
+          "sha256": "dc70304420adcc28e773d9d79fcf8d81aac5713ca985924927040f66405b0e4a",
+          "live_export_source_sha256": "dc70304420adcc28e773d9d79fcf8d81aac5713ca985924927040f66405b0e4a",
+          "matches_live_export_source": true
+        },
+        "/var/lib/dpkg/status": {
+          "present": true,
+          "bytes": 1616835,
+          "sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283",
+          "live_export_source_sha256": "479c27e1a5d8d1a8a8f9efc7023d55c4bf670fab9dd7e5efb9036224c30d3283",
+          "matches_live_export_source": true,
+          "wireguard_tools_installed": false
+        },
+        "/var/log/dpkg.log": {
+          "present": true,
+          "bytes": 872010,
+          "sha256": "fe29fc978e747c7ed69a62231aad160f951afd76cedb62927594e830b8770407",
+          "live_export_source_sha256": "fe29fc978e747c7ed69a62231aad160f951afd76cedb62927594e830b8770407",
+          "matches_live_export_source": true
+        },
+        "/var/log/apt/history.log": {
+          "present": true,
+          "bytes": 82568,
+          "sha256": "c27086584b31ab223d95d9607a74480413d6872bf6f76d6455f6fcd7c0e8b9df",
+          "live_export_source_sha256": "c27086584b31ab223d95d9607a74480413d6872bf6f76d6455f6fcd7c0e8b9df",
+          "matches_live_export_source": true
+        },
+        "/etc/timezone": {
+          "present": true,
+          "bytes": 17,
+          "sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "live_export_source_sha256": "97a96def5389f70f749d69d5f58872871561f3155381b303845589bafcd48a0f",
+          "matches_live_export_source": true
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "VDI bytes were not rehashed; recorded size, mtime and UUID were checked against the prior full-chain hash records.",
+    "Ext4 journal was not replayed. Absence in this current namespace does not establish absence of deleted content.",
+    "This targeted reader does not validate every ext4 block or infer runtime WireGuard activity from disk files."
+  ]
+}

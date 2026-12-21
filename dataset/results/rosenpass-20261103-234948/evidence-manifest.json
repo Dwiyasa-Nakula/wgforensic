@@ -1,0 +1,23 @@
+[
+  {
+    "kind": "directory",
+    "note": "S7 development pilot: synthetic public-key configuration, Rosenpass-assisted WG PSK integration; native Rosenpass events analyzed separately. Not a disk extraction or held-out study run.",
+    "path": "<WORKSPACE>/vm-data\\wg-rosenpass-20261103-234948\\evidence",
+    "sha256": null,
+    "size": null
+  },
+  {
+    "kind": "extracted-file",
+    "note": "",
+    "path": "/etc/wireguard/wg-lab.conf",
+    "sha256": "e4cab8a7ef558a3c837362c411ea1fc2aa99d60f6404807b3af5e12199db8caf",
+    "size": 214
+  },
+  {
+    "kind": "pcap",
+    "note": "",
+    "path": "<WORKSPACE>/vm-data\\wg-rosenpass-20261103-234948\\traffic.pcap",
+    "sha256": "87b77e2fe0c37b64c0c1f86d3bdad0637d98cfea96944a0ce545c7b71314e49c",
+    "size": 11650
+  }
+]

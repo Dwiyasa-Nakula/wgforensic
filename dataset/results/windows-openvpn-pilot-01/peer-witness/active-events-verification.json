@@ -1,0 +1,8 @@
+﻿{
+    "time_utc":  "2026-11-27T03:40:46.9295994Z",
+    "file":  "active-events.jsonl",
+    "source":  "/tmp/openvpn-peer-windows-pilot-01/events.jsonl",
+    "scope":  "first two witness records for the pre-reboot client workload",
+    "received_sha256":  "e8c8eabd6dcff413fff4adaa862bc4c260995e5a1bd194168f4c91b8f1740c9e",
+    "matches_peer":  true
+}

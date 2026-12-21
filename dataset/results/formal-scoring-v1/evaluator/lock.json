@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-11T03:06:05.127677+00:00",
+  "evaluation_script_sha256": "9315e64c8213950d39355d70d892e20d72fd3dc8d0e6299d4e79eedadf1c23a5",
+  "planned_main": 30,
+  "planned_post": 15,
+  "register_sha256": "8397e2881d7fbb508d68aad5476829097d7b0d739ad2feb831f5c2ae1f575cc4",
+  "spec_sha256": "60e298cce14a348f45c504321dcc05b875c990846a0536041a94f770ef3eab97",
+  "tool_source_sha256": "d054e775ee3d03208126dc429ee4315e77c2fcd80d55d85cf5b301a6e516f905",
+  "tool_version": "0.1.0"
+}

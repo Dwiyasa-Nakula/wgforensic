@@ -1,0 +1,5 @@
+﻿{
+    "requested_utc":  "2026-11-27T03:38:56.6806440Z",
+    "boot_before_utc":  "2026-11-27T03:23:32.4612520Z",
+    "command":  "shutdown.exe /r /t 10"
+}

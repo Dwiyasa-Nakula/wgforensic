@@ -1,0 +1,9 @@
+timestamp,event,description,source,confidence,finding_id,timestamp_note
+2026-11-03T16:50:16Z,config_file_modified,WireGuard wg-quick configuration 'wg-lab',/etc/wireguard/wg-lab.conf,confirmed,F00001,file mtime
+2026-11-03T16:50:16Z,wireguard_dir_changed,/etc/wireguard directory exists,/etc/wireguard,confirmed,F00002,directory mtime (last add/remove)
+2026-11-03T16:50:18.406285Z,wg_initiation,WireGuard handshake initiation observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820),<WORKSPACE>/vm-data\wg-rosenpass-20261103-234948\traffic.pcap @ packet 15,probable,F00003,capture timestamp (UTC)
+2026-11-03T16:50:18.406523Z,wg_response,WireGuard handshake response observed (outer 172.31.254.2:51820 -> 172.31.254.1:51821),<WORKSPACE>/vm-data\wg-rosenpass-20261103-234948\traffic.pcap @ packet 16,probable,F00004,capture timestamp (UTC)
+2026-11-03T16:50:18.408221Z,wg_keepalive,WireGuard keepalive packets observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820),<WORKSPACE>/vm-data\wg-rosenpass-20261103-234948\traffic.pcap @ packet 17,probable,F00005,first capture timestamp (UTC)
+2026-11-03T16:50:19.100204Z,wg_transport,WireGuard transport packets observed (outer 172.31.254.1:51821 -> 172.31.254.2:51820),<WORKSPACE>/vm-data\wg-rosenpass-20261103-234948\traffic.pcap @ packet 20,possible,F00006,first capture timestamp (UTC)
+2026-11-03T16:50:19.100335Z,wg_transport,WireGuard transport packets observed (outer 172.31.254.2:51820 -> 172.31.254.1:51821),<WORKSPACE>/vm-data\wg-rosenpass-20261103-234948\traffic.pcap @ packet 21,possible,F00007,first capture timestamp (UTC)
+2026-11-03T16:53:45.062944Z,config_file_created,Config 'wg-lab' created,/etc/wireguard/wg-lab.conf,probable,F00001,file crtime

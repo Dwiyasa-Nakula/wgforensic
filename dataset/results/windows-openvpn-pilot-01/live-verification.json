@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "active_guest_manifest_sha256": true,
+    "active_client_payload_sha256": true,
+    "active_client_dns_answer": true,
+    "stopped_guest_manifest_sha256": true,
+    "rebooted_guest_manifest_sha256": true,
+    "rebooted_client_payload_sha256": true,
+    "rebooted_client_dns_answer": true,
+    "active_stopped_recovered_states": true,
+    "boot_changed_after_manual_recovery": true,
+    "stopped_manifest_measured_after_60_seconds": true,
+    "native_profile_same_hash_at_each_stage": true,
+    "installer_signature_and_exit": true,
+    "peer_two_workloads_from_tunnel": true,
+    "peer_workload_1_matches_client": true,
+    "peer_workload_2_matches_client": true,
+    "peer_witness_transfer_hashes": true
+  },
+  "check_count": 16,
+  "passed": 16,
+  "windows_manifest_file_counts": {
+    "active": 11,
+    "stopped": 11,
+    "rebooted": 11
+  },
+  "reboot_kind": "operator power cycle after guest reboot stalled",
+  "cross_guest_subsecond_timing": false
+}

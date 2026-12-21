@@ -1,0 +1,71 @@
+{
+  "run_id": "linux-N1-03",
+  "scenario_id": "N1",
+  "rehearsal_only": false,
+  "checks": {
+    "capture_manifest_hash_and_size": true,
+    "live_file_hashes": true,
+    "sanitized_export_hashes": true,
+    "post_snapshot_present": true,
+    "one_unrelated_udp_on_51820": true,
+    "no_wg_structures_in_pcap": true,
+    "no_installed_wireguard_tools": true,
+    "no_live_wg_interface": true,
+    "no_exported_wg_config": true
+  },
+  "all_checks_passed": true,
+  "pcap": {
+    "path": "<WORKSPACE>/results\\lifecycle-study\\linux-N1-03\\outer.pcap",
+    "bytes": 3021523,
+    "sha256": "2499bead3532a86ccb6a1698c7a90433d1a7c395e2c15c63c310a750c3373626",
+    "udp_packets": 24,
+    "udp_packets_on_51820": 1,
+    "packets_on_51820": [
+      {
+        "source_ip": "192.168.56.10",
+        "destination_ip": "192.168.56.1",
+        "source_port": 51295,
+        "destination_port": 51820,
+        "payload_sha256": "d46ae12dab22b0537fa9d4d6baaf506efdb2caf860b8eb3cd461e92b34e38311",
+        "payload_bytes": 22
+      }
+    ],
+    "wireguard_structures": {}
+  },
+  "live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-N1-03",
+    "verified_file_hashes": 26,
+    "failures": [],
+    "wireguard_interfaces_text": "",
+    "wireguard_link_has_wg0": false
+  },
+  "sanitized_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-N1-03",
+    "verified_file_hashes": 6,
+    "failures": [],
+    "wireguard_tools_installed": false,
+    "wireguard_config_sources": [],
+    "journal_record_count": 0
+  },
+  "post_snapshot_uuid": "c15a730c-d640-4c2e-b046-5d895b02b734",
+  "stimulus": {
+    "time_utc": "2026-11-10T04:43:37.055116+00:00",
+    "destination_ip": "192.168.56.1",
+    "destination_port": 51820,
+    "payload_bytes": 22,
+    "payload_sha256": "d46ae12dab22b0537fa9d4d6baaf506efdb2caf860b8eb3cd461e92b34e38311",
+    "protocol": "UDP",
+    "expected_wireguard": false
+  },
+  "client_setup": null,
+  "client_handshake": null,
+  "peer_activation": null,
+  "peer_state": null,
+  "client_workload": null,
+  "peer_ground_truth": null,
+  "limitations": [
+    "Evidence verification checks integrity and scenario consistency; it does not calculate research accuracy or persistence rates.",
+    "The sanitized export is not a post-mortem disk image.",
+    "A negative PCAP result applies only to this captured interval."
+  ]
+}

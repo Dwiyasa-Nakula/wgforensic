@@ -1,0 +1,15 @@
+﻿{
+    "run_id":  "linux-S4b-02",
+    "scenario_id":  "S4b",
+    "status":  "trace_collected",
+    "vm_name":  "WGCleanENV",
+    "nic_number":  2,
+    "trace_start_utc":  "2026-11-10T08:51:26.4120497Z",
+    "trace_stop_utc":  "2026-11-10T08:55:25.3135958Z",
+    "segment":  "AfterRestart",
+    "pcap_path":  "outer-after-restart.pcap",
+    "pcap_bytes":  3030164,
+    "pcap_sha256":  "99f30b8c6a8bd4b084befbf9d5ac0212a62fdb859604cc80591cca543e124e28",
+    "note":  "lifecycle-study collector record; scenario actions and peer ground truth are separate.",
+    "stop_method":  "controlvm trace off"
+}

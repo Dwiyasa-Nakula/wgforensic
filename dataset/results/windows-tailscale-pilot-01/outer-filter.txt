@@ -1,0 +1,1 @@
+udp port 41641 or (tcp port 443 and (host 172.237.72.43 or host 199.165.136.101))

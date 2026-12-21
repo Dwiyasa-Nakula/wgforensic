@@ -1,0 +1,145 @@
+{
+  "run_id": "7c4adf2d",
+  "scenario": "S7-development-pilot",
+  "status": "complete",
+  "created_utc": "2026-11-03T16:50:16.107220+00:00",
+  "rosenpass_version": "rosenpass 0.2.3",
+  "events": [
+    {
+      "event": "rosenpass_process_started",
+      "time_utc": "2026-11-03T16:50:18.085455+00:00",
+      "role": "server",
+      "pid": 6107,
+      "command": [
+        "ip",
+        "netns",
+        "exec",
+        "wr-s-7c4adf2d",
+        "/tmp/wg-rosenpass-tools-20261103-234948/rosenpass",
+        "exchange",
+        "public-key",
+        "/run/wgforensic-rosenpass-rsq40_9o/server.rp.public",
+        "secret-key",
+        "/run/wgforensic-rosenpass-rsq40_9o/server.rp.secret",
+        "listen",
+        "172.31.254.2:9999",
+        "peer",
+        "public-key",
+        "/run/wgforensic-rosenpass-rsq40_9o/client.rp.public",
+        "outfile",
+        "/run/wgforensic-rosenpass-rsq40_9o/server.rp.psk",
+        "wireguard",
+        "wg0",
+        "5xwori9Jr89UoBukF87p7QYlTE2pPkn1JcrAJ4hBrTM="
+      ]
+    },
+    {
+      "event": "rosenpass_process_started",
+      "time_utc": "2026-11-03T16:50:18.087043+00:00",
+      "role": "client",
+      "pid": 6108,
+      "command": [
+        "ip",
+        "netns",
+        "exec",
+        "wr-c-7c4adf2d",
+        "/tmp/wg-rosenpass-tools-20261103-234948/rosenpass",
+        "exchange",
+        "public-key",
+        "/run/wgforensic-rosenpass-rsq40_9o/client.rp.public",
+        "secret-key",
+        "/run/wgforensic-rosenpass-rsq40_9o/client.rp.secret",
+        "listen",
+        "172.31.254.1:9999",
+        "peer",
+        "public-key",
+        "/run/wgforensic-rosenpass-rsq40_9o/server.rp.public",
+        "endpoint",
+        "172.31.254.2:9999",
+        "outfile",
+        "/run/wgforensic-rosenpass-rsq40_9o/client.rp.psk",
+        "wireguard",
+        "wg0",
+        "ncOSQgaGFfETFV5UaNViA4tk5FxtA3Qbc0SNTTts6w0="
+      ]
+    },
+    {
+      "event": "hybrid_psk_gate_passed",
+      "time_utc": "2026-11-03T16:50:18.338585+00:00",
+      "epoch": 1,
+      "output_keys_equal": true,
+      "both_native_wg_psks_match": true,
+      "no_prior_wg_handshake": true
+    },
+    {
+      "event": "hybrid_wg_handshake_confirmed",
+      "time_utc": "2026-11-03T16:50:18.437677+00:00",
+      "client_unix_seconds": 1793724618,
+      "server_unix_seconds": 1793724618
+    },
+    {
+      "event": "hybrid_http_transfer_verified",
+      "time_utc": "2026-11-03T16:50:19.142426+00:00",
+      "bytes": 1024,
+      "sha256": "785b0751fc2c53dc14a4ce3d800e69ef9ce1009eb327ccf458afe09c242c26c9"
+    },
+    {
+      "event": "hybrid_dns_response_received",
+      "time_utc": "2026-11-03T16:50:19.308838+00:00",
+      "query": "pilot.test",
+      "answer": "10.239.0.2",
+      "response_bytes": 44
+    },
+    {
+      "event": "memory_capture_window_open",
+      "time_utc": "2026-11-03T16:50:19.641707+00:00",
+      "observe_seconds": 180
+    },
+    {
+      "event": "rosenpass_psk_epoch_installed",
+      "time_utc": "2026-11-03T16:52:28.703267+00:00",
+      "epoch": 2,
+      "output_keys_equal": true,
+      "both_native_wg_psks_match": true
+    },
+    {
+      "event": "memory_capture_window_closed",
+      "time_utc": "2026-11-03T16:53:19.859618+00:00"
+    }
+  ],
+  "topology": {
+    "client_namespace": "wr-c-7c4adf2d",
+    "server_namespace": "wr-s-7c4adf2d",
+    "outer_client": "172.31.254.1",
+    "outer_server": "172.31.254.2",
+    "inner_client": "10.239.0.1",
+    "inner_server": "10.239.0.2",
+    "rosenpass_udp_port": 9999,
+    "wg_client_port": 51821,
+    "wg_server_port": 51820
+  },
+  "psk_integration": "native Rosenpass wireguard output plus transient outfile/runtime comparison",
+  "limitations": [
+    "Development run, not a held-out lifecycle experiment.",
+    "Same-VM namespaces and guest-generated ground truth, not an independent collector.",
+    "Later PSK installation does not prove every existing WG session used that later PSK.",
+    "No memory-key recovery or cryptographic security proof."
+  ],
+  "client_public_key": "5xwori9Jr89UoBukF87p7QYlTE2pPkn1JcrAJ4hBrTM=",
+  "server_public_key": "ncOSQgaGFfETFV5UaNViA4tk5FxtA3Qbc0SNTTts6w0=",
+  "matched_psk_epochs": 2,
+  "client_runtime": {
+    "public-key": "5xwori9Jr89UoBukF87p7QYlTE2pPkn1JcrAJ4hBrTM=",
+    "endpoints": "ncOSQgaGFfETFV5UaNViA4tk5FxtA3Qbc0SNTTts6w0=\t172.31.254.2:51820",
+    "latest-handshakes": "ncOSQgaGFfETFV5UaNViA4tk5FxtA3Qbc0SNTTts6w0=\t1793724618",
+    "transfer": "ncOSQgaGFfETFV5UaNViA4tk5FxtA3Qbc0SNTTts6w0=\t1900\t1012"
+  },
+  "server_runtime": {
+    "public-key": "ncOSQgaGFfETFV5UaNViA4tk5FxtA3Qbc0SNTTts6w0=",
+    "endpoints": "5xwori9Jr89UoBukF87p7QYlTE2pPkn1JcrAJ4hBrTM=\t172.31.254.1:51821",
+    "latest-handshakes": "5xwori9Jr89UoBukF87p7QYlTE2pPkn1JcrAJ4hBrTM=\t1793724618",
+    "transfer": "5xwori9Jr89UoBukF87p7QYlTE2pPkn1JcrAJ4hBrTM=\t1012\t1900"
+  },
+  "capture_sha256": "87b77e2fe0c37b64c0c1f86d3bdad0637d98cfea96944a0ce545c7b71314e49c",
+  "capture_size": 11650
+}

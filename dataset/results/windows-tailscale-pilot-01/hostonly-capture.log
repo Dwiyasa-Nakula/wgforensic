@@ -1,0 +1,8 @@
+2026-11-29T16:05:13.532230+00:00 ubuntu2204 systemd[1]: Started windows-tailscale-pilot-01-hostonly.service - /usr/bin/tcpdump -i enp0s8 -nn -s0 -U -Z ubuntu -w /tmp/tailscale-evidence-windows-pilot-01/outer-hostonly.pcap "udp port 41641 and host 192.168.56.105".
+2026-11-29T16:05:13.595211+00:00 ubuntu2204 tcpdump[7499]: tcpdump: listening on enp0s8, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+2026-11-29T16:07:22.370598+00:00 ubuntu2204 systemd[1]: Stopping windows-tailscale-pilot-01-hostonly.service - /usr/bin/tcpdump -i enp0s8 -nn -s0 -U -Z ubuntu -w /tmp/tailscale-evidence-windows-pilot-01/outer-hostonly.pcap "udp port 41641 and host 192.168.56.105"...
+2026-11-29T16:07:22.376069+00:00 ubuntu2204 tcpdump[7499]: 89 packets captured
+2026-11-29T16:07:22.376069+00:00 ubuntu2204 tcpdump[7499]: 89 packets received by filter
+2026-11-29T16:07:22.376069+00:00 ubuntu2204 tcpdump[7499]: 0 packets dropped by kernel
+2026-11-29T16:07:22.436847+00:00 ubuntu2204 systemd[1]: windows-tailscale-pilot-01-hostonly.service: Deactivated successfully.
+2026-11-29T16:07:22.438510+00:00 ubuntu2204 systemd[1]: Stopped windows-tailscale-pilot-01-hostonly.service - /usr/bin/tcpdump -i enp0s8 -nn -s0 -U -Z ubuntu -w /tmp/tailscale-evidence-windows-pilot-01/outer-hostonly.pcap "udp port 41641 and host 192.168.56.105".

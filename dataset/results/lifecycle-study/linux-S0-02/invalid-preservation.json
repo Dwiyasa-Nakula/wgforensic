@@ -1,0 +1,19 @@
+{
+    "run_id":  "linux-S0-02",
+    "status":  "invalid",
+    "reason":  "Ubuntu security mirror returned inconsistent package-index size during apt-get update; S0 setup stopped before package installation.",
+    "original_capture_record":  "<WORKSPACE>/results\\lifecycle-study\\linux-S0-02\\capture.json",
+    "pcap_sha256":  "2d9dd3689923e6b57fa5cadf91b96fd59568ae59b8e428e1e9bffc771b57b143",
+    "live_manifest":  "<WORKSPACE>/vm-data\\wg-live-linux-S0-02-invalid\\manifest.json",
+    "live_manifest_sha256":  "b39854bfe42c9ad6ea5b050850ac232390091e6ae03b098f4d5a9ba0e4ebdcae",
+    "sanitized_export_manifest":  "<WORKSPACE>/vm-data\\wg-pilot-linux-S0-02-invalid\\export-manifest.json",
+    "sanitized_export_manifest_sha256":  "f8eaf73666e81bbf73d4ace137c0ea20db1b141f9f81d178f68c17a3fefed1e6",
+    "clock_after_failure":  "<WORKSPACE>/results\\lifecycle-study\\linux-S0-02\\clock-after-failure.json",
+    "post_snapshot_name":  "linux-S0-02-invalid-post",
+    "post_snapshot_uuid":  "d80f0841-c666-4ea5-8ab8-a3d3fe2fcfb5",
+    "disk_chain":  "<WORKSPACE>/results\\lifecycle-study\\linux-S0-02\\invalid-disk-chain.json",
+    "disk_chain_sha256":  "3322bb8dab0f74ad37245d81997db9c67fb3e4e2f1ef0f85fe5b127ab49aceab",
+    "collection_started_utc":  "2026-11-10T04:59:17.1820968Z",
+    "collection_ended_utc":  "2026-11-10T05:00:02.6201107Z",
+    "note":  "The failed package-mirror update is an infrastructure fault, not a negative WireGuard observation."
+}

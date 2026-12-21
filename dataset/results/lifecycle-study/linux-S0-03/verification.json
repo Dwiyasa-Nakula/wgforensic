@@ -1,0 +1,70 @@
+{
+  "run_id": "linux-S0-03",
+  "scenario_id": "S0",
+  "rehearsal_only": false,
+  "checks": {
+    "capture_manifest_hash_and_size": true,
+    "live_file_hashes": true,
+    "sanitized_export_hashes": true,
+    "post_snapshot_present": true,
+    "wireguard_tools_installed": true,
+    "wg0_config_exported": true,
+    "config_private_key_redacted": true,
+    "no_live_wg_interface": true,
+    "no_wg_structures_in_pcap": true,
+    "no_udp_51820_in_pcap": true,
+    "client_setup_inactive": true
+  },
+  "all_checks_passed": true,
+  "pcap": {
+    "path": "<WORKSPACE>/results\\lifecycle-study\\linux-S0-03\\outer.pcap",
+    "bytes": 3069445,
+    "sha256": "d3d5ded00e2f9e11999bda8d0df1d8217f30b6ace95bcbfe6c1d87b3736bef6d",
+    "udp_packets": 35,
+    "udp_packets_on_51820": 0,
+    "packets_on_51820": [],
+    "wireguard_structures": {}
+  },
+  "live": {
+    "path": "<WORKSPACE>/vm-data\\wg-live-linux-S0-03",
+    "verified_file_hashes": 26,
+    "failures": [],
+    "wireguard_interfaces_text": "",
+    "wireguard_link_has_wg0": false
+  },
+  "sanitized_export": {
+    "path": "<WORKSPACE>/vm-data\\wg-pilot-linux-S0-03",
+    "verified_file_hashes": 7,
+    "failures": [],
+    "wireguard_tools_installed": true,
+    "wireguard_config_sources": [
+      "/etc/wireguard/wg0.conf"
+    ],
+    "journal_record_count": 0
+  },
+  "post_snapshot_uuid": "25842971-ce08-4619-b2bc-1fdff33e1a8f",
+  "stimulus": null,
+  "client_setup": {
+    "created_utc": "2026-11-10T06:06:53.964985+00:00",
+    "scenario_id": "S0",
+    "client_public_key": "wHMRpiBjEVRSBQNM1GalYxYQyPbPRRzTiVW4B8Wd/Sw=",
+    "peer_public_key": "Kh8hhUB5IDftfeprQH/XcA8e8hbi3wJXuNbX/6fntFM=",
+    "wireguard_package": "1.0.20210914-1ubuntu4",
+    "package_index_mode": "frozen_v3_baseline_indices_no_update",
+    "wireguard_version": "wireguard-tools v1.0.20210914 - https://git.zx2c4.com/wireguard-tools/",
+    "client_wg_interface_present": false,
+    "config_path": "/etc/wireguard/wg0.conf",
+    "config_mode": "0o600",
+    "note": "Client private key and configuration are not exported in this ground-truth record."
+  },
+  "client_handshake": null,
+  "peer_activation": null,
+  "peer_state": null,
+  "client_workload": null,
+  "peer_ground_truth": null,
+  "limitations": [
+    "Evidence verification checks integrity and scenario consistency; it does not calculate research accuracy or persistence rates.",
+    "The sanitized export is not a post-mortem disk image.",
+    "A negative PCAP result applies only to this captured interval."
+  ]
+}

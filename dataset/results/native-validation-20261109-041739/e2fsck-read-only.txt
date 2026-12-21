@@ -1,0 +1,7 @@
+e2fsck 1.47.0 (5-Feb-2023)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+<USER_HOME>/Documents/Assignment/ITS/ASSIGNMENT/SMT_1/Topik_dalam_Forensik_Digital/vm-data/analysis-clones/WGCleanENV-S2-02-analysis/root-lv.img: 172618/7995392 files (0.2% non-contiguous), 3069712/31980544 blocks

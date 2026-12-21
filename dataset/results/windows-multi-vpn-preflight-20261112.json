@@ -1,0 +1,16 @@
+{
+    "created_utc":  "2026-11-12T04:20:47.1088942Z",
+    "vm_name_requested":  "",
+    "vboxmanage_path":  "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+    "vboxmanage_present":  true,
+    "vboxmanage_list_error":  null,
+    "registered_vms":  [
+
+                       ],
+    "selected_vm_registered":  false,
+    "wireguard_collector_path":  "<WORKSPACE>/scripts\\Collect-WindowsWireGuard.ps1",
+    "wireguard_collector_present":  true,
+    "windows_evidence_present":  false,
+    "ready_for_vm_collection":  false,
+    "note":  "Read-only host preflight. A selected VM must still be verified as a dedicated Windows lab target; accounts, profile, peer, RAM tool and storage are separate gates."
+}

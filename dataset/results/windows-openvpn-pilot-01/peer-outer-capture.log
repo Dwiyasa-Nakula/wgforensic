@@ -1,0 +1,8 @@
+2026-11-27T03:31:34.282806+00:00 ubuntu2204 systemd[1]: Started windows-openvpn-pilot-01-pcap.service - /usr/bin/tcpdump -i enp0s8 -nn -s0 -U -Z ubuntu -w /tmp/ovpn-evidence-windows-openvpn-pilot-01/outer.pcap "udp port 1194 and host 192.168.56.106 and host 192.168.56.105".
+2026-11-27T03:31:34.572802+00:00 ubuntu2204 tcpdump[11019]: tcpdump: listening on enp0s8, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+2026-11-27T03:48:50.769277+00:00 ubuntu2204 systemd[1]: Stopping windows-openvpn-pilot-01-pcap.service - /usr/bin/tcpdump -i enp0s8 -nn -s0 -U -Z ubuntu -w /tmp/ovpn-evidence-windows-openvpn-pilot-01/outer.pcap "udp port 1194 and host 192.168.56.106 and host 192.168.56.105"...
+2026-11-27T03:48:50.808961+00:00 ubuntu2204 tcpdump[11019]: 475 packets captured
+2026-11-27T03:48:50.808961+00:00 ubuntu2204 tcpdump[11019]: 475 packets received by filter
+2026-11-27T03:48:50.808961+00:00 ubuntu2204 tcpdump[11019]: 0 packets dropped by kernel
+2026-11-27T03:48:50.890985+00:00 ubuntu2204 systemd[1]: windows-openvpn-pilot-01-pcap.service: Deactivated successfully.
+2026-11-27T03:48:50.891754+00:00 ubuntu2204 systemd[1]: Stopped windows-openvpn-pilot-01-pcap.service - /usr/bin/tcpdump -i enp0s8 -nn -s0 -U -Z ubuntu -w /tmp/ovpn-evidence-windows-openvpn-pilot-01/outer.pcap "udp port 1194 and host 192.168.56.106 and host 192.168.56.105".

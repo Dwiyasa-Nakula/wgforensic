@@ -1,0 +1,15 @@
+﻿{
+    "run_id":  "linux-S4b-04",
+    "scenario_id":  "S4b",
+    "status":  "trace_collected",
+    "vm_name":  "WGCleanENV",
+    "nic_number":  2,
+    "trace_start_utc":  "2026-11-10T09:08:23.2659845Z",
+    "trace_stop_utc":  "2026-11-10T09:12:47.1729183Z",
+    "segment":  "Main",
+    "pcap_path":  "outer-before-restart.pcap",
+    "pcap_bytes":  3177096,
+    "pcap_sha256":  "91f54c789025d6b54219e10346cedcdc544c8dd4d267fb20660e0c320495a6df",
+    "note":  "lifecycle-study collector record; scenario actions and peer ground truth are separate.",
+    "stop_method":  "VirtualBox poweroff"
+}

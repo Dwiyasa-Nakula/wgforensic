@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-11-10T06:26:55.241256+00:00",
+  "run_id": "linux-S1-03",
+  "scenario_id": "S1",
+  "replicate": 3,
+  "status": "collected",
+  "baseline_snapshot_uuid": "d136ee20-41b8-4c48-98f7-f6700fb2500a",
+  "preflight_path": "<WORKSPACE>/results\\formal-preflight\\preflight-20261110-060258.json",
+  "preflight_sha256": "cfbb5f06c0ec319469d72ed07d3ece62ad4692646d17f3884740b3c028411a62",
+  "post_snapshot_uuid": "b0512a6a-98f2-4e8e-b1f3-1ca11c230481",
+  "verification_path": "<WORKSPACE>/results\\lifecycle-study\\linux-S1-03\\verification.json",
+  "verification_sha256": "99b31e69ae94a4c72bd182f6a1d58c52578f04f291bf0ec60cf501609ea38ae7",
+  "disk_chain_path": "<WORKSPACE>/results\\lifecycle-study\\linux-S1-03\\disk-chain.json",
+  "disk_chain_sha256": "9ff77df82df751d071defbda73295ee8d11fa3f3d2b02837c2d34a799ea772b8",
+  "baseline_disk_chain_sha256": "0e00870dfd96ae417fadbac07ad284df93c3350d9884b11d45af4a7302ada665",
+  "pcap_sha256": "9f3da22dc38c814b0274d2ed32d7abc38039c9809fa67fdbba3c4824586480d4",
+  "after_restart_pcap_sha256": null,
+  "paired_views": null,
+  "ground_truth_manifest": "<WORKSPACE>/results\\lifecycle-study\\linux-S1-03\\ground-truth-manifest.json",
+  "clock_checks": {
+    "client": {
+      "guest_minus_host_before_ms": -77.296,
+      "guest_minus_host_after_ms": 70.623,
+      "offset_shift_ms": 147.919,
+      "best_half_round_trip_before_ms": 4.054,
+      "best_half_round_trip_after_ms": 3.022,
+      "host_synchronized_before": true,
+      "host_synchronized_after": true,
+      "subsecond_timing_qualified": false
+    },
+    "peer": {
+      "guest_minus_host_before_ms": 151.527,
+      "guest_minus_host_after_ms": 113.229,
+      "offset_shift_ms": 38.298,
+      "best_half_round_trip_before_ms": 2.961,
+      "best_half_round_trip_after_ms": 3.611,
+      "host_synchronized_before": true,
+      "host_synchronized_after": true,
+      "subsecond_timing_qualified": true
+    }
+  },
+  "subsecond_timing_qualified": false,
+  "limitations": [
+    "No independent accuracy or persistence score has been calculated.",
+    "The post snapshot VDI chain remains in VirtualBox; no full clone is implied by its hashes."
+  ]
+}
